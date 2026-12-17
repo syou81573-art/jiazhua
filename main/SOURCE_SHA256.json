@@ -1,0 +1,427 @@
+﻿[
+    {
+        "path":  ".gitignore",
+        "sha256":  "84FC43D5A4C0A60C5752C9719C8049D310699D222749ABC31579AABE35D8AA14",
+        "bytes":  27
+    },
+    {
+        "path":  "app/app_config.c",
+        "sha256":  "0596403C7D2E9C32F893E0DBE001BCD17FD5D7E98FB13F2ADECE879508E3ECE2",
+        "bytes":  498
+    },
+    {
+        "path":  "app/app_health.c",
+        "sha256":  "4978F94EBA4D629285B25DE4A734992C03BEA6D9E921BFF54E3B5F14A51486CA",
+        "bytes":  1993
+    },
+    {
+        "path":  "app/app_runtime.c",
+        "sha256":  "1AA3BDCFC679D89BF2CCE8B41A8DA1FDB91BDBDBE9CE6EC03B0DE76626E934C9",
+        "bytes":  18140
+    },
+    {
+        "path":  "app/app_startup.c",
+        "sha256":  "327C6A51B790E95F537BD15F70A838A59BD93DB4FF96B0F1E6CB1F32989267E7",
+        "bytes":  6028
+    },
+    {
+        "path":  "app/main.c",
+        "sha256":  "8146D0D43780766339D7D06D0DEBBCA0C6E9008DA138AEB028403E4607F57375",
+        "bytes":  236
+    },
+    {
+        "path":  "boards/gripper6264/board.h",
+        "sha256":  "DF28307CC34E3CBAD396B3EF9B2C4D70E05A0302E657730612D28599B90BBA96",
+        "bytes":  210
+    },
+    {
+        "path":  "boards/gripper6264/CMakeLists.txt",
+        "sha256":  "1228C013AEC87B9EF769E488B7EA0C2E8291462C9E5EBE72CED947E26D62DA3B",
+        "bytes":  83
+    },
+    {
+        "path":  "boards/gripper6264/gripper6264.yaml",
+        "sha256":  "0D8B76F334A93221D2CE52586C0AED87A2BFC65B393DECCDDF83F4E695F8267A",
+        "bytes":  323
+    },
+    {
+        "path":  "bsp/gw_board_config.h",
+        "sha256":  "A3D6F114351410B5FF90A1B00D4019396AA3DFD8443B07E543E6E4EBFA1C6757",
+        "bytes":  1347
+    },
+    {
+        "path":  "bsp/gw_board_io.h",
+        "sha256":  "6B2D45A52F15139B8BA098A808EAAE55011CDD11F78906040DA9F8B0FB95F318",
+        "bytes":  1632
+    },
+    {
+        "path":  "bsp/gw_force_profile.h",
+        "sha256":  "BA101262A52193014809804D305F207F0CDCCA38F590DE6867361B022685D79D",
+        "bytes":  2108
+    },
+    {
+        "path":  "bsp/gw_os_freertos.c",
+        "sha256":  "859A4F67F141694076C99B991CA9332C95A165C360C9B34865592F6BF92B8146",
+        "bytes":  6290
+    },
+    {
+        "path":  "bsp/gw_os_freertos.h",
+        "sha256":  "84C633A4C9D583E07E486338CE6FFA4DE2EF17E93E7321E1AEC4380470C31881",
+        "bytes":  321
+    },
+    {
+        "path":  "bsp/gw_port_hpm.c",
+        "sha256":  "6D8CDC67E5CA5735A084EB634FCB0BB1B2CB478CBA47BD5DF36DC314AFF8A522",
+        "bytes":  37932
+    },
+    {
+        "path":  "bsp/gw_spi_dma.c",
+        "sha256":  "32C0656748D11B052AD614E398BCDFB01A8E36A4CDF5D4C7DC5FEEB87130A768",
+        "bytes":  12931
+    },
+    {
+        "path":  "bsp/gw_spi_dma.h",
+        "sha256":  "8CCAAE918D76C600F832D3807F8F266AC031504428173E6B2DEA3C3151498590",
+        "bytes":  1037
+    },
+    {
+        "path":  "bsp/gw_uart_dma.c",
+        "sha256":  "D93195D24992FA1515E9AD2ABA8C9D9F520352D324D94273D4ACD4106CE4B507",
+        "bytes":  12140
+    },
+    {
+        "path":  "bsp/gw_uart_dma.h",
+        "sha256":  "DEE4741B0778B2906BAFCFC1F1CCE790CDF98765A74245DE0151B5D71661FC9B",
+        "bytes":  2225
+    },
+    {
+        "path":  "CMakeLists.txt",
+        "sha256":  "890782529188B37245630EFA83D0950B2F03C843FFD290DB23E33524E014245D",
+        "bytes":  1145
+    },
+    {
+        "path":  "docs/board_notes.md",
+        "sha256":  "2573840AAF937481BC15EE4DAB55AAD70C11A13E35FB37A000E7109C8D5176C7",
+        "bytes":  12427
+    },
+    {
+        "path":  "docs/design_v04.md",
+        "sha256":  "5BEECA2AFB53BBD2271F29FBB876A57263EA461933686304F6AE13E7AB879105",
+        "bytes":  74279
+    },
+    {
+        "path":  "docs/diagnostics.md",
+        "sha256":  "85DCF6CA1B6055C8C75993BA1F236B5B5904EBED7259D85CAD734B85F145F41C",
+        "bytes":  6576
+    },
+    {
+        "path":  "docs/dma_acquisition.md",
+        "sha256":  "2B4E8363ED02B4B0708A994B6AFADD09C8DD84A039F03B0F5993419E4D75EE63",
+        "bytes":  6710
+    },
+    {
+        "path":  "docs/force_previous_parser.md",
+        "sha256":  "0FD16A429AA1DD28D147D4358E8B26B0316E55184995B4736E35FC2B7C15DB87",
+        "bytes":  6056
+    },
+    {
+        "path":  "docs/host_tools.md",
+        "sha256":  "8EBC5454439096D4D63A97D90F86E6B27F46D02D4158B0B7ACF44B7248D20027",
+        "bytes":  4948
+    },
+    {
+        "path":  "docs/rtos_health.md",
+        "sha256":  "49B439FD7222765F23708C3F39EA519BCEF5CD7C3041D87B5586EC88ED710F60",
+        "bytes":  9563
+    },
+    {
+        "path":  "docs/validation.md",
+        "sha256":  "0DAC41CC40D39C1C538332B23C2C2DED4AC6D836E13A928A989EDB3A5AE12ECC",
+        "bytes":  5334
+    },
+    {
+        "path":  "drivers/ft_stream.c",
+        "sha256":  "C64B8C40E7D610A3CDDBC90D3D1CC8EA83123B0B2778C03C3694A78A55D82367",
+        "bytes":  14704
+    },
+    {
+        "path":  "drivers/ft_stream.h",
+        "sha256":  "AFE5C49CFD53D7292F5D74AF8FB64B2BDFA0F135CDF20543392C9EEABD4F82F9",
+        "bytes":  3184
+    },
+    {
+        "path":  "drivers/gw_sensor_drivers.h",
+        "sha256":  "16BFC4F13FB1BC1C837C42F04553A55F1F540E6B480BA9A9BBE4B0AF4A460F53",
+        "bytes":  292
+    },
+    {
+        "path":  "drivers/icm45686.c",
+        "sha256":  "8F83C63582055B807BEF631EE7089279A852A80408BF9C9726EEFA6D2F38F4E5",
+        "bytes":  18471
+    },
+    {
+        "path":  "drivers/motor/hemm_codec.c",
+        "sha256":  "60BD4A695827A5FE4A15C5112B4FE5DECD2BEE0A6D70AE9C15BE8A012426391D",
+        "bytes":  2672
+    },
+    {
+        "path":  "drivers/motor/hemm_identity.c",
+        "sha256":  "84A1FE14FC54E220C071247189312B8CA402019B123FF43488B1C968ED95BD7E",
+        "bytes":  1339
+    },
+    {
+        "path":  "drivers/paxini3025.c",
+        "sha256":  "5B002BC6796438543F713E533AC3C83D32642651523970C79CCAEF1925B6B737",
+        "bytes":  4993
+    },
+    {
+        "path":  "include/FreeRTOSConfig.h",
+        "sha256":  "AB4C1333B7B1516F3A203F771716C9EA31506272816F8AB4ACCCC50FB20F62BE",
+        "bytes":  2046
+    },
+    {
+        "path":  "include/gw_core.h",
+        "sha256":  "D4739A673168610DE4A6D0B03BC4B67D51DF5AA4E434DC3465C26292648C25C4",
+        "bytes":  1651
+    },
+    {
+        "path":  "include/gw_health.h",
+        "sha256":  "0645C7417C7E3CC80C2B8BE2A7C3474B9FAC1F254AAC29C2A57DD64F733FD13A",
+        "bytes":  963
+    },
+    {
+        "path":  "include/gw_hemm.h",
+        "sha256":  "C744C748689B473235660C18F1DDFE652DA95A59E237E4DD4349F2E2DAB4325B",
+        "bytes":  1243
+    },
+    {
+        "path":  "include/gw_hemm_identity.h",
+        "sha256":  "8BB6A8AF83FE16711C1F3850F9AA19CAAF4233AF90729C6C6050BEDFAB72EBEA",
+        "bytes":  634
+    },
+    {
+        "path":  "include/gw_imu_startup.h",
+        "sha256":  "0D84D04A2D86DF6D19F2335B3C25236CAE4B91F6CAB1ECA4243489A59021921B",
+        "bytes":  1583
+    },
+    {
+        "path":  "include/gw_motor.h",
+        "sha256":  "C26E505D1BE060907C3690E550D7493B8BD91CE370755C83EBDE47F9E4692698",
+        "bytes":  1299
+    },
+    {
+        "path":  "include/gw_port.h",
+        "sha256":  "C20DD2E2DDF7C48A18770BD35DC717BFF0720E5757B92B22D1013AB4FF045BB4",
+        "bytes":  1573
+    },
+    {
+        "path":  "include/gw_protocol.h",
+        "sha256":  "415FA84437D89B955573C77C129CC453081BBE1328EE4317C9DF0C258EB45821",
+        "bytes":  893
+    },
+    {
+        "path":  "include/gw_startup.h",
+        "sha256":  "EE4E628FFDC28430D5A7C231BABD518BB3B60301BA4F6B3681FBB18A04B57BDB",
+        "bytes":  551
+    },
+    {
+        "path":  "include/gw_types.h",
+        "sha256":  "66657B337ACB5CDE2AD45CEC5A437099C1AC48560F7A5945A16661183469E528",
+        "bytes":  3186
+    },
+    {
+        "path":  "protocol/gw_protocol.c",
+        "sha256":  "DF82F9AD448B3711FF3DE3C0CA8B009BCA7CFA18AFE75B1F5AE5B447052A10D1",
+        "bytes":  6871
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "64893A10848F8C29E64CC3775BB6C0248967B7B18218EBB4A833244176CC2A91",
+        "bytes":  12985
+    },
+    {
+        "path":  "scripts/build.ps1",
+        "sha256":  "572FDE613422C9B280E3A18601F7BBDC5626BFDB5B936F316CAF6839260D53EB",
+        "bytes":  993
+    },
+    {
+        "path":  "scripts/test.ps1",
+        "sha256":  "25FD07B4CE80C177486E021A0843ADBE5918946840582CD876B5C10446FD3486",
+        "bytes":  2555
+    },
+    {
+        "path":  "services/motor_bridge.c",
+        "sha256":  "65FE825A4E3C0701B56ADEF60BBDE40F7B6F3971B4A5EA89F0506782436CDA88",
+        "bytes":  17103
+    },
+    {
+        "path":  "services/sensor_mailbox.c",
+        "sha256":  "921240069C30D1966FAE08E1FF52D455A5E510159100171B17CFAECEAC3123B8",
+        "bytes":  1728
+    },
+    {
+        "path":  "services/sensor_report.c",
+        "sha256":  "3A563D9E2A0D7312219DF6B8CE6A07F8B775AD3D85F489893FD660ADADCC93CE",
+        "bytes":  3229
+    },
+    {
+        "path":  "services/sensor_store.c",
+        "sha256":  "13D1FAD67867C576EA9A3E648ECE2B5CD3D788A3DD100450ADB6BB22BA41020E",
+        "bytes":  2049
+    },
+    {
+        "path":  "tests/fake_force_io.c",
+        "sha256":  "11A8788DBE8C6CE4E0E9590D821049DF219D61C6ECF7AEFBA0EFC1141C2D1EF6",
+        "bytes":  2595
+    },
+    {
+        "path":  "tests/fake_force_io.h",
+        "sha256":  "9471E6B8AB0EED824FCFBC4EAECD93FBD982C14D2892A7EFE0EDB2175A312655",
+        "bytes":  536
+    },
+    {
+        "path":  "tests/fake_port.c",
+        "sha256":  "6201AF6C0E1979547F31A1B5C19C7CD09AD1A4A92CF567B5B99C97B2148C67AE",
+        "bytes":  2084
+    },
+    {
+        "path":  "tests/fake_port.h",
+        "sha256":  "4D74C434465F11F5D29B971749E811A6921294DCBD7851D61BCC9EF266670562",
+        "bytes":  335
+    },
+    {
+        "path":  "tests/test_can_recovery_extract.py",
+        "sha256":  "9AC5176E0B5EBDDBAA6369A85424D8478F74EA5AA081E25BF2E2A3F00E3F90A6",
+        "bytes":  8584
+    },
+    {
+        "path":  "tests/test_core.c",
+        "sha256":  "305B498B18734DE723DC6E344E5586D06E8726832B2818BC3FF0A070AD337C65",
+        "bytes":  9866
+    },
+    {
+        "path":  "tests/test_force.c",
+        "sha256":  "A3EA972A4CB1644D336260EBA6A205869F3A1FCDF7F2C8AE746467D566DB9C1C",
+        "bytes":  22209
+    },
+    {
+        "path":  "tests/test_health.c",
+        "sha256":  "A9EE36C20A89B285BA69C5E9E73B6A656193BB6010A28931F3EB12A31C1B2529",
+        "bytes":  2287
+    },
+    {
+        "path":  "tests/test_host.py",
+        "sha256":  "42E87F85B18C643C27F147F17965A904FB28691F621F67720472CC480F13B0E3",
+        "bytes":  9428
+    },
+    {
+        "path":  "tests/test_imu_startup.c",
+        "sha256":  "0B2771708A23EE2555BD5EE55B399F8CD510B514E4E6C954AF65C231D3DA2537",
+        "bytes":  7709
+    },
+    {
+        "path":  "tests/test_main.c",
+        "sha256":  "7D819859105A7AE037EDD7BF57B54EF35E3F380D983738EEC1E25EB107D5DF74",
+        "bytes":  504
+    },
+    {
+        "path":  "tests/test_motor.c",
+        "sha256":  "CEB28C2FB24A7B6383C2203D3CDC352D02E357A3C04B0D8E0C3617D1ECA0DDD7",
+        "bytes":  13812
+    },
+    {
+        "path":  "tests/test_protocol.c",
+        "sha256":  "0E23FEE776EF52FBC7852000D866D1378B80C313D0678723FD4A0DBCE4DBB317",
+        "bytes":  6080
+    },
+    {
+        "path":  "tests/test_spi_dma_extract.py",
+        "sha256":  "C5F05CCE864A5FE4FF1C53B6FBC6459A4F4A13B71D36E0526DD94A932E3011BA",
+        "bytes":  12685
+    },
+    {
+        "path":  "tests/test_startup.c",
+        "sha256":  "C4ED7D8E5EFC113A38992E7452E9BB7169B4CEF495129F146F051ED8BEDFC0A4",
+        "bytes":  3549
+    },
+    {
+        "path":  "tests/test_uart_bridge_extract.py",
+        "sha256":  "2B4BE0588AB70DE9B6CDF2D118E1B2BBC43B4B730A91CD55CC63E324C68392B0",
+        "bytes":  7467
+    },
+    {
+        "path":  "tests/test_uart_dma.c",
+        "sha256":  "268A0A4645CD9EB6C62C962F64AD22A99C6DE180A484D705A93D6E394F219F61",
+        "bytes":  8352
+    },
+    {
+        "path":  "tests/test_uart_dma_extract.py",
+        "sha256":  "25934F90E14FD03E56BF67E76EDB1D1E1D5B4C5FF021CEBB7D4AFC17F5C8233B",
+        "bytes":  1834
+    },
+    {
+        "path":  "tests/uart_dma_fake/mock.h",
+        "sha256":  "6A1BA04466D213B6D383EBBCF029CD7241AEBEC8DA3F5C7814268A70500085F0",
+        "bytes":  2699
+    },
+    {
+        "path":  "tools/bandwidth_budget.py",
+        "sha256":  "91D34BAA03E1911B245FBEE9557222B04944A50B8FC31F1FA0AFEDD062FD921A",
+        "bytes":  3026
+    },
+    {
+        "path":  "tools/can0_host.py",
+        "sha256":  "1AF5DC6BEFED9827A83CEBFD2B992E270BABEC3FC3E933176857D6421F0BB801",
+        "bytes":  24344
+    },
+    {
+        "path":  "tools/replay_sources.py",
+        "sha256":  "3C85315FAF23163DB454F16C56282B57E1F57A42535CFD6CB45696713FEBFC3E",
+        "bytes":  7767
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu.h",
+        "sha256":  "2FA95D35B7B422FE6A70A69871B95F4FC3C80CA4733F5B30DE5F46B691B5DE6C",
+        "bytes":  1453
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_defs.h",
+        "sha256":  "BB2B6BA4F7D00101BC236B89AB04C8144B76CE5F7E0B46C06B70D8CBF3390A3F",
+        "bytes":  24107
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_driver.c",
+        "sha256":  "CBA5A3AB382AB0081DD2A6E306421CF17FFF0DA41ECB36BA029C7EE5A108357A",
+        "bytes":  22653
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_driver.h",
+        "sha256":  "28FF7DF377A05EE69CD6EC3DED5347A8DB2E49A0DF93CDF69AAA0E905A37C6EE",
+        "bytes":  11738
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_regmap_le.h",
+        "sha256":  "876657A4EF7A8259AC03B5A1FB0C2FAFE435AF98BD252F6FA1EDB4D2D1CC2B4C",
+        "bytes":  65389
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_transport.c",
+        "sha256":  "C905EF6F3A7FD626BC714E76D201E2CC77648E1DAFD7DF660601497A800C6D32",
+        "bytes":  4959
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_transport.h",
+        "sha256":  "B7F58E773ECC4F8A7EDE4D98DAD2561AAFE4E9E7568DD387389EE6AEAC2156AD",
+        "bytes":  4455
+    },
+    {
+        "path":  "vendor/icm45686/inv_imu_version.h",
+        "sha256":  "7ABE61AA30F0CD44E47AE0FBD736D403124E8385A397C712EB6693856DCDB688",
+        "bytes":  929
+    },
+    {
+        "path":  "vendor/README.md",
+        "sha256":  "9248BD8126ACCC55CBFD567EBAD612ADE61B9EB7D73009BEBED97F8E77CE0EB7",
+        "bytes":  774
+    }
+]

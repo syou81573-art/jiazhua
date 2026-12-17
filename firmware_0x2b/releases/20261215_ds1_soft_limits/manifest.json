@@ -1,0 +1,40 @@
+{
+  "release": "20261215_ds1_soft_limits",
+  "created_local": "2026-12-15T17:22:31.926857+08:00",
+  "source_build": "build/firmware/output",
+  "files": {
+    "demo.bin": {
+      "size": 110408,
+      "sha256": "0c562b495eea977138c927d505311eaf14fa02dbbcb38fc631be9fd0d7bc9910"
+    },
+    "demo.elf": {
+      "size": 1968548,
+      "sha256": "bc0e5eda953288633381bb214cd1a33baa7db4fbda2bb75e7df6c11e16a47588"
+    },
+    "boot.bin": {
+      "size": 122696,
+      "sha256": "75606a834187e8d7ef9df74af421ebc3870612cda1182f39f7570c33dddf3ae9"
+    }
+  },
+  "boot_image_generator": "tools/device.py:boot_image",
+  "boot_payload_offset": 12288,
+  "elf_bin_load_bytes_verified": true,
+  "boot_payload_matches_demo_bin": true,
+  "spi0_sclk_pa30_ds": 1,
+  "source_checks": {
+    "bsp/gw_port_hpm.c": {
+      "size": 37617,
+      "sha256": "ab04e660bc60e57a2073ecb30b72ff6fc26b22fdf6097eadad549362a539c893"
+    },
+    "modules/motor/motor.c": {
+      "size": 19519,
+      "sha256": "ffa71b93fcf9bfa29ddcec5a88db7c363fa954b197371d6330ac9ee63f114bc2"
+    },
+    "modules/motor/product_profile.h": {
+      "size": 949,
+      "sha256": "d996ad86980afff770638273a70f7a5dc47f6be963526bcc93ac9e58a97c78ef"
+    }
+  },
+  "hardware_accessed_for_packaging": false,
+  "hardware_verification": "Not performed by packaging; tracked separately by the root agent."
+}

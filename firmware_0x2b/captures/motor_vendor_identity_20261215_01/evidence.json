@@ -1,0 +1,124 @@
+{
+  "time": "2026-12-15T15:10:14.054871+08:00",
+  "method": "J-Link sysbus. Stopped motor only. Clear identity.valid cache byte through masked 32-bit write; firmware sends native query. Read completed RX ring slot twice. No halt/reset/Flash/configuration/motion writes.",
+  "image_match": true,
+  "image_sha256": "5c484d190a6878a1bdba29846d30bee478f6caaadf57a9d4ed0630bfd96e7cbf",
+  "before": {
+    "state": 3,
+    "faults": 1,
+    "inhibited": 1,
+    "stop_requested": 0,
+    "target.valid": 0,
+    "target.base": 256,
+    "control_mhz": 200000,
+    "feedback_mhz": 200000,
+    "reference": 0.0,
+    "zero": 0.0,
+    "identity.valid": 1,
+    "latest.mode": 0,
+    "target": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": false
+    },
+    "accepted": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": true
+    },
+    "prepared": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": true
+    }
+  },
+  "identity_response": {
+    "id": "0x0002E001",
+    "length": 32,
+    "extended": true,
+    "fd": true,
+    "brs": false,
+    "data": "1B 3E 01 02 01 01 04 01 00 68 04 00 00 00 01 20 00 11 00 0C 4B 35 34 38 38 36 30 01 00 00 00 00",
+    "time_us": 812844720
+  },
+  "identity_decoded": {
+    "application_version": "0x0102013E",
+    "boot_version": "0x00010401",
+    "board_id": "0x00000468",
+    "region": 0,
+    "application_valid": 1,
+    "uid": "200011000C4B353438383630",
+    "node": 1
+  },
+  "after": {
+    "state": 3,
+    "faults": 1,
+    "inhibited": 1,
+    "stop_requested": 0,
+    "target.valid": 0,
+    "target.base": 256,
+    "control_mhz": 200000,
+    "feedback_mhz": 200000,
+    "reference": 0.0,
+    "zero": 0.0,
+    "identity.valid": 1,
+    "latest.mode": 0,
+    "target": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": false
+    },
+    "accepted": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": true
+    },
+    "prepared": {
+      "base": 256,
+      "seq": 3946,
+      "values": [
+        2.0,
+        1.0,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "valid": true
+    }
+  }
+}

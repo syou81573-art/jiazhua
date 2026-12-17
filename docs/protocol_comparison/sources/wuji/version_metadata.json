@@ -1,0 +1,13 @@
+{
+  "retrieved_date": "2026-12-11",
+  "old_repository": "wuji-technology/wujihandpy",
+  "old_archived": true,
+  "old_main_commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+  "old_main_commit_date": "2026-08-24T09:33:49Z",
+  "old_latest_release": "v1.8.0",
+  "new_repository": "wuji-technology/wuji-sdk",
+  "new_release": "v2026.12.7",
+  "new_release_commit": "9bf6936f18f8504954fd260935042170981843da",
+  "new_release_date": "2026-12-07T03:21:51Z",
+  "disclaimer": "Hand 1 USB motor protocol, Hand 1 tactile USB CDC protocol, and Hand 2 Ethernet/UDP SDK are distinct interfaces. Public Hand 2 byte-level packet framing/checksum specification was not found in inspected official docs/repository."
+}

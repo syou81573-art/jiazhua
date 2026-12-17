@@ -1,0 +1,17 @@
+/build/
+/captures/
+/tmp/
+/.venv/
+/.uv-cache/
+__pycache__/
+*.pyc
+
+# Portable bundles include duplicate sources, SDKs, and Python runtimes.
+/output/
+
+# Keep validation summaries while excluding high-volume raw captures.
+/firmware_0x2b/captures/**/*.jsonl
+/firmware_0x2b/captures/**/wire.log
+/firmware_0x2b/captures/initial_can_raw/heartbeat_can.txt
+/win_host/validation/**/*.jsonl
+/win_host/validation/**/wire.log

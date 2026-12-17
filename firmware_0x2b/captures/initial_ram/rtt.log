@@ -1,0 +1,7 @@
+HPM6264 firmware 0x2B; CAN0=1M/5M; watchdog disabled
+BOOT peripherals initialized
+BOOT starting scheduler; watchdog disabled
+BOOT COMM started
+BOOT SENSOR started
+BOOT HEALTH started
+BOOT HEALTH baseline collected

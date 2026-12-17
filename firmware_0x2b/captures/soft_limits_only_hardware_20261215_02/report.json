@@ -1,0 +1,2768 @@
+{
+  "phase": "verify",
+  "errors": [],
+  "checks": [
+    "all_12_configuration_keys_preserved",
+    "caps_and_0x42_finite_input_domain",
+    {
+      "mode": "position",
+      "target": -3.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 259,
+        "time_us": 37549895,
+        "received_us": 229937921000,
+        "raw": "2b00030147f73c02030001020401000017000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 260,
+        "detail0": 23
+      }
+    },
+    {
+      "mode": "position",
+      "target": 3.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 262,
+        "time_us": 37957023,
+        "received_us": 229938328000,
+        "raw": "2b0006019f2d430203000102070100001a000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 263,
+        "detail0": 26
+      }
+    },
+    {
+      "mode": "position",
+      "target": 4.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 265,
+        "time_us": 38346851,
+        "received_us": 229938718000,
+        "raw": "2b00090163204902030001020a0100001d000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 266,
+        "detail0": 29
+      }
+    },
+    {
+      "mode": "position",
+      "target": -3.5,
+      "expected_status": 8,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 268,
+        "time_us": 38753802,
+        "received_us": 229939125000,
+        "raw": "2b000c010a564f02080001020d01000020000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 8,
+        "source": 1,
+        "severity": 2,
+        "counter": 269,
+        "detail0": 32
+      }
+    },
+    {
+      "mode": "position",
+      "target": 4.5,
+      "expected_status": 8,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 271,
+        "time_us": 39163354,
+        "received_us": 229939531000,
+        "raw": "2b000f01da955502080001021001000023000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 8,
+        "source": 1,
+        "severity": 2,
+        "counter": 272,
+        "detail0": 35
+      }
+    },
+    {
+      "mode": "mit",
+      "target": -3.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 274,
+        "time_us": 39553232,
+        "received_us": 229939921000,
+        "raw": "2b001201d0885b02030001021301000026000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 275,
+        "detail0": 38
+      }
+    },
+    {
+      "mode": "mit",
+      "target": 3.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 277,
+        "time_us": 39957263,
+        "received_us": 229940328000,
+        "raw": "2b0015010fb36102030001021601000029000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 278,
+        "detail0": 41
+      }
+    },
+    {
+      "mode": "mit",
+      "target": 4.0,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 280,
+        "time_us": 40347540,
+        "received_us": 229940718000,
+        "raw": "2b00180194a7670203000102190100002c000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 281,
+        "detail0": 44
+      }
+    },
+    {
+      "mode": "mit",
+      "target": -3.5,
+      "expected_status": 8,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 283,
+        "time_us": 40753396,
+        "received_us": 229941125000,
+        "raw": "2b001b01f4d86d02080001021c0100002f000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 8,
+        "source": 1,
+        "severity": 2,
+        "counter": 284,
+        "detail0": 47
+      }
+    },
+    {
+      "mode": "mit",
+      "target": 4.5,
+      "expected_status": 8,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 286,
+        "time_us": 41144604,
+        "received_us": 229941515000,
+        "raw": "2b001e011cd17302080001021f01000032000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 8,
+        "source": 1,
+        "severity": 2,
+        "counter": 287,
+        "detail0": 50
+      }
+    },
+    {
+      "mode": "position",
+      "target": -3.5,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 289,
+        "time_us": 41553280,
+        "received_us": 229941921000,
+        "raw": "2b002101800d7a02030001022201000037000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 290,
+        "detail0": 55
+      }
+    },
+    {
+      "mode": "position",
+      "target": 4.5,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 292,
+        "time_us": 41956911,
+        "received_us": 229942328000,
+        "raw": "2b0024012f36800203000102250100003a000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 293,
+        "detail0": 58
+      }
+    },
+    {
+      "mode": "mit",
+      "target": -3.5,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 295,
+        "time_us": 42347645,
+        "received_us": 229942718000,
+        "raw": "2b0027017d2c860203000102280100003d000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 296,
+        "detail0": 61
+      }
+    },
+    {
+      "mode": "mit",
+      "target": 4.5,
+      "expected_status": 3,
+      "event": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 298,
+        "time_us": 42754352,
+        "received_us": 229943125000,
+        "raw": "2b002a0130618c02030001022b01000040000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 3,
+        "source": 1,
+        "severity": 2,
+        "counter": 299,
+        "detail0": 64
+      }
+    },
+    "both_modes_soft_limits_enforced_and_disableable_while_stopped"
+  ],
+  "clear_stop_sent": false,
+  "save_sent": false,
+  "physical_travel_tested": false,
+  "identity": {
+    "id": 1057,
+    "base": 1056,
+    "node": 1,
+    "name": "IDENTITY",
+    "version": 43,
+    "flags": 1,
+    "seq": 1,
+    "time_us": 37285105,
+    "received_us": 229937656000,
+    "raw": "2b010100f1ec3802011d0000010000000000010050363742343591f3011a67000000a7d000000000000000000000000000000000770e20550100000000000000",
+    "error_passive": false,
+    "identity_valid_mask": 29,
+    "product_id": 1,
+    "app_version": 65536,
+    "uid": [
+      1110914640,
+      4086379828,
+      6756865,
+      3500605440
+    ],
+    "serial_number": "",
+    "boot_id": 1428164215,
+    "cfg_revision": 1,
+    "last_action_id": 0
+  },
+  "initial_stopped": {
+    "heartbeat": {
+      "id": 353,
+      "base": 352,
+      "node": 1,
+      "name": "HEARTBEAT",
+      "version": 43,
+      "flags": 0,
+      "seq": 373,
+      "time_us": 37333358,
+      "received_us": 229937703000,
+      "raw": "2b0075016ea93902770e2055b4910000ff090000",
+      "error_passive": false,
+      "boot_id": 1428164215,
+      "uptime_ms": 37300,
+      "ready_mask": 255,
+      "state": 9,
+      "fault_mask": 0,
+      "runtime_state": 1,
+      "motor_state": 0,
+      "stop_confirmed": true,
+      "control_allowed": false
+    },
+    "motor": {
+      "id": 385,
+      "base": 384,
+      "node": 1,
+      "name": "MOTOR_STATE",
+      "version": 43,
+      "flags": 1,
+      "seq": 7476,
+      "time_us": 37403954,
+      "received_us": 229937765000,
+      "raw": "2b01341d32bd3a0200000000000000000000470000000000c1ca1940000000000bd7a3bb00000000000000000000000000000842000000000000000001000000",
+      "error_passive": false,
+      "position": 2.4030001163482666,
+      "velocity": 0.0,
+      "estimated_torque": -0.005000000353902578,
+      "bus_current": 0.0,
+      "bus_voltage": 0.0,
+      "motor_temperature": 0.0,
+      "driver_temperature": 34.0,
+      "tracking_error": 0.0,
+      "command_base": 0,
+      "control_mode": 0,
+      "motor_state": 0,
+      "cmd_seq": 0,
+      "valid_mask": 71,
+      "axis_fault_mask": 0,
+      "cmd_submit_us": 0,
+      "cfg_revision": 1
+    }
+  },
+  "caps": {
+    "id": 1121,
+    "base": 1120,
+    "node": 1,
+    "name": "CAPS",
+    "version": 43,
+    "flags": 0,
+    "seq": 3,
+    "time_us": 37411354,
+    "received_us": 229937781000,
+    "raw": "2b0003001ada3a02000000000100000007000000400d0300ffff7fffffff7f7f000010410000c84200004040000048420000a040400d0300204e0000c7000000",
+    "error_passive": false,
+    "control_capabilities": 7,
+    "max_control_mHz": 200000,
+    "position_min": -3.4028234663852886e+38,
+    "position_max": 3.4028234663852886e+38,
+    "velocity_max": 9.0,
+    "acceleration_max": 100.0,
+    "torque_max": 3.0,
+    "kp_max": 50.0,
+    "kd_max": 5.0,
+    "max_feedback_mHz": 200000,
+    "feedback_fresh_us": 20000,
+    "physical_quantity_mask": 199,
+    "status": 0,
+    "cfg_revision": 1,
+    "status_name": "OK"
+  },
+  "original_config": {
+    "0x1": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 4,
+      "time_us": 37412221,
+      "received_us": 229937781000,
+      "raw": "2b0004007ddd3a020100000001000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 1,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x2": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 5,
+      "time_us": 37413104,
+      "received_us": 229937781000,
+      "raw": "2b000500f0e03a020200000001000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 2,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x3": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 6,
+      "time_us": 37414104,
+      "received_us": 229937781000,
+      "raw": "2b000600d8e43a02030000000100000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 3,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x4": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 7,
+      "time_us": 37415104,
+      "received_us": 229937781000,
+      "raw": "2b000700c0e83a02040000000100000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 4,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x5": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 8,
+      "time_us": 37416354,
+      "received_us": 229937781000,
+      "raw": "2b000800a2ed3a0205000000010000000f000000000000000000000000000000",
+      "error_passive": false,
+      "key": 5,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 15,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x6": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 9,
+      "time_us": 37417064,
+      "received_us": 229937781000,
+      "raw": "2b00090068f03a020600000001000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 6,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x7": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 10,
+      "time_us": 37417776,
+      "received_us": 229937781000,
+      "raw": "2b000a0030f33a020700000001000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 7,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x8": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 11,
+      "time_us": 37418556,
+      "received_us": 229937781000,
+      "raw": "2b000b003cf63a020800000301000000400d0300400d03000000000000000000",
+      "error_passive": false,
+      "key": 8,
+      "operation": 0,
+      "value_type": 3,
+      "cfg_revision": 1,
+      "value0": 200000,
+      "value1": 200000,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x10": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 12,
+      "time_us": 37419274,
+      "received_us": 229937781000,
+      "raw": "2b000c000af93a02100000000100000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 16,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x20": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 13,
+      "time_us": 37420273,
+      "received_us": 229937781000,
+      "raw": "2b000d00f1fc3a022000000201000000f366dfbfaa611c400000000000000000",
+      "error_passive": false,
+      "key": 32,
+      "operation": 0,
+      "value_type": 2,
+      "cfg_revision": 1,
+      "value0": -1.7453292608261108,
+      "value1": 2.4434609413146973,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x21": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 14,
+      "time_us": 37421431,
+      "received_us": 229937781000,
+      "raw": "2b000e0077013b02210000000100000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 33,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 1,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x22": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 15,
+      "time_us": 37422354,
+      "received_us": 229937781000,
+      "raw": "2b000f0012053b0222000001010000000000803f000000000000000000000000",
+      "error_passive": false,
+      "key": 34,
+      "operation": 0,
+      "value_type": 1,
+      "cfg_revision": 1,
+      "value0": 1.0,
+      "value1": 0.0,
+      "status": 0,
+      "status_name": "OK"
+    }
+  },
+  "config_state_before": {
+    "id": 1569,
+    "base": 1568,
+    "node": 1,
+    "name": "CONFIG",
+    "version": 43,
+    "flags": 0,
+    "seq": 16,
+    "time_us": 37423104,
+    "received_us": 229937781000,
+    "raw": "2b00100000083b02300000000100000000000000000000000000000000000000",
+    "error_passive": false,
+    "key": 48,
+    "operation": 0,
+    "value_type": 0,
+    "cfg_revision": 1,
+    "value0": 0,
+    "value1": 0,
+    "status": 0,
+    "status_name": "OK"
+  },
+  "position_capability_config": {
+    "id": 1569,
+    "base": 1568,
+    "node": 1,
+    "name": "CONFIG",
+    "version": 43,
+    "flags": 0,
+    "seq": 17,
+    "time_us": 37424380,
+    "received_us": 229937796000,
+    "raw": "2b001100fc0c3b024200000201000000ffff7fffffff7f7f0000000000000000",
+    "error_passive": false,
+    "key": 66,
+    "operation": 0,
+    "value_type": 2,
+    "cfg_revision": 1,
+    "value0": -3.4028234663852886e+38,
+    "value1": 3.4028234663852886e+38,
+    "status": 0,
+    "status_name": "OK"
+  },
+  "test_soft_range": {
+    "id": 1569,
+    "base": 1568,
+    "node": 1,
+    "name": "CONFIG",
+    "version": 43,
+    "flags": 0,
+    "seq": 19,
+    "time_us": 37426104,
+    "received_us": 229937796000,
+    "raw": "2b001300b8133b022000000202000000000040c0000080400000000000000000",
+    "error_passive": false,
+    "key": 32,
+    "operation": 0,
+    "value_type": 2,
+    "cfg_revision": 2,
+    "value0": -3.0,
+    "value1": 4.0,
+    "status": 0,
+    "status_name": "OK"
+  },
+  "test_soft_enabled": {
+    "id": 1569,
+    "base": 1568,
+    "node": 1,
+    "name": "CONFIG",
+    "version": 43,
+    "flags": 0,
+    "seq": 21,
+    "time_us": 37429017,
+    "received_us": 229937796000,
+    "raw": "2b001500191f3b02210000000300000001000000000000000000000000000000",
+    "error_passive": false,
+    "key": 33,
+    "operation": 0,
+    "value_type": 0,
+    "cfg_revision": 3,
+    "value0": 1,
+    "value1": 0,
+    "status": 0,
+    "status_name": "OK"
+  },
+  "test_soft_disabled": {
+    "id": 1569,
+    "base": 1568,
+    "node": 1,
+    "name": "CONFIG",
+    "version": 43,
+    "flags": 0,
+    "seq": 53,
+    "time_us": 41349395,
+    "received_us": 229941718000,
+    "raw": "2b00350013f17602210000000400000000000000000000000000000000000000",
+    "error_passive": false,
+    "key": 33,
+    "operation": 0,
+    "value_type": 0,
+    "cfg_revision": 4,
+    "value0": 0,
+    "value1": 0,
+    "status": 0,
+    "status_name": "OK"
+  },
+  "restored_config": {
+    "0x1": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 69,
+      "time_us": 43147268,
+      "received_us": 229943515000,
+      "raw": "2b004500046092020100000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 1,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x2": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 70,
+      "time_us": 43149104,
+      "received_us": 229943515000,
+      "raw": "2b004600306792020200000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 2,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x3": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 71,
+      "time_us": 43151604,
+      "received_us": 229943515000,
+      "raw": "2b004700f4709202030000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 3,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x4": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 72,
+      "time_us": 43153017,
+      "received_us": 229943515000,
+      "raw": "2b00480079769202040000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 4,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x5": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 73,
+      "time_us": 43154300,
+      "received_us": 229943515000,
+      "raw": "2b0049007c7b920205000000050000000f000000000000000000000000000000",
+      "error_passive": false,
+      "key": 5,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 15,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x6": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 74,
+      "time_us": 43155004,
+      "received_us": 229943515000,
+      "raw": "2b004a003c7e92020600000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 6,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x7": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 75,
+      "time_us": 43155854,
+      "received_us": 229943515000,
+      "raw": "2b004b008e8192020700000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 7,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x8": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 76,
+      "time_us": 43156669,
+      "received_us": 229943515000,
+      "raw": "2b004c00bd8492020800000305000000400d0300400d03000000000000000000",
+      "error_passive": false,
+      "key": 8,
+      "operation": 0,
+      "value_type": 3,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 200000,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x10": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 77,
+      "time_us": 43157604,
+      "received_us": 229943515000,
+      "raw": "2b004d0064889202100000000500000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 16,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x20": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 78,
+      "time_us": 43158280,
+      "received_us": 229943515000,
+      "raw": "2b004e00088b92022000000205000000f366dfbfaa611c400000000000000000",
+      "error_passive": false,
+      "key": 32,
+      "operation": 0,
+      "value_type": 2,
+      "cfg_revision": 5,
+      "value0": -1.7453292608261108,
+      "value1": 2.4434609413146973,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x21": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 79,
+      "time_us": 43159456,
+      "received_us": 229943531000,
+      "raw": "2b004f00a08f9202210000000500000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 33,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK"
+    },
+    "0x22": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 80,
+      "time_us": 43161240,
+      "received_us": 229943531000,
+      "raw": "2b0050009896920222000001050000000000803f000000000000000000000000",
+      "error_passive": false,
+      "key": 34,
+      "operation": 0,
+      "value_type": 1,
+      "cfg_revision": 5,
+      "value0": 1.0,
+      "value1": 0.0,
+      "status": 0,
+      "status_name": "OK"
+    }
+  },
+  "final_stopped": {
+    "heartbeat": {
+      "id": 353,
+      "base": 352,
+      "node": 1,
+      "name": "HEARTBEAT",
+      "version": 43,
+      "flags": 0,
+      "seq": 433,
+      "time_us": 43333371,
+      "received_us": 229943703000,
+      "raw": "2b00b101fb369502770e205524a90000ff090000",
+      "error_passive": false,
+      "boot_id": 1428164215,
+      "uptime_ms": 43300,
+      "ready_mask": 255,
+      "state": 9,
+      "fault_mask": 0,
+      "runtime_state": 1,
+      "motor_state": 0,
+      "stop_confirmed": true,
+      "control_allowed": false
+    },
+    "motor": {
+      "id": 385,
+      "base": 384,
+      "node": 1,
+      "name": "MOTOR_STATE",
+      "version": 43,
+      "flags": 1,
+      "seq": 8666,
+      "time_us": 43340794,
+      "received_us": 229943703000,
+      "raw": "2b01da21fa53950200000000000000000000470000000000c1ca1940000000000bd7a3bb00000000000000000000000000000842000000000000000005000000",
+      "error_passive": false,
+      "position": 2.4030001163482666,
+      "velocity": 0.0,
+      "estimated_torque": -0.005000000353902578,
+      "bus_current": 0.0,
+      "bus_voltage": 0.0,
+      "motor_temperature": 0.0,
+      "driver_temperature": 34.0,
+      "tracking_error": 0.0,
+      "command_base": 0,
+      "control_mode": 0,
+      "motor_state": 0,
+      "cmd_seq": 0,
+      "valid_mask": 71,
+      "axis_fault_mask": 0,
+      "cmd_submit_us": 0,
+      "cfg_revision": 5
+    }
+  },
+  "summary": {
+    "counts": {
+      "transmitted": 81,
+      "frames": 13858,
+      "EVENT": 46,
+      "HEARTBEAT": 72,
+      "MOTOR_STATE": 1416,
+      "MOTOR_STATE_valid": 1416,
+      "MOTOR_STATE_repeated": 35,
+      "IDENTITY": 1,
+      "IMU": 1417,
+      "IMU_valid": 1417,
+      "FT": 1415,
+      "FT_valid": 1415,
+      "TACT2": 590,
+      "TACT2_valid": 590,
+      "TACT1": 592,
+      "TACT1_valid": 592,
+      "CAPS": 1,
+      "CONFIG": 34,
+      "IMU_repeated": 1,
+      "FT_repeated": 2,
+      "TACT1_repeated": 1
+    },
+    "rates": {
+      "HEARTBEAT": {
+        "generation_hz": 10.0,
+        "received_hz": 10.0,
+        "sample_timestamp_hz": 9.999994285717552
+      },
+      "MOTOR_STATE": {
+        "generation_hz": 200.79466439619696,
+        "received_hz": 200.79466439619696,
+        "sample_timestamp_hz": 195.46429422174427
+      },
+      "IMU": {
+        "generation_hz": 200.50977060322856,
+        "received_hz": 200.50977060322856,
+        "sample_timestamp_hz": 200.2877632669411
+      },
+      "FT": {
+        "generation_hz": 200.6527600397332,
+        "received_hz": 200.6527600397332,
+        "sample_timestamp_hz": 200.0922238096709
+      },
+      "TACT2": {
+        "generation_hz": 83.58166595714488,
+        "received_hz": 83.58166595714488,
+        "sample_timestamp_hz": 83.42785657547488
+      },
+      "TACT1": {
+        "generation_hz": 83.86547467007237,
+        "received_hz": 83.86547467007237,
+        "sample_timestamp_hz": 83.70815512891622
+      }
+    },
+    "last": {
+      "EVENT": {
+        "id": 33,
+        "base": 32,
+        "node": 1,
+        "name": "EVENT",
+        "version": 43,
+        "flags": 0,
+        "seq": 301,
+        "time_us": 43162159,
+        "received_us": 229943531000,
+        "raw": "2b002d012f9a9202000100022e01000000000000000000000000000000000000",
+        "error_passive": false,
+        "event_code": 256,
+        "source": 0,
+        "severity": 2,
+        "counter": 302,
+        "detail0": 0
+      },
+      "HEARTBEAT": {
+        "id": 353,
+        "base": 352,
+        "node": 1,
+        "name": "HEARTBEAT",
+        "version": 43,
+        "flags": 0,
+        "seq": 443,
+        "time_us": 44333362,
+        "received_us": 229944703000,
+        "raw": "2b00bb013279a402770e20550cad0000ff090000",
+        "error_passive": false,
+        "boot_id": 1428164215,
+        "uptime_ms": 44300,
+        "ready_mask": 255,
+        "state": 9,
+        "fault_mask": 0,
+        "runtime_state": 1,
+        "motor_state": 0,
+        "stop_confirmed": true,
+        "control_allowed": false
+      },
+      "MOTOR_STATE": {
+        "id": 385,
+        "base": 384,
+        "node": 1,
+        "name": "MOTOR_STATE",
+        "version": 43,
+        "flags": 1,
+        "seq": 8866,
+        "time_us": 44340964,
+        "received_us": 229944703000,
+        "raw": "2b01a222e496a40200000000000000000000470000000000c1ca1940000000000bd7a3bb00000000000000000000000000000842000000000000000005000000",
+        "error_passive": false,
+        "position": 2.4030001163482666,
+        "velocity": 0.0,
+        "estimated_torque": -0.005000000353902578,
+        "bus_current": 0.0,
+        "bus_voltage": 0.0,
+        "motor_temperature": 0.0,
+        "driver_temperature": 34.0,
+        "tracking_error": 0.0,
+        "command_base": 0,
+        "control_mode": 0,
+        "motor_state": 0,
+        "cmd_seq": 0,
+        "valid_mask": 71,
+        "axis_fault_mask": 0,
+        "cmd_submit_us": 0,
+        "cfg_revision": 5
+      },
+      "IDENTITY": {
+        "id": 1057,
+        "base": 1056,
+        "node": 1,
+        "name": "IDENTITY",
+        "version": 43,
+        "flags": 1,
+        "seq": 1,
+        "time_us": 37285105,
+        "received_us": 229937656000,
+        "raw": "2b010100f1ec3802011d0000010000000000010050363742343591f3011a67000000a7d000000000000000000000000000000000770e20550100000000000000",
+        "error_passive": false,
+        "identity_valid_mask": 29,
+        "product_id": 1,
+        "app_version": 65536,
+        "uid": [
+          1110914640,
+          4086379828,
+          6756865,
+          3500605440
+        ],
+        "serial_number": "",
+        "boot_id": 1428164215,
+        "cfg_revision": 1,
+        "last_action_id": 0
+      },
+      "IMU": {
+        "id": 577,
+        "base": 576,
+        "node": 1,
+        "name": "IMU",
+        "version": 43,
+        "flags": 33,
+        "seq": 8867,
+        "time_us": 44345100,
+        "received_us": 229944718000,
+        "raw": "2b21a3220ca7a402ddf00200fb52fffffdd19500b12b000099f5ffffdfe2ffff3c0f7f0005000000a34d040023000000",
+        "error_passive": false,
+        "values": [
+          0.192733,
+          -0.044293,
+          9.818621,
+          0.011184999999999999,
+          -0.002663,
+          -0.007457,
+          39.0
+        ],
+        "acceleration": [
+          0.192733,
+          -0.044293,
+          9.818621
+        ],
+        "angular_velocity": [
+          0.011184999999999999,
+          -0.002663,
+          -0.007457
+        ],
+        "temperature": 39.0,
+        "valid_mask": 127,
+        "cfg_revision": 5,
+        "source_sample_seq": 282019,
+        "new_sample_count": 35
+      },
+      "FT": {
+        "id": 513,
+        "base": 512,
+        "node": 1,
+        "name": "FT",
+        "version": 43,
+        "flags": 33,
+        "seq": 8866,
+        "time_us": 44339855,
+        "received_us": 229944703000,
+        "raw": "2b21a2228f92a402cdccc4401e85ebbff6281cc0bd7493bca69bc4bc4260e53b8656000005000000040000003f000000",
+        "error_passive": false,
+        "values": [
+          6.150000095367432,
+          -1.8399999141693115,
+          -2.440000057220459,
+          -0.018000001087784767,
+          -0.024000000208616257,
+          0.007000000216066837
+        ],
+        "force": [
+          6.150000095367432,
+          -1.8399999141693115,
+          -2.440000057220459
+        ],
+        "torque": [
+          -0.018000001087784767,
+          -0.024000000208616257,
+          0.007000000216066837
+        ],
+        "valid_mask": 63,
+        "cfg_revision": 5,
+        "source_sample_seq": 22150,
+        "new_sample_count": 4
+      },
+      "TACT2": {
+        "id": 1825,
+        "base": 1824,
+        "node": 1,
+        "name": "TACT2",
+        "version": 43,
+        "flags": 33,
+        "seq": 3691,
+        "time_us": 44340611,
+        "received_us": 229944703000,
+        "error_passive": false,
+        "source_times": [
+          44330372,
+          44332349,
+          44340350,
+          44330937
+        ],
+        "source_flags": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "cfg_tag": 5,
+        "status_3025": 1,
+        "status_2015": 1,
+        "points_3025": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "points_2015": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "force_3025": [
+          0,
+          0,
+          0
+        ],
+        "force_2015": [
+          0,
+          0,
+          0
+        ],
+        "raw_payload": "846da4023d75a4027e94a402b96fa4022121212105000101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "TACT1": {
+        "id": 1793,
+        "base": 1792,
+        "node": 1,
+        "name": "TACT1",
+        "version": 43,
+        "flags": 33,
+        "seq": 3695,
+        "time_us": 44334859,
+        "received_us": 229944703000,
+        "error_passive": false,
+        "source_times": [
+          44323888,
+          44325891,
+          44333871,
+          44324488
+        ],
+        "source_flags": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "cfg_tag": 5,
+        "status_3025": 1,
+        "status_2015": 1,
+        "points_3025": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -2,
+            2,
+            2
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "points_2015": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "force_3025": [
+          0,
+          0,
+          2
+        ],
+        "force_2015": [
+          0,
+          0,
+          0
+        ],
+        "raw_payload": "3054a402035ca4022f7ba4028856a4022121212105000101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020202020202000000000000000000000000000000000000000000fe0202fe0205000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000"
+      },
+      "CAPS": {
+        "id": 1121,
+        "base": 1120,
+        "node": 1,
+        "name": "CAPS",
+        "version": 43,
+        "flags": 0,
+        "seq": 3,
+        "time_us": 37411354,
+        "received_us": 229937781000,
+        "raw": "2b0003001ada3a02000000000100000007000000400d0300ffff7fffffff7f7f000010410000c84200004040000048420000a040400d0300204e0000c7000000",
+        "error_passive": false,
+        "control_capabilities": 7,
+        "max_control_mHz": 200000,
+        "position_min": -3.4028234663852886e+38,
+        "position_max": 3.4028234663852886e+38,
+        "velocity_max": 9.0,
+        "acceleration_max": 100.0,
+        "torque_max": 3.0,
+        "kp_max": 50.0,
+        "kd_max": 5.0,
+        "max_feedback_mHz": 200000,
+        "feedback_fresh_us": 20000,
+        "physical_quantity_mask": 199,
+        "status": 0,
+        "cfg_revision": 1,
+        "status_name": "OK"
+      },
+      "CONFIG": {
+        "id": 1569,
+        "base": 1568,
+        "node": 1,
+        "name": "CONFIG",
+        "version": 43,
+        "flags": 0,
+        "seq": 80,
+        "time_us": 43161240,
+        "received_us": 229943531000,
+        "raw": "2b0050009896920222000001050000000000803f000000000000000000000000",
+        "error_passive": false,
+        "key": 34,
+        "operation": 0,
+        "value_type": 1,
+        "cfg_revision": 5,
+        "value0": 1.0,
+        "value1": 0.0,
+        "status": 0,
+        "status_name": "OK"
+      }
+    },
+    "errors": [],
+    "tactile_groups_dropped": 0,
+    "elapsed_s": 7.23399999999674,
+    "default_rates_hz": {
+      "IMU": 200,
+      "FT": 200,
+      "TACT1": 83.3,
+      "TACT2": 83.3,
+      "HEARTBEAT": 10
+    },
+    "note": "Rates are measured observations; no extra percentage or fixed-duration acceptance threshold."
+  },
+  "passed": true
+}

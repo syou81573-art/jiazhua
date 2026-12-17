@@ -1,0 +1,36 @@
+/* Illustrative memory layout, NOT a complete HPM SDK linker script.
+ * Port the SDK startup symbols, vectors, TLS, init arrays and copy tables first.
+ * Do not use this example to generate a flashable image. */
+ENTRY(_start)
+MEMORY
+{
+    BOOT_RAM (rwx) : ORIGIN = 0x010A0000, LENGTH = 64K
+    HANDOFF (rw)   : ORIGIN = 0x010BFFC0, LENGTH = 64
+}
+SECTIONS
+{
+    .text : {
+        KEEP(*(.start)) KEEP(*(.isr_vector*)) KEEP(*(.vector_table*))
+        *(.text*) *(.rodata*) *(.srodata*)
+        *(.fast) *(.fast.*)
+    } > BOOT_RAM
+    .data : {
+        *(.data*) *(.sdata*) *(.tdata*)
+        *(.fast_ram.init*) *(.noncacheable.init*)
+    } > BOOT_RAM
+    __boot_payload_end = .;
+    .bss (NOLOAD) : {
+        __bss_start__ = .;
+        *(.bss*) *(.sbss*) *(COMMON) *(.tbss*)
+        *(.fast_ram.bss*) *(.fast_ram.non_init*)
+        *(.noncacheable) *(.noncacheable.bss*) *(.noncacheable.non_init*)
+        *(.sh_mem*)
+        __bss_end__ = .;
+    } > BOOT_RAM
+    .stack (NOLOAD) : {
+        . = ALIGN(16); . += 4096; __boot_stack_top = .;
+    } > BOOT_RAM
+    .handoff (NOLOAD) : { KEEP(*(.boot_handoff)) } > HANDOFF
+    ASSERT(__boot_payload_end - ORIGIN(BOOT_RAM) <= 0xD000, "Boot exceeds 52 KiB flash payload budget")
+    ASSERT(__boot_stack_top <= ORIGIN(BOOT_RAM) + LENGTH(BOOT_RAM), "Boot RAM overflow")
+}

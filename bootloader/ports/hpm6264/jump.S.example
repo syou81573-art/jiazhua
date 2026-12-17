@@ -1,0 +1,13 @@
+/* Example final jump only; not linked by this scaffold.
+ * Prerequisites: all Boot-owned peripherals quiesced, app copied and checked,
+ * NOR idle, mailbox written, caches disabled, no DMA can modify ILM.
+ * App assembly startup must reinitialize sp/gp/tp/mtvec/PLIC before enabling IRQ. */
+.section .text.bl_jump_to_app, "ax", @progbits
+.global bl_jump_to_app
+bl_jump_to_app:
+    csrci mstatus, 8
+    csrw mie, zero
+    fence rw, rw
+    fence.i
+    li t0, 0
+    jr t0

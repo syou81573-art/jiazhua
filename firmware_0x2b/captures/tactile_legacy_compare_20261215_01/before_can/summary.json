@@ -1,0 +1,175 @@
+{
+  "counts": {
+    "transmitted": 2,
+    "frames": 6,
+    "EVENT": 1,
+    "HEARTBEAT": 1,
+    "MOTOR_STATE": 1,
+    "MOTOR_STATE_valid": 1,
+    "IDENTITY": 1,
+    "IMU": 1,
+    "IMU_valid": 1
+  },
+  "rates": {
+    "HEARTBEAT": {
+      "generation_hz": null,
+      "received_hz": null,
+      "sample_timestamp_hz": null
+    },
+    "MOTOR_STATE": {
+      "generation_hz": null,
+      "received_hz": null,
+      "sample_timestamp_hz": null
+    },
+    "IMU": {
+      "generation_hz": null,
+      "received_hz": null,
+      "sample_timestamp_hz": null
+    }
+  },
+  "last": {
+    "EVENT": {
+      "id": 33,
+      "base": 32,
+      "node": 1,
+      "name": "EVENT",
+      "version": 43,
+      "flags": 0,
+      "seq": 553,
+      "time_us": 128885420,
+      "received_us": 223134562000,
+      "raw": "2b002902aca2ae070b0000022a02000002000000000000000000000000000000",
+      "error_passive": true,
+      "event_code": 11,
+      "source": 0,
+      "severity": 2,
+      "counter": 554,
+      "detail0": 2
+    },
+    "HEARTBEAT": {
+      "id": 353,
+      "base": 352,
+      "node": 1,
+      "name": "HEARTBEAT",
+      "version": 43,
+      "flags": 0,
+      "seq": 1288,
+      "time_us": 128833337,
+      "received_us": 223134562000,
+      "raw": "2b00080539d7ad07f5cdcc4820f70100cd0a3200",
+      "error_passive": false,
+      "boot_id": 1221381621,
+      "uptime_ms": 128800,
+      "ready_mask": 205,
+      "state": 10,
+      "fault_mask": 50,
+      "runtime_state": 2,
+      "motor_state": 0,
+      "stop_confirmed": true,
+      "control_allowed": false
+    },
+    "MOTOR_STATE": {
+      "id": 385,
+      "base": 384,
+      "node": 1,
+      "name": "MOTOR_STATE",
+      "version": 43,
+      "flags": 17,
+      "seq": 25777,
+      "time_us": 128917671,
+      "received_us": 223134562000,
+      "raw": "2b11b164a720af07000000000000000000004700000000003cdfff3f000000000bd7233c0000000000000000000000009a990f42000000000000000001000000",
+      "error_passive": false,
+      "position": 1.999000072479248,
+      "velocity": 0.0,
+      "estimated_torque": 0.010000000707805157,
+      "bus_current": 0.0,
+      "bus_voltage": 0.0,
+      "motor_temperature": 0.0,
+      "driver_temperature": 35.900001525878906,
+      "tracking_error": 0.0,
+      "command_base": 0,
+      "control_mode": 0,
+      "motor_state": 0,
+      "cmd_seq": 0,
+      "valid_mask": 71,
+      "axis_fault_mask": 0,
+      "cmd_submit_us": 0,
+      "cfg_revision": 1
+    },
+    "IDENTITY": {
+      "id": 1057,
+      "base": 1056,
+      "node": 1,
+      "name": "IDENTITY",
+      "version": 43,
+      "flags": 1,
+      "seq": 1,
+      "time_us": 128920584,
+      "received_us": 223134562000,
+      "raw": "2b010100082caf07011d000001000000000001005036374234358c93019a670000002b6800000000000000000000000000000000f5cdcc480100000000000000",
+      "error_passive": false,
+      "identity_valid_mask": 29,
+      "product_id": 1,
+      "app_version": 65536,
+      "uid": [
+        1110914640,
+        2475439412,
+        6789633,
+        1747648512
+      ],
+      "serial_number": "",
+      "boot_id": 1221381621,
+      "cfg_revision": 1,
+      "last_action_id": 0
+    },
+    "IMU": {
+      "id": 577,
+      "base": 576,
+      "node": 1,
+      "name": "IMU",
+      "version": 43,
+      "flags": 49,
+      "seq": 25777,
+      "time_us": 128916343,
+      "received_us": 223134562000,
+      "raw": "2b31b164771baf07b8f733006b49bcffde9c7c009d290000f4e4ffffe31600006e0f7f0001000000d4960c0023000000",
+      "error_passive": false,
+      "values": [
+        3.4057519999999997,
+        -4.437653,
+        8.166622,
+        0.010653,
+        -0.006924,
+        0.005859,
+        39.5
+      ],
+      "acceleration": [
+        3.4057519999999997,
+        -4.437653,
+        8.166622
+      ],
+      "angular_velocity": [
+        0.010653,
+        -0.006924,
+        0.005859
+      ],
+      "temperature": 39.5,
+      "valid_mask": 127,
+      "cfg_revision": 1,
+      "source_sample_seq": 825044,
+      "new_sample_count": 35
+    }
+  },
+  "errors": [],
+  "tactile_groups_dropped": 0,
+  "elapsed_s": 0.15600000001722947,
+  "default_rates_hz": {
+    "IMU": 200,
+    "FT": 200,
+    "TACT1": 83.3,
+    "TACT2": 83.3,
+    "HEARTBEAT": 10
+  },
+  "note": "Rates are measured observations; no extra percentage or fixed-duration acceptance threshold."
+}

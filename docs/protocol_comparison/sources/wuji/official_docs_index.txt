@@ -1,0 +1,617 @@
+# WUJI Docs
+
+## 主页
+
+### 主页
+
+- [欢迎来到 WUJI 开发者文档](https://docs.wuji.tech/docs/zh/index.md): 在这里找到你需要的技术文档、指南与参考资料
+
+## WUJI Hand 2
+
+### 2.3 Beta
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/index.md)
+- [关于 WUJI Hand 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/about.md)
+- [规格参数](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/specs.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/first-run.md)
+
+#### 操作指南
+
+- [升级固件](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/upgrade-firmware.md)
+- [上电与下电](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/power.md)
+- [拆装软体](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/skin.md)
+- [安装到机械臂](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/mount.md)
+- [配置设备网络](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/ip-port.md)
+- [修改网络配置](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/network-config.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/connect.md)
+- [回调订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/subscribe-callback.md)
+- [调节关节状态输出率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/stream-rate.md)
+- [异步订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/subscribe-async.md)
+- [发布关节指令并回零](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/publish-command.md)
+- [回放拇指对指轨迹](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/opposition-replay.md)
+- [运行 MIT 余弦扫动](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/mit-sweep.md)
+- [运行位置模式余弦扫动](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/position-mode.md)
+- [设置关节零位](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/set-origin.md)
+- [最佳实践指南](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/best-practices.md)
+- [录制数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/data-recording.md)
+- [手套遥操作](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/teleop.md)
+- [集成 ROS 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/ros2-integration.md)
+- [加载模型](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/load-model.md)
+- [读取设备信息与诊断](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/device-info.md)
+- [导出 Flash 日志](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/export-flash-logs.md)
+- [执行急停](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/emergency-stop.md)
+- [清除故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/clear-fault.md)
+- [重启设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/reboot.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/recover.md)
+- [检查、存放与运输](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/maintain.md)
+
+#### 概念
+
+- [MIT 力位混合控制](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/mit-control.md)
+- [使能状态与故障恢复](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/enable-and-faults.md)
+
+#### 参考
+
+- [机械、电气与网络接口](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/interfaces.md)
+- [模型与机械资源](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/resources.md)
+- [识别设备版本](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/version-compatibility.md)
+- [SDK 接口索引](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-reference.md)
+- [关节编号、单位与控制频率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/joint-table.md)
+- [故障等级与停机行为](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/fault-levels.md)
+- [回放文件格式](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/replay-format.md)
+- [术语表](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/glossary.md)
+
+#### 安全与合规
+
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/user-notice.md)
+
+### 2.2 Beta
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/index.md)
+- [关于 WUJI Hand 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/about.md)
+- [规格参数](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/specs.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/first-run.md)
+
+#### 操作指南
+
+- [升级固件](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/upgrade-firmware.md)
+- [上电与下电](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/power.md)
+- [拆装软体](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/skin.md)
+- [安装到机械臂](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/mount.md)
+- [配置设备网络](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/ip-port.md)
+- [修改网络配置](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/network-config.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/connect.md)
+- [回调订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/subscribe-callback.md)
+- [调节关节状态输出率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/stream-rate.md)
+- [异步订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/subscribe-async.md)
+- [发布关节指令并回零](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/publish-command.md)
+- [回放拇指对指轨迹](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/opposition-replay.md)
+- [运行 MIT 余弦扫动](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/mit-sweep.md)
+- [运行位置模式余弦扫动](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/position-mode.md)
+- [设置关节零位](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/set-origin.md)
+- [最佳实践指南](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/best-practices.md)
+- [录制数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/data-recording.md)
+- [手套遥操作](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/teleop.md)
+- [集成 ROS 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/ros2-integration.md)
+- [加载模型](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/load-model.md)
+- [读取设备信息与诊断](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/device-info.md)
+- [导出 Flash 日志](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/export-flash-logs.md)
+- [执行急停](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/emergency-stop.md)
+- [清除故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/clear-fault.md)
+- [重启设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-practice/reboot.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/recover.md)
+- [检查、存放与运输](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/maintain.md)
+
+#### 概念
+
+- [MIT 力位混合控制](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/mit-control.md)
+- [使能状态与故障恢复](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/enable-and-faults.md)
+
+#### 参考
+
+- [状态灯说明](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/status-led.md)
+- [机械、电气与网络接口](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/interfaces.md)
+- [模型与机械资源](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/resources.md)
+- [识别设备版本](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/version-compatibility.md)
+- [SDK 接口索引](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/sdk-reference.md)
+- [关节编号、单位与控制频率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/joint-table.md)
+- [故障等级与停机行为](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/fault-levels.md)
+- [回放文件格式](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/replay-format.md)
+
+#### 安全与合规
+
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.2/user-notice.md)
+
+### 2.1 Beta
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/index.md)
+- [关于 WUJI Hand 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/about.md)
+- [规格参数](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/specs.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/first-run.md)
+
+#### 操作指南
+
+- [上电、下电与恢复通信](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/power.md)
+- [拆装软体](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/skin.md)
+- [安装到机械臂](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/mount.md)
+- [配置设备网络](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/ip-port.md)
+- [修改网络配置](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/network-config.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/connect.md)
+- [回调订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/subscribe-callback.md)
+- [调节关节状态输出率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/stream-rate.md)
+- [异步订阅数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/subscribe-async.md)
+- [设置关节零位](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/set-origin.md)
+- [录制数据](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/data-recording.md)
+- [集成 ROS 2](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/ros2-integration.md)
+- [加载模型](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/load-model.md)
+- [读取设备信息与诊断](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/device-info.md)
+- [导出 Flash 日志](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/export-flash-logs.md)
+- [执行急停](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/emergency-stop.md)
+- [清除故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/clear-fault.md)
+- [重启设备](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-practice/reboot.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/recover.md)
+- [检查、存放与运输](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/maintain.md)
+
+#### 概念
+
+- [MIT 力位混合控制](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/mit-control.md)
+- [使能状态与故障恢复](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/enable-and-faults.md)
+
+#### 参考
+
+- [状态灯说明](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/status-led.md)
+- [机械、电气与网络接口](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/interfaces.md)
+- [模型与机械资源](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/resources.md)
+- [识别设备版本](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/version-compatibility.md)
+- [SDK 接口索引](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/sdk-reference.md)
+- [关节编号、单位与控制频率](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/joint-table.md)
+- [故障等级与停机行为](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/fault-levels.md)
+
+#### 安全与合规
+
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-hand2/v2.1/user-notice.md)
+
+## WUJI Glove
+
+### 1.3
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/index.md)
+- [关于 WUJI Glove](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/about.md)
+- [规格参数与网络接口](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/specs.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/first-run.md)
+- [离线体验](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/offline-data.md)
+
+#### 操作指南
+
+- [升级固件](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/upgrade-firmware.md)
+- [穿戴与存放](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/wear.md)
+- [安装 Tracker](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/tracker.md)
+- [配置设备网络](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/change-ip.md)
+- [修改网络配置](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/network-config.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/connect.md)
+- [回调订阅数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/subscribe-callback.md)
+- [调节 EMF 输出率](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/stream-rate.md)
+- [同步设备时钟](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/time-sync.md)
+- [异步订阅数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/subscribe-async.md)
+- [标定手部模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/hand-model-calibration.md)
+- [标定触觉接触模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/tactile-calibration.md)
+- [查看触觉接触](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/tactile-contact-view.md)
+- [查看触觉残差](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/tactile-residual-view.md)
+- [设置自定义手部模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/custom-hand-model.md)
+- [录制数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/data-recording.md)
+- [离线数据解算](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/offline-replay.md)
+- [手套遥操作](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/teleop.md)
+- [接入自有系统](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/integrate.md)
+- [集成 ROS 2](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/ros2-integration.md)
+- [加载模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/load-model.md)
+- [重启设备](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-practice/reboot.md)
+- [恢复设备连接](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/recover.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/troubleshooting.md)
+
+#### 概念
+
+- [手部模型标定与触觉标定](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/calibration.md)
+
+#### 参考
+
+- [模型与机械资源](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/resources.md)
+- [识别设备版本](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/version-compatibility.md)
+- [SDK 接口索引](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/sdk-data-reference/index.md)
+- [坐标系与变换树](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/coordinate-frames.md)
+- [标定类型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/calibration-types.md)
+- [术语表](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/glossary.md)
+
+#### 安全与合规
+
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-glove/v1.3/notice.md)
+
+### 1.0
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/index.md)
+- [关于 WUJI Glove](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/about.md)
+- [规格参数与网络接口](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/specs.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/first-run.md)
+- [离线体验](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/offline-data.md)
+
+#### 操作指南
+
+- [升级固件](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/upgrade-firmware.md)
+- [穿戴与存放](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/wear.md)
+- [安装 Tracker](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/tracker.md)
+- [配置设备网络](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/change-ip.md)
+- [修改网络配置](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/network-config.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/connect.md)
+- [回调订阅数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/subscribe-callback.md)
+- [调节 EMF 输出率](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/stream-rate.md)
+- [同步设备时钟](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/time-sync.md)
+- [异步订阅数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/subscribe-async.md)
+- [标定手部模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/hand-model-calibration.md)
+- [标定触觉接触模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/tactile-calibration.md)
+- [查看触觉接触](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/tactile-contact-view.md)
+- [查看触觉残差](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/tactile-residual-view.md)
+- [设置自定义手部模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/custom-hand-model.md)
+- [录制数据](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/data-recording.md)
+- [离线数据解算](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/offline-replay.md)
+- [手套遥操作](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/teleop.md)
+- [接入自有系统](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/integrate.md)
+- [集成 ROS 2](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/ros2-integration.md)
+- [加载模型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/load-model.md)
+- [重启设备](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-practice/reboot.md)
+- [恢复设备连接](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/recover.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/troubleshooting.md)
+
+#### 概念
+
+- [手部模型标定与触觉标定](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/calibration.md)
+
+#### 参考
+
+- [状态灯说明](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/status-led.md)
+- [模型与机械资源](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/resources.md)
+- [识别设备版本](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/version-compatibility.md)
+- [SDK 接口索引](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/sdk-data-reference/index.md)
+- [坐标系与变换树](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/coordinate-frames.md)
+- [标定类型](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/calibration-types.md)
+- [术语表](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/glossary.md)
+
+#### 安全与合规
+
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-glove/v1.0/notice.md)
+
+## 软件功能
+
+### WUJI SDK
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/index.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/quick-start.md)
+
+#### 操作指南
+
+- [准备示例环境](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/example-setup.md)
+- [动作重定向](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/sdk-practice/retarget-session.md)
+- [管理本地用户](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/sdk-practice/user-management.md)
+- [排查故障](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/troubleshooting.md)
+- [联系技术支持](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/support.md)
+- [Docker 部署](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/docker-deployment.md)
+
+#### 概念
+
+- [设备连接与共享](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/connection.md)
+- [数据订阅与输出率](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/subscription.md)
+- [用户与标定数据隔离](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/user-isolation.md)
+- [时间同步与时间戳](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/time-sync.md)
+
+#### 参考
+
+- [接口与命令索引](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/index.md)
+- [Python 接口约定](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/python.md)
+- [C 接口约定](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/c.md)
+- [设备发现与连接接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/connection.md)
+- [订阅、发布与路径访问接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/subscription.md)
+- [用户与数据管理接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/users.md)
+- [录制接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/recording.md)
+- [动作重定向接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/retargeting.md)
+- [通用数据类型](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/types.md)
+- [错误与故障码](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/errors.md)
+- [WUJI Hand 2 接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2.md)
+- [WUJI Hand 2 数据类型](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2-types.md)
+- [WUJI Glove 接口](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-glove.md)
+- [WUJI Glove 数据类型](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-glove-types.md)
+- [WUJI Glove 离线解算](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/glove-offline.md)
+- [MCAP 文件格式与录制参数](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/mcap.md)
+- [时间戳字段与同步精度](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/timestamps.md)
+- [设备通信方式](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/transport.md)
+- [左右手与多设备](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/handedness.md)
+- [本地数据与标定目录](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/data-directory.md)
+- [日志位置与级别](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/logs.md)
+- [系统要求与版本兼容](https://docs.wuji.tech/docs/zh/wuji-sdk/latest/compatibility.md)
+
+### WUJI CLI
+
+#### 产品介绍
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-cli/latest/index.md)
+
+#### 教程
+
+- [快速体验](https://docs.wuji.tech/docs/zh/wuji-cli/latest/first-device.md)
+
+#### 操作指南
+
+- [更新 CLI](https://docs.wuji.tech/docs/zh/wuji-cli/latest/update.md)
+- [配置补全与 AI Skills](https://docs.wuji.tech/docs/zh/wuji-cli/latest/completion.md)
+- [升级与回滚固件](https://docs.wuji.tech/docs/zh/wuji-cli/latest/firmware-upgrade.md)
+- [修改设备 IP 与重启](https://docs.wuji.tech/docs/zh/wuji-cli/latest/device-management.md)
+- [读写设备参数](https://docs.wuji.tech/docs/zh/wuji-cli/latest/parameters.md)
+- [订阅实时数据](https://docs.wuji.tech/docs/zh/wuji-cli/latest/subscription.md)
+- [可视化设备数据](https://docs.wuji.tech/docs/zh/wuji-cli/latest/visualization.md)
+- [检查主机与设备](https://docs.wuji.tech/docs/zh/wuji-cli/latest/doctor.md)
+- [导出诊断日志](https://docs.wuji.tech/docs/zh/wuji-cli/latest/export-logs.md)
+- [标定手部模型](https://docs.wuji.tech/docs/zh/wuji-cli/latest/calib-hand-model.md)
+- [标定手套触觉](https://docs.wuji.tech/docs/zh/wuji-cli/latest/calib-tactile.md)
+- [迁移标定数据](https://docs.wuji.tech/docs/zh/wuji-cli/latest/migrate-calibration.md)
+- [从 Studio 迁移数据](https://docs.wuji.tech/docs/zh/wuji-cli/latest/migrate-from-studio.md)
+
+#### 参考
+
+- [命令与全局选项](https://docs.wuji.tech/docs/zh/wuji-cli/latest/commands.md)
+- [退出码](https://docs.wuji.tech/docs/zh/wuji-cli/latest/exit-codes.md)
+- [wuji device](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/device.md)
+- [wuji resources](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/resources.md)
+- [wuji get](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/get.md)
+- [wuji set](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/set.md)
+- [wuji sub](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/sub.md)
+- [wuji firmware](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/upgrade.md)
+- [wuji viz](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/viz.md)
+- [wuji doctor](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/doctor.md)
+- [wuji logs](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/logs.md)
+- [wuji calib](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/calib.md)
+- [wuji user](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/user.md)
+- [wuji update](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/update.md)
+- [wuji completions](https://docs.wuji.tech/docs/zh/wuji-cli/latest/cmd/completions.md)
+
+## 算法与仿真
+
+### WUJI Sim
+
+#### WUJI Sim
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-sim/latest/index.md)
+
+### WUJI MJLab
+
+#### WUJI MJLab
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/index.md)
+
+#### 操作指南
+
+- [安装](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/installation.md)
+- [训练与评测](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/training.md)
+- [硬件搭建](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/hardware.md)
+- [Sim-to-real 部署](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/sim2real.md)
+
+#### 概念
+
+- [简介](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/introduction.md)
+- [架构](https://docs.wuji.tech/docs/zh/wuji-mjlab/latest/architecture.md)
+
+### WUJI Isaac Lab
+
+#### WUJI Isaac Lab
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-isaac-lab/latest/index.md)
+
+### TopoRetarget
+
+#### TopoRetarget
+
+- [产品总览](https://docs.wuji.tech/docs/zh/toporetarget/latest/index.md)
+
+### WUJI OpenPI
+
+#### WUJI OpenPI
+
+- [产品总览](https://docs.wuji.tech/docs/zh/wuji-openpi/latest/index.md)
+
+## 发布记录
+
+### 产品
+
+- [发布记录](https://docs.wuji.tech/docs/zh/release-notes.md)
+
+## 资源
+
+### 视频
+
+- [视频](https://docs.wuji.tech/docs/zh/videos.md)
+
+### 论文
+
+#### 论文
+
+- [TopoRetarget：保留交互关系的灵巧操作运动重定向](https://docs.wuji.tech/docs/zh/resources/papers/toporetarget.md)
+- [HandsOn：面向泛化灵巧操作的大规模仿真基准](https://docs.wuji.tech/docs/zh/resources/papers/handson.md)
+- [MINT：基于可扩展第一视角数据标注流程监督的世界坐标系相机与手部运动估计统一模型](https://docs.wuji.tech/docs/zh/resources/papers/mint.md)
+- [通过 VLA 后训练实现高自由度灵巧操作](https://docs.wuji.tech/docs/zh/resources/papers/vla-post-training.md)
+
+### 已归档产品
+
+#### 已归档产品
+
+- [归档总览](https://docs.wuji.tech/docs/zh/archived.md)
+
+##### WUJI Hand
+
+- [阅读指引](https://docs.wuji.tech/docs/zh/wuji-hand/v1/index.md)
+- [发布记录](https://docs.wuji.tech/docs/zh/wuji-hand/v1/release-notes.md)
+- [产品介绍](https://docs.wuji.tech/docs/zh/wuji-hand/v1/overview.md)
+- [用户须知](https://docs.wuji.tech/docs/zh/wuji-hand/v1/user-notice.md)
+
+##### WUJI Studio
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wuji-studio/latest/release-notes.md)
+- [阅读指引](https://docs.wuji.tech/docs/zh/wuji-studio/latest/index.md)
+
+###### 入门
+
+- [概述](https://docs.wuji.tech/docs/zh/wuji-studio/latest/introduction.md)
+- [下载与安装](https://docs.wuji.tech/docs/zh/wuji-studio/latest/installation.md)
+
+###### 使用指南
+
+- [基础设置](https://docs.wuji.tech/docs/zh/wuji-studio/latest/basic-settings.md)
+- [设备管理](https://docs.wuji.tech/docs/zh/wuji-studio/latest/device-connection.md)
+- [固件升级](https://docs.wuji.tech/docs/zh/wuji-studio/latest/firmware-upgrade.md)
+- [设备标定](https://docs.wuji.tech/docs/zh/wuji-studio/latest/calibration.md)
+- [触觉接触标定](https://docs.wuji.tech/docs/zh/wuji-studio/latest/tactile-calibration.md)
+
+###### 数据可视化
+
+- [概览](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/index.md)
+- [布局预设](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/layout-presets.md)
+- [面板类型](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/panel-types.md)
+- [3D 手部可视化](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/hand-3d.md)
+- [数据录制](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/recording.md)
+- [设备日志](https://docs.wuji.tech/docs/zh/wuji-studio/latest/visualization/device-logs.md)
+
+###### 参考
+
+- [故障排查](https://docs.wuji.tech/docs/zh/wuji-studio/latest/troubleshooting.md)
+- [Studio 迁移指南](https://docs.wuji.tech/docs/zh/wuji-studio/latest/migration-to-cli.md)
+
+##### WUJI Hand ROS2
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wujihandros2/latest/release-notes.md): WUJI Hand ROS2 各版本更新内容与变更说明
+- [阅读指引](https://docs.wuji.tech/docs/zh/wujihandros2/latest/index.md)
+
+###### 入门
+
+- [安装指南](https://docs.wuji.tech/docs/zh/wujihandros2/latest/installation.md)
+- [快速开始](https://docs.wuji.tech/docs/zh/wujihandros2/latest/quick-start.md)
+
+###### 配置
+
+- [启动与配置](https://docs.wuji.tech/docs/zh/wujihandros2/latest/configuration.md)
+- [ROS2 接口](https://docs.wuji.tech/docs/zh/wujihandros2/latest/ros2-interface.md)
+
+###### 参考
+
+- [附录](https://docs.wuji.tech/docs/zh/wujihandros2/latest/appendix.md)
+
+##### WUJI Hand HMI
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/release-notes.md): WUJI Hand HMI 各版本更新内容与变更说明
+- [阅读指引](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/index.md)
+
+###### 入门
+
+- [启动 HMI](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/getting-started.md)
+
+###### 使用
+
+- [面板介绍](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/panels.md)
+- [连接与使能](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/connection.md)
+
+###### 参考
+
+- [故障排除](https://docs.wuji.tech/docs/zh/wuji-hand-hmi/latest/troubleshooting.md)
+
+##### WUJI Hand Upgrader
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/release-notes.md): WUJI Hand Upgrader 各版本更新内容与变更说明
+- [阅读指引](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/index.md)
+
+###### 入门
+
+- [软件安装](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/installation.md)
+- [连接设备](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/connection.md)
+
+###### 操作
+
+- [固件升级](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/upgrade.md)
+
+###### 参考
+
+- [故障排除](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/troubleshooting.md)
+- [卸载软件](https://docs.wuji.tech/docs/zh/wuji-hand-upgrader/latest/uninstallation.md)
+
+##### WUJI Hand SDK
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wujihandpy/latest/release-notes.md): WUJI Hand SDK 各版本更新内容与变更说明
+- [阅读指引](https://docs.wuji.tech/docs/zh/wujihandpy/latest/index.md)
+
+###### 入门
+
+- [入门](https://docs.wuji.tech/docs/zh/wujihandpy/latest/introduction.md): 了解 WUJI Hand SDK (wujihandpy) 的安装配置、快速上手示例及核心概念，包括设备模型和数据模型。
+- [教程](https://docs.wuji.tech/docs/zh/wujihandpy/latest/tutorial.md): WUJI Hand SDK (wujihandpy) 教程，涵盖设备连接、同步/异步读写和实时控制的使用方法。
+
+###### 参考
+
+- [API 参考](https://docs.wuji.tech/docs/zh/wujihandpy/latest/api-reference.md): WUJI Hand SDK (wujihandpy) 完整 API 参考，包括 Hand、Finger、Joint 类的字段列表和方法说明。
+
+##### WUJI Retargeting
+
+- [发布记录](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/release-notes.md): WUJI Retargeting 各版本更新内容与变更说明
+- [阅读指引](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/index.md)
+
+###### 入门
+
+- [安装与配置](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/installation.md)
+- [快速开始](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/quick-start.md)
+
+###### 进阶
+
+- [调参指南](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/tuning.md): Retargeting 参数微调
+- [API 介绍](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/api.md)
+
+###### 参考
+
+- [附录](https://docs.wuji.tech/docs/zh/wuji-retargeting/latest/appendix.md)
+
+##### MuJoCo Sim
+
+- [MuJoCo 仿真示例](https://docs.wuji.tech/docs/zh/mujoco-sim/latest/index.md)
+
+##### Isaac Lab Sim
+
+- [Isaac Lab 仿真示例](https://docs.wuji.tech/docs/zh/isaaclab-sim/latest/index.md)
+
+> The links below point to documentation indexes. Follow each `/_llms/` index recursively until you reach documentation pages.
+
+## Indexes
+
+- [English (331 pages)](https://docs.wuji.tech/_llms/en.txt): Home, WUJI Hand 2, WUJI Glove, Software, Simulation and Algorithms, Release notes, Resources.
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

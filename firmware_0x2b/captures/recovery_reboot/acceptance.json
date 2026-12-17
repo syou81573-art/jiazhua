@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "test": "software_reboot",
+      "status": "PASS",
+      "evidence": {
+        "response": {
+          "id": 1697,
+          "base": 1696,
+          "node": 1,
+          "name": "ACTION",
+          "version": 43,
+          "flags": 0,
+          "seq": 3,
+          "time_us": 61734059,
+          "received_us": 162373765000,
+          "raw": "2b000300abfcad0306000000ba81bad701000000010000000100000064000000",
+          "error_passive": false,
+          "action": 6,
+          "status": 0,
+          "boot_id": 3619324346,
+          "action_id": 1,
+          "cfg_revision": 1,
+          "result0": 1,
+          "result1": 100,
+          "status_name": "OK"
+        },
+        "new_heartbeat": {
+          "id": 353,
+          "base": 352,
+          "node": 1,
+          "name": "HEARTBEAT",
+          "version": 43,
+          "flags": 0,
+          "seq": 0,
+          "time_us": 34267,
+          "received_us": 162373906000,
+          "raw": "2b000000db8500008a11a6040000000080000000",
+          "error_passive": false,
+          "boot_id": 77992330,
+          "uptime_ms": 0,
+          "ready_mask": 128,
+          "state": 0,
+          "fault_mask": 0,
+          "runtime_state": 0,
+          "motor_state": 0,
+          "stop_confirmed": false,
+          "control_allowed": false
+        },
+        "new_identity": {
+          "id": 1057,
+          "base": 1056,
+          "node": 1,
+          "name": "IDENTITY",
+          "version": 43,
+          "flags": 1,
+          "seq": 4,
+          "time_us": 35060,
+          "received_us": 162373906000,
+          "raw": "2b010400f4880000011d000001000000000001005036374234358c93019a670000002b68000000000000000000000000000000008a11a6040100000000000000",
+          "error_passive": false,
+          "identity_valid_mask": 29,
+          "product_id": 1,
+          "app_version": 65536,
+          "uid": [
+            1110914640,
+            2475439412,
+            6789633,
+            1747648512
+          ],
+          "serial_number": "",
+          "boot_id": 77992330,
+          "cfg_revision": 1,
+          "last_action_id": 0
+        },
+        "response_to_first_heartbeat_ms": 141.0
+      },
+      "elapsed_s": 0.141
+    },
+    {
+      "test": "identity_after_boot",
+      "status": "PASS",
+      "evidence": {
+        "id": 1057,
+        "base": 1056,
+        "node": 1,
+        "name": "IDENTITY",
+        "version": 43,
+        "flags": 1,
+        "seq": 5,
+        "time_us": 3030526,
+        "received_us": 162376906000,
+        "raw": "2b010500fe3d2e00011d000001000000000001005036374234358c93019a670000002b68000000000000000000000000000000008a11a6040100000000000000",
+        "error_passive": false,
+        "identity_valid_mask": 29,
+        "product_id": 1,
+        "app_version": 65536,
+        "uid": [
+          1110914640,
+          2475439412,
+          6789633,
+          1747648512
+        ],
+        "serial_number": "",
+        "boot_id": 77992330,
+        "cfg_revision": 1,
+        "last_action_id": 0
+      },
+      "elapsed_s": 0.0
+    }
+  ],
+  "restore_needed": false,
+  "passed": true
+}

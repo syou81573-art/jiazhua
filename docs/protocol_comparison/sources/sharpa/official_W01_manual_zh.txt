@@ -1,0 +1,7644 @@
+概览
+
+产品概览
+
+Sharpa Wave 是一款高性能灵巧手，专为科研和高阶机器人操作任务设计。它能够精确地操作工具和物体，适用于多种复杂任务和实验场景。
+
+**主要特性：**
+
+**22 个主动自由度**，操作灵活精细
+
+**接近人手的尺寸和运动特性**，交互与控制更直观
+
+各指尖均具备**高分辨率触觉感知能力**
+
+**关节柔顺**，可在接触物体时灵活顺应，提升接触安全性
+
+**可靠性高**，可连续运行
+
+**关节命名约定：**
+
+各关节按标准解剖学名称命名：
+
+**拇指**：CMC、MCP、IP
+
+**手指（食指、中指、无名指）**：MCP、PIP、DIP
+
+**小指**：CMC、MCP、PIP、DIP
+
+本手册和 SDK 参数名称中均使用以下缩写：
+
+**FE**: Flexion–Extension，屈曲–伸展
+
+**AA**: Abduction–Adduction，外展–内收
+
+安全说明
+
+1. 基本安全要求
+
+使用本产品前，请先阅读本手册
+
+本设备仅限用于其设计用途
+
+未经 Sharpa 明确许可，不得拆解本产品
+
+安装和操作时，始终遵循正确的流程
+
+2. 潜在危险
+
+2.1 高温表面
+
+
+
+产品外壳在运行期间或运行结束后可能发热。
+• 避免皮肤直接接触
+• 断电后，至少留出 **30 分钟**让产品冷却
+• 请勿在产品附近放置易燃物品
+
+2.2 夹伤风险
+
+
+
+关节运动时可能夹伤人体。
+• 产品运行时，请将手和手指远离关节间隙
+• 请勿将身体任何部位靠近运动中的部件
+
+2.3 电气安全
+
+上电前，确保所有连接器清洁、干燥
+
+不得使用损坏的线缆或连接器
+
+请使用随附的电源适配器；如需更换，所用适配器须符合规格要求
+
+2.4 触觉指尖
+
+避免让触觉指尖接触尖锐物体
+
+最大限值：
+
+压强：< 2 MPa
+
+法向力：< 50 N
+
+滑移力：< 30 N
+
+3. 使用要求
+
+3.1 操作人员
+
+本产品应由具备工程背景的人员操作
+
+操作时，请遵循各项说明
+
+如需技术支持，请联系 Sharpa
+
+3.2 医疗器械
+
+本产品可能产生电磁场。
+
+如果您正在使用心脏起搏器等医疗器械，请在使用本产品前咨询医生
+
+如怀疑本产品造成干扰，请停止使用
+
+3.3 环境
+
+请勿在以下环境中使用本产品：
+
+易爆或易燃环境
+
+存在腐蚀性化学物质的环境
+
+湿度较高或可能接触液体的环境（本产品防护等级为 IP20）
+
+建议在以下条件下储存：
+
+温度：0–50°C
+
+湿度：< 60% RH
+
+3.4 搬运与运输
+
+请勿摔落、挤压或焚烧本产品
+
+如外壳损坏，请立即停止使用
+
+运输时，请妥善包装产品
+
+4. 紧急停止
+
+出现以下情况时，请立即停止使用本产品：
+
+发现异常噪声或振动
+
+产品出现损坏迹象
+
+附近设备发生故障
+
+任何人员感到不适
+
+如需帮助，请通过 **support@sharpa.com** 联系 **Sharpa 技术支持**。
+
+规格参数
+
+1. 基本参数
+
+**参数**
+
+**数值**
+
+自由度
+
+22 DOF
+
+重量
+
+1.3 kg
+
+外形尺寸
+
+208 × 90 × 50 mm（高 × 宽 × 厚）
+
+安装接口
+
+法兰 / 腕部 / 内部
+
+2. 性能
+
+**参数**
+
+**数值**
+
+最大主动指尖力
+
+20 N
+
+最小抓握直径
+
+10 mm
+
+指尖重复定位精度
+
+±1 mm
+
+控制频率
+
+500 Hz
+
+3. 电气与通信
+
+**参数**
+
+**数值**
+
+工作电压
+
+18 – 28 V DC
+
+静态功耗
+
+15 W
+
+峰值功耗
+
+180 W ①
+
+通信接口
+
+以太网（100BASE-TX / 1000BASE-T）
+
+① 峰值功率：180 W（10 ms 瞬态）；平均功率：100 W。
+
+4. 运动范围
+
+**关节组**
+
+
+
+**范围**
+
+拇指
+
+CMC FE
+
+-5° 至 105°
+
+CMC AA
+
+-18° 至 18°①
+
+MCP FE
+
+-25° 至 75°
+
+MCP AA
+
+-18° 至 18°
+
+IP
+
+0° 至 95°
+
+食指/中指/无名指/小指
+
+MCP FE
+
+-10° 至 84°
+
+MCP AA
+
+-18° 至 18°①
+
+PIP
+
+0° 至 95°
+
+DIP
+
+0° 至 75°
+
+小指
+
+CMC
+
+0° 至 25°
+
+① 运动范围有限制，实际工作空间请参阅附录“2 自由度关节工作空间”。
+
+**说明**
+
+方向定义
+
+FE（屈曲–伸展）
+
+正方向：朝向手掌（屈曲）
+
+负方向：远离手掌（伸展）
+
+AA（外展–内收）
+
+正方向：朝向小指侧
+
+负方向：朝向拇指侧
+
+零位定义
+
+标定后的中立姿态定义为零位，如下图所示：
+
+关节限位
+
+MCP FE 小于 -10° 的角度范围预留用于避碰
+
+5. 传感
+
+5.1 力矩传感器
+
+**参数**
+
+**数值**
+
+传感器数量
+
+5（每根手指 1 个）
+
+传感器位置
+
+CMC（拇指）
+MCP（食指/中指/无名指/小指）
+
+满量程范围
+
+5 N·m（拇指）
+3 N·m（食指/中指/无名指/小指）
+
+噪声（RMS）
+
+≤ 0.005 N·m（拇指）
+≤ 0.003 N·m（食指/中指/无名指/小指）
+
+总误差 ①
+
+±(1% FSR + 5% 读数)
+
+采样率
+
+500 Hz
+
+① 总误差指标适用于完成零点标定后、温度为 25 °C 的条件。
+
+5.2 触觉传感器
+
+**参数**
+
+**数值**
+
+传感器数量
+
+5（每个指尖 1 个）
+
+输出类型
+
+六维力
+分布力
+形变图
+接触点
+原图
+
+力分辨率
+
+20 mN
+
+空间分辨率
+
+1 mm
+
+测量范围
+
+30 N
+
+最大许用按压力 ①
+
+50 N
+
+采样率
+
+标准模式：30 Hz（支持所有数据类型输出）
+高性能模式：最高 180 Hz（仅原图输出）
+
+延迟
+
+50ms（标准模式）
+20ms（高性能模式）
+
+① 最大许用按压力：传感器在不受损的情况下所能承受的最大力
+
+6. 环境与可靠性
+
+**参数**
+
+**数值**
+
+工作温度
+
+0°C 至 45°C
+
+储存温度
+
+0°C 至 50°C
+
+湿度
+
+< 60% RH
+
+IP 防护等级
+
+IP20
+
+额定寿命
+
+> 1,000,000 次循环（空载）
+
+触觉传感器寿命
+
+> 100,000 次循环（40 N 载荷下）
+
+7. 附录
+
+7.1 机械尺寸
+
+下图为右手的外形尺寸，测量时灵巧手处于零位，即标定后的中立姿态。
+
+
+
+
+
+
+
+
+
+7.2 2 自由度关节工作空间
+
+拇指 CMC
+
+拇指 MCP
+
+食指 MCP
+
+中指 MCP
+
+无名指 MCP
+
+小指 MCP
+
+快速入门
+
+1. 开始前的准备
+
+使用设备前，请完成以下准备：
+
+确保产品已正确安装，并放置在稳固的台面上
+
+仔细阅读**安全说明**。
+
+准备一台用于运行 Sharpa Pilot 的上位机
+
+2. 安装与连接硬件
+
+2.1 安装灵巧手
+
+使用 M6 螺钉将法兰转接件固定到底座上（建议按对角顺序拧紧）
+
+将灵巧手放到法兰转接件上
+
+使用 M4 螺钉固定灵巧手
+
+2.2 放置组装好的设备
+
+将组装好的设备放在平整、稳固的工作台面上
+
+2.3 连接线缆
+
+**确保电源已关闭**
+
+**连接腕部线缆**
+
+将线缆一端连接到灵巧手，另一端连接到连接盒
+
+将插头的定位键对准插座的定位槽
+
+沿轴向插入
+
+拧紧连接螺母，直至完全锁紧
+
+插入腕部连接器前，确保插头与插座已正确对齐
+
+请勿强行插入
+
+避免过度拉扯或弯折线缆
+
+**连接网线**
+
+将网线一端连接到连接盒，另一端连接到计算机
+
+**连接电源适配器**
+
+将电源适配器连接到连接盒，再接入电源插座
+
+3. 上电
+
+3.1 开启设备
+
+约 20 秒后：
+
+灵巧手背面的指示灯呈**青色呼吸状态**→ 设备初始化完成
+
+上位机可以发现设备
+
+启动过程中，请勿让指尖接触任何物体
+
+3.2 检查指示灯
+
+**位置**
+
+**状态**
+
+**含义**
+
+连接盒
+
+绿色常亮
+
+供电正常
+
+灵巧手背面
+
+青色呼吸
+
+已连接并就绪
+
+4. 安装 Sharpa Pilot
+
+4.1 软件要求
+
+操作系统：Ubuntu 22.04 / 24.04
+
+4.2 安装
+
+从 Sharpa Pilot 页面下载安装包，然后执行以下命令安装：
+
+sudo dpkg -i sharpa-pilot_xxx.deb
+
+5. 连接设备
+
+本节介绍 Sharpa Wave 的出厂默认网络设置，以及如何将设备连接到上位机。
+
+5.1 默认网络设置
+
+首次配置、设备发现、故障排查以及重置后恢复时，请使用下表中的默认值。如果已主动修改网络设置，请使用当前配置值。
+
+设备
+
+**参数**
+
+**左手**
+
+**右手**
+
+Sharpa Wave
+
+IP 地址
+
+192.168.10.10
+
+192.168.10.20
+
+触觉数据目标 IP（dest_ip）
+
+192.168.10.240
+
+192.168.10.240
+
+心跳端口（heart_port）
+
+54321
+
+54321
+
+触觉数据流端口（stream_port）
+
+50011
+
+50001
+
+上位机
+
+IP 地址（与 dest_ip 相同）
+
+192.168.10.240
+
+
+
+子网掩码
+
+255.255.255.0
+
+
+
+配置上位机网络
+
+按照“默认网络设置”中的数值配置上位机网络。
+
+**注意事项**
+
+确保网络中的其他设备未使用与上位机或 Sharpa Wave 相同的 IP 地址。
+
+如需修改设备 IP 地址或触觉数据目标 IP，请参阅 **Sharpa Pilot** 章节。
+
+6. 关节标定
+
+关节标定用于建立控制系统的零位基准。**为确保关节控制准确，建议每次设备上电后都进行关节标定。**
+
+6.1 准备工作
+
+标定前，请确认：
+
+灵巧手已安装牢固；
+
+工作区域内没有障碍物；
+
+无人接触灵巧手。
+
+6.2 标定步骤
+
+启动 **Sharpa Pilot**。
+
+等待设备卡片出现。
+
+单击设备卡片。
+
+打开 **Calib** 面板，单击 **Start Calibration**。
+
+等待自动标定完成，灵巧手将返回零位。
+
+确认界面显示标定完成提示（约 95 秒）。
+
+6.3 注意事项
+
+标定完成后，系统会显示关节背隙变化量。
+
+偏差大于 1.5° 的关节会高亮显示。
+
+操作前，请检查这些关节，确保其不会影响性能。
+
+7. 测试灵巧手运动
+
+在 Sharpa Pilot 中打开 **Sliders** 面板
+
+拖动滑块，控制关节运动
+
+8. 运行演示
+
+打开 **Replay** 面板
+
+选择一个预设动作
+
+单击 **Play**
+
+使用指南
+
+包装清单
+
+序号
+
+示意图
+
+物品
+
+说明
+
+1
+
+
+
+Sharpa Wave
+
+主设备
+
+2
+
+
+
+法兰转接件
+
+用于将灵巧手安装到底座或机器人接口上
+
+3
+
+
+
+底座
+
+为台面操作提供稳固支撑
+
+4
+
+
+
+L 形扳手
+
+用于安装设备和拧紧螺钉
+
+5
+
+
+
+螺钉
+
+M4 × 12 (×10), M6 × 10 (×8)
+
+6
+
+
+
+连接盒
+
+提供电源输入和以太网通信接口
+
+7
+
+
+
+电源适配器
+
+将交流电转换为设备所需的直流电（线缆长度：3.5 m）
+
+8
+
+
+
+网线
+
+用于连接设备与上位机的网络
+
+9
+
+
+
+腕部线缆
+
+连接灵巧手与连接盒（长度：2 m）
+
+灵巧手控制
+
+本节介绍灵巧手的控制方式、反馈信息及操作方法，涵盖控制逻辑、状态反馈、指令行为、关节定义和基本操作流程。
+
+1. 控制基础
+
+本节说明系统如何管理控制，包括控制源及指令执行规则。
+
+1.1 控制源
+
+系统支持以下控制源。不同控制源对应不同的控制方式，可用功能也有所不同。
+
+控制源
+
+说明
+
+功能
+
+典型用途
+
+**APP (Sharpa Pilot)**
+
+通过图形界面手动控制
+
+通过图形界面进行控制、监测和配置
+• 通过滑块和动作回放手动控制
+• 实时显示关节状态和触觉数据
+• 配置控制源、控制模式及参数
+• 提供关节和触觉传感器标定工具
+• 检测故障并监测系统状态
+
+测试、演示、手动操作
+
+**SDK (C++ / Python)**
+
+通过 API 编程控制
+
+通过编程接口使用全部控制与监测功能
+• 发送关节指令并执行运动控制
+• 读取关节状态和触觉数据
+• 配置控制源、控制模式及系统参数
+• 执行标定流程
+• 监测设备状态和故障信息
+• 与外部系统和控制算法集成
+
+自动化、算法开发、遥操作
+
+**GLOVE**
+
+遥操作输入设备
+
+实时运动输入
+
+遥操作，例如使用 Manus Pro Glove
+
+**IDLE**
+
+无运动控制
+
+禁用运动指令
+
+安全待机
+
+1.2 控制规则
+
+同一时刻仅允许**一个控制源**发送运动指令
+
+其他控制源发送的运动指令将被忽略
+
+各控制源发送的配置指令均有效
+
+设为 **IDLE** 时：
+
+所有运动指令均被忽略
+
+灵巧手保持未驱动状态
+
+确保只有一个处于活动状态的控制器发送运动指令。
+指令冲突可能导致意外运动。
+
+2. 状态反馈
+
+灵巧手通过 Sharpa Pilot 或 SDK 实时反馈关节状态。
+
+**状态**
+
+**说明**
+
+**SDK 中的单位**
+
+**Sharpa Pilot 中的单位**
+
+**更新频率**
+
+角度
+
+当前关节角度
+
+rad,  deg
+
+deg
+
+500 Hz
+
+速度
+
+关节角速度
+
+rad/s, deg/s
+
+deg/s
+
+500 Hz
+
+力矩 ①
+
+关节负载反馈（测量值或估算值）
+
+Nm
+
+Nm
+
+500 Hz
+
+① 力矩来源
+
+默认情况下，关节力矩反馈由电机电流估算得到。
+
+四指的 MCP 关节（FE 和 AA）及拇指的 CMC 关节（FE 和 AA）也可通过内置力传感器获取力矩反馈。
+
+可在 Sharpa Pilot 中切换力矩来源（Hardware Settings → Admittance Parameters → Force Feedback Source）。
+
+切换为传感器力矩反馈前，必须先完成力传感器标定。可在 Sharpa Pilot 中执行标定（Hardware Settings → Force Sensor Calibration）。
+
+3. 控制模式
+
+灵巧手提供多种控制模式，适用于不同任务和交互方式。
+
+选择合适的模式是保证运动稳定、有效的关键。
+
+模式
+
+控制原理
+
+运动表现
+
+典型应用
+
+建议使用场景
+
+**位置**
+
+位置控制
+
+高精度跟踪目标关节角度，并抵抗外部扰动
+
+拾取与放置、焊接、点胶
+
+精确、可重复的运动
+
+**导纳**
+
+力 → 运动
+
+根据外力调整运动，形成柔顺交互
+
+装配、抛光、协作
+
+交互或柔顺操作任务
+
+**MIT**
+
+力矩／阻抗
+
+通过刚度和阻尼控制力矩，保持接触交互稳定
+
+精密插接、接触检测
+
+涉及大量接触或对力敏感的任务
+
+**零力**
+
+无主动控制
+
+可反向驱动，在外力作用下自由运动
+
+示教、演示、调试
+
+手动引导与示教
+
+**注意事项**
+
+可在运行时通过 Sharpa Pilot 或 Sharpa Wave SDK 切换控制模式
+
+发送指令前，务必确认当前启用的是正确的控制源
+
+执行精确运动前，建议先完成标定
+
+为保持运动平滑，应避免目标位置发生大幅跳变
+
+4. 关节顺序定义
+
+关节指令和状态数组采用固定的索引顺序：
+
+索引
+
+关节名称
+
+手指
+
+类型
+
+0
+
+拇指 CMC FE
+
+拇指
+
+FE
+
+1
+
+拇指 CMC AA
+
+拇指
+
+AA
+
+2
+
+拇指 MCP FE
+
+拇指
+
+FE
+
+3
+
+拇指 MCP AA
+
+拇指
+
+AA
+
+4
+
+拇指 IP
+
+拇指
+
+FE
+
+5
+
+食指 MCP FE
+
+食指
+
+FE
+
+6
+
+食指 MCP AA
+
+食指
+
+AA
+
+7
+
+食指 PIP
+
+食指
+
+FE
+
+8
+
+食指 DIP
+
+食指
+
+FE
+
+9
+
+中指 MCP FE
+
+中指
+
+FE
+
+10
+
+中指 MCP AA
+
+中指
+
+AA
+
+11
+
+中指 PIP
+
+中指
+
+FE
+
+12
+
+中指 DIP
+
+中指
+
+FE
+
+13
+
+无名指 MCP FE
+
+无名指
+
+FE
+
+14
+
+无名指 MCP AA
+
+无名指
+
+AA
+
+15
+
+无名指 PIP
+
+无名指
+
+FE
+
+16
+
+无名指 DIP
+
+无名指
+
+FE
+
+17
+
+小指 CMC
+
+小指
+
+FE
+
+18
+
+小指 MCP FE
+
+小指
+
+FE
+
+19
+
+小指 MCP AA
+
+小指
+
+AA
+
+20
+
+小指 PIP
+
+小指
+
+FE
+
+21
+
+小指 DIP
+
+小指
+
+FE
+
+5. 通过 SDK 控制
+
+可通过 SDK 编程控制灵巧手，使用全部运动控制、状态反馈和系统配置功能。
+
+SDK 提供 **C++ 和 Python** 两种版本。详细 API 定义与示例请参阅 Sharpa Wave SDK。
+
+5.1 开始使用
+
+使用 SDK 前：
+
+确保灵巧手已正确连接并上电
+
+确保控制源已设为 **SDK**（通过 Sharpa Pilot 或 API 设置）
+
+API 示例：
+
+    error = hand.set_control_source(ControlSource.SDK)
+    if error.code != 0:
+        print(f"Failed to set control source: {error.message}")
+
+5.2 系统要求
+
+**组件**
+
+**要求**
+
+操作系统
+
+Ubuntu 22.04 / 24.04
+
+Python SDK
+
+Python 3.10, protobuf 3.17.2
+
+C++ SDK
+
+cmake ≥ 3.15 且 < 4（推荐 3.28.1）
+
+5.3 运行示例
+
+下载 Sharpa Wave SDK，下载地址：
+
+按照 `README.md` 中的说明操作
+
+运行随附的示例：
+
+Python: `SharpaWaveSDK_x.x.x/sample/python/sharpa_wave_example.py`
+
+C++: `SharpaWaveSDK_x.x.x/sample/c++/sharpa_wave_example.cc`
+
+触觉感知
+
+1. 概述
+
+Sharpa Wave 的每个指尖均配备视触觉传感器。传感器通过内部相机捕捉柔顺表面的形变，再由板上算法处理，从而测量接触情况。
+
+触觉系统可实时提供以下信息：
+
+是否发生接触
+
+接触力
+
+接触在指尖表面的位置及分布
+
+触觉数据以数据流形式传输至上位机；根据所选模式，数据可在板上或上位机上处理。
+
+2. 触觉输出
+
+每个指尖均提供多种触觉数据。这些数据从不同角度描述同一次接触，可根据应用需要单独或组合使用。
+
+输出
+
+说明
+
+适用需求
+
+典型应用
+
+数据频率
+
+**六维力**
+
+指尖受到的合接触力，可通过 Sharpa Pilot 和 SDK 获取
+
+检测接触、测量力的大小或方向
+
+接触检测、力控制、抓握监测
+
+30 Hz
+
+**形变图**
+
+表面形变的二维分布，可通过 Sharpa Pilot 和 SDK 获取
+
+了解接触的位置和形态
+
+接触定位、接触面积估算、形状分析
+
+30 Hz
+
+**接触点**
+
+根据形变数据估算的指尖表面接触位置，可通过 Sharpa Pilot 和 SDK 获取
+
+确定一个有代表性的接触位置
+
+接触跟踪、物体位姿估计、控制参考点
+
+30 Hz
+
+**原始图像**
+
+传感器内部相机的原始图像，可通过 SDK 获取
+
+获取传感器底层数据
+
+调试、自定义触觉算法、数据驱动建模
+
+最高 180 Hz
+
+2.1 输出选择建议
+
+大多数应用可将**力**作为主要信号。
+
+需要接触的空间分布时，使用**形变图**。
+
+只需简洁表示接触位置时，使用**接触点**。
+
+对于数据驱动或基于学习的应用，可使用全部输出，并在模型开发过程中进行特征选择。
+
+2.2 数据频率选择建议
+
+Sharpa Wave 提供两种触觉处理模式：
+
+**标准模式（板上推理）：**在设备上完成触觉推理。
+
+**高性能模式（上位机推理）：**将原始触觉数据传输至上位机，利用 GPU 加速完成推理。
+
+**特性**
+
+**标准模式**
+
+**高性能模式**
+
+数据频率
+
+30 Hz
+
+最高 180 Hz
+
+处理后的输出（力、形变、接触点）
+
+板上
+
+上位机（GPU）
+
+原始图像
+
+可获取
+
+可获取
+
+系统复杂度
+
+低
+
+高
+
+硬件要求
+
+• 无需 GPU
+• Ubuntu 22.04 / 24.04
+
+• 需要 NVIDIA GPU（推荐 RTX 3060 或以上型号）
+• Ubuntu 22.04 / 24.04
+• NVIDIA 驱动
+• NVIDIA Container Toolkit
+• Docker Engine
+
+延迟
+
+适中
+
+更低（时间分辨率更高）
+
+典型用途
+
+常规应用
+
+高性能应用／研究
+
+SDK 类型
+
+标准 SDK
+
+基于 Docker 的 SDK
+
+**以下情况可选择标准模式：**
+
+希望部署简单、运行稳定
+
+没有可用的 GPU
+
+标准触觉反馈即可满足需求
+
+低频数据即可满足需求，例如监测、记录和基本控制
+
+**以下情况可选择高性能模式：**
+
+需要更高的时间分辨率
+
+需要实时或高频处理
+
+学习或自定义算法等高级应用需要高频数据
+
+3. 通过 SDK 使用触觉数据
+
+SDK 提供两种触觉数据处理流程：
+
+**标准模式：**使用**标准 SDK**，无需 Docker
+
+**高性能模式：**使用**基于 Docker 的 SDK**，由 GPU 加速
+
+两种模式使用不同的 SDK 软件包和部署流程。
+
+**重要提示：**
+
+通过 SDK 获取触觉数据时，不能同时使用 Sharpa Pilot。此限制适用于标准 SDK 和基于 Docker 的 SDK。两种 SDK 处理流程与 Sharpa Pilot 使用相同的触觉数据流通信端口，同时运行会产生冲突。**运行任何基于 SDK 的触觉应用前，请先关闭 Sharpa Pilot。**
+
+3.1 标准模式
+
+在此模式下，触觉数据在设备内部处理，再传输至上位机。
+
+使用**标准 Sharpa Wave SDK**，运行随附的示例：
+
+**Python**
+
+`SharpaWaveSDK_x.x.x/sample/python/sharpa_tactile_fetch.py`
+
+`SharpaWaveSDK_x.x.x/sample/python/sharpa_tactile_callback.py`
+
+**C++**
+
+`SharpaWaveSDK_x.x.x/sample/c++/sharpa_tactile_example.cc `
+
+3.2 高性能模式
+
+在此模式下，设备将原始触觉图像传输至上位机，再通过**基于 Docker 的 SDK**，利用 GPU 加速在上位机上完成触觉推理。
+
+本节介绍高性能触觉处理流程的部署和运行方法。
+
+**安装 Docker 和 GPU 运行环境**
+
+安装 Docker Engine：
+
+https://docs.docker.com/engine/install/ubuntu/
+
+将用户加入 Docker 用户组：
+
+sudo usermod -aG docker $USER
+reboot
+
+安装 NVIDIA Container Toolkit：
+
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
+
+配置 GPU 运行环境：
+
+sudo nvidia-ctk runtime configure --runtime=docker
+sudo systemctl restart docker
+
+**准备 Docker 配置**
+
+创建 `docker-compose.yml` 文件：
+
+services:
+  tactile_dev:
+    image: sharpadev/sharpawavesdk:<image tag>
+    working_dir: /root
+    container_name: sharpa_dev
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [ gpu ]
+    network_mode: host
+    privileged: true
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+    cap_add:
+      - SYS_ADMIN
+    devices:
+      - /dev/fuse:/dev/fuse
+    security_opt:
+      - apparmor:unconfined
+    stdin_open: true
+    tty: true
+    restart: always
+
+**选择并拉取 Docker 镜像**
+
+检查 GPU 和驱动：
+
+nvidia-smi
+
+然后选择：
+
+以下以 Docker 镜像 sharpadev/sharpawavesdk:5.0.0.8b7e 为例。最新 Docker 镜像可从 https://hub.docker.com/r/sharpadev/sharpawavesdk 获取
+
+RTX 40 系列 + 约 570 版本的驱动：
+
+docker pull sharpadev/sharpawavesdk:5.0.0.8b7e.cu124
+
+RTX 50 系列 + 约 580 版本的驱动：
+
+docker pull sharpadev/sharpawavesdk:5.0.0.8b7e
+
+在 `docker-compose.yml` 中相应更新 `<image tag>`。
+
+services:
+  tactile_dev:
+    image: sharpadev/sharpawavesdk:5.0.0.8b7e
+
+**启动 Docker 容器**
+
+xhost +local:root
+docker compose -f docker-compose.yml up -d
+
+**如果 Docker 容器已存在：**
+
+docker stop sharpa_dev && docker rm sharpa_dev
+xhost +local:root
+docker compose -f docker-compose.yml up -d
+
+**进入 Docker 容器**
+
+docker exec -it sharpa_dev bash
+
+**配置触觉数据频率**
+
+在 Docker 容器内编辑以下文件，即可配置触觉数据频率：
+
+$HOME/.sharpa-pilot/config/tactile.json
+
+**关键参数**
+
+**参数**
+
+**说明**
+
+**高性能模式**
+
+**标准模式**
+
+`fps`
+
+触觉数据频率
+类型：int（必须为整数）
+
+180（推荐）
+范围：0–180
+
+30（推荐）
+范围：0–30
+
+`infer_from_device`
+
+选择推理位置
+
+false
+
+true
+
+`require_jpeg`
+
+启用原始图像传输
+
+true
+
+按需设置（true：传输，false：禁用）
+
+`use_dist_force_model`
+
+启用分布力模型
+
+按需设置为 true/false（true：分布力模型，false：集总力模型）
+
+按需设置（true：分布力模型，false：集总力模型）
+
+确保已设置以下参数：
+
+{
+  ... ...
+  ... ...
+  ... ...
+  "left": {
+    ... ...
+    ... ...
+    "fps": 180,
+    "infer_from_device": false,
+    "require_jpeg": true,
+    "decode_jpeg": true,
+    ... ...
+    ... ...
+    "use_dist_force_model": true
+  },
+  "right": {
+    ... ...
+    ... ...
+    "fps": 180,
+    "infer_from_device": false,
+    "require_jpeg": true,
+    "decode_jpeg": true,
+    ... ...
+    ... ...
+    "use_dist_force_model": true
+  }
+}
+
+**兼容性说明（旧版本）**
+
+旧版 tactile.json 的配置分为两部分：
+
+"none"：供标准 SDK 使用
+
+"cuda"：供基于 Docker 的 SDK 使用
+
+使用高性能模式时，仅修改 "cuda" 下的参数。
+
+**运行高性能触觉处理流程**
+
+使用集总力模型
+
+请确保已设置
+
+运行：
+
+python3 scripts/tactile_180fps.py
+
+运行后会弹出一个窗口。按压指尖（例如无名指）的弹性体时，窗口中的形变图会随之更新。
+
+图中通道 0–4 对应右手触觉传感器。本例仅连接了右手，因此左手通道因未收到数据而显示为黑色。通道索引及定义请参阅“触觉通道映射”一节。
+
+使用分布力模型
+
+运行：
+
+python3 ./scripts/sharpa_tactile_fdist.py
+
+运行后会弹出一个窗口。按压指尖（例如食指）的弹性体时，窗口中的形变图会随之更新。
+
+上图中通道 5–9 对应左手触觉传感器。本例仅连接了左手，因此右手通道因未收到数据而显示为黑色。通道索引及定义请参阅“触觉通道映射”一节。
+
+4. 在 Sharpa Pilot 中查看触觉数据
+
+4.1 概述
+
+Sharpa Pilot 可实时显示标准模式和高性能模式下的触觉数据。
+
+可查看的内容包括：
+
+力矢量
+
+叠加在灵巧手模型上的接触分布
+
+接触点信息
+
+实时力分量（Fx、Fy、Fz）及合力大小
+
+分布力图（使用分布力模型时）
+
+使用集总力模型
+
+接触与力矢量
+
+接触点
+
+力分量及合力大小曲线
+
+使用分布力模型
+
+接触与力矢量
+
+接触点与分布力图
+
+力分量及合力大小曲线
+
+4.2 标准模式下的可视化
+
+默认情况下，Sharpa Pilot 使用标准的板上触觉处理流程。
+
+打开 Sharpa Pilot
+
+在顶部工具栏中启用“Texture”和“Force”
+
+启用实时力分量（Fx、Fy、Fz）及合力大小曲线
+
+接触一个指尖
+
+观察触觉显示和力曲线的变化
+
+4.3 高性能模式下的可视化
+
+Sharpa Pilot 无法直接读取 Docker 处理流程中的数据。要显示高性能模式的上位机推理结果，需要通过 ZMQ 发布程序将触觉数据转发至 Sharpa Pilot。
+
+禁用板上触觉驱动
+
+在 Sharpa Pilot 中：
+
+禁用触觉驱动
+
+必要时重启 Pilot
+
+这样可确保 Pilot 不使用 30 Hz 的板上处理流程。
+
+启动 ZMQ 发布程序
+
+进入 Docker 容器：
+
+docker exec -it sharpa_dev bash
+
+运行：
+
+python3 ./docker_tactile_zmq_pub/tactile_zmq.py
+
+此脚本通过 ZMQ 将触觉数据发布至 localhost。
+
+检查可视化结果
+
+预期结果：
+
+触觉显示实时更新（约 180 Hz）
+
+力和纹理视图的响应速度快于 30 Hz 模式
+
+未显示数据时
+
+依次检查：
+
+ZMQ 脚本是否正在运行
+
+防火墙是否阻止了 localhost 端口
+
+重启 Sharpa Pilot
+
+重启 Docker 容器
+
+**注意事项**
+
+请勿同时运行 `tactile_180fps.py` 或 `sharpa_tactile_fdist.py` 与 Sharpa Pilot，它们使用的触觉处理流程可能产生冲突。
+
+确保同一时刻仅有一套触觉处理流程处于活动状态。
+
+5. 数据解读与进阶使用
+
+5.1 感知区域
+
+感知区域是指尖上触觉数据实际有效的区域。
+
+对应每个指尖带有纹理（凸脊和凹槽）的表面
+
+所有触觉输出（力、形变、原始图像）均来自这一区域
+
+解读接触情况时，只应使用该区域内的数据（下图以深色标出）。
+
+食指／中指／无名指／小指
+
+拇指
+
+5.2 原始图像
+
+**定义**
+
+原始图像是触觉传感器内部相机直接拍摄的图像。
+
+**解读**
+
+包含最完整的表面形变信息
+
+是计算形变图、力等高层数据表示的底层信号
+
+包含处理后输出中可能未保留的视觉特征
+
+需要研究传感器底层行为或自行处理数据时，原始图像尤其有用。
+
+Raw image from the fingertip tactile sensor
+
+5.3 形变图
+
+**定义**
+
+在集总力模型中，形变深度定义为各表面点相对于无接触状态、沿其法线方向的位移。
+
+在分布力模型中，形变深度定义为各表面点相对于无接触状态、沿笛卡尔坐标系各基方向（X-Y-Z）的位移（用于三维形变）。
+
+**表示方式**
+
+形变图为二维灰度图像（240 × 240）（适用于集总力模型）
+
+形变图为三维彩色图像（3*240*240）（适用于分布力模型）。由于形变具有方向性，各点的初始值为 (128,128,64)。
+
+每个像素对应指尖表面上的一个三维点
+
+像素强度表示形变深度：区域越亮，形变越大
+
+通过保角参数化方法（例如 Angle-Based Flattening，ABF，基于角度的展平），将弯曲的指尖表面展开为二维表示。这种方法可保留局部几何结构，同时尽量减小三维到二维映射带来的失真。
+
+适用于集总力模型
+
+**解读**
+
+呈现**接触的空间分布（使用集总力模型）**
+
+反映以下信息：
+
+接触面积
+
+压强分布
+
+局部形状的接触交互
+
+适用于分布力模型
+
+无接触
+
+
+
+接触
+（同时按压指尖的上侧和下侧）
+
+
+
+**解读**
+
+呈现**接触的空间分布（使用分布力模型）。如图所示，两侧的形变深度虽然接近，颜色却不同，主要原因是两侧的形变方向相反。**
+
+反映以下信息：
+
+接触面积
+
+压强分布
+
+局部形状的接触交互
+
+**灰度值与形变深度的映射（适用于集总力模型）**
+
+为兼顾高灵敏度与宽测量范围，形变深度图采用灰度图像编码。
+
+每个像素值对应相应表面点的形变深度。
+
+较低的灰度值表示形变较小或没有形变
+
+较高的灰度值表示形变较大
+
+灰度值与形变深度之间为非线性映射关系，如下图所示。
+
+这种设计可以：
+
+在小形变范围内保持高灵敏度
+
+为较大形变提供更宽的动态范围
+
+如需进行精确数值换算，请参阅 Sharpa Wave SDK 中有关**灰度形变（集总力模型）和彩色形变（分布力模型）**的说明。
+
+5.4 接触点
+
+**定义**
+
+接触点用于表示指尖传感器与物体接触时的一个代表性位置。
+
+通常根据形变图计算接触区域的加权质心，得到接触点。
+
+**表示方式**
+
+接触点用形变图中的二维坐标 [column, row] 表示
+
+存在多个相互分离的接触区域时，可检测到多个接触点
+
+**解读**
+
+接触点可简洁地表示接触位置
+
+它通常位于形变区域中心附近，适用于跟踪和控制。
+
+5.5 六维力
+
+**定义**
+
+每个指尖输出一个力与力矩的六维合量：
+
+(Fx, Fy, Fz, Tx, Ty, Tz)
+
+表示作用于整个感知表面的外部合力与合力矩。
+
+力的单位：牛顿（N）
+
+力矩单位：牛顿米（Nm）
+
+**坐标系**
+
+力定义在左手坐标系中。
+
+坐标原点位于：
+
+IP 关节旋转轴的中心（拇指）
+
+DIP 关节旋转轴的中心（食指、中指、无名指和小指）
+
+这一定义与 SDK 输出及 URDF 模型一致。
+
+**解读**
+
+输出表示**接触的整体作用**，不表示局部分布
+
+多个接触点的作用被汇总为一个合力与合力矩的六维合量
+
+力矩分量反映偏心接触产生的力矩
+
+这种表示适合分析整体交互，但不包含接触的空间细节。
+
+5.6 二维—三维表面映射
+
+**定义**
+
+形变图中的每个像素都对应指尖表面上的一个三维点。
+
+由此建立以下两种空间之间的映射：
+
+二维图像空间（像素坐标）
+
+三维物理空间（表面几何形状）
+
+**解读**
+
+可在三维空间中重建接触情况
+
+可在具有物理意义的坐标中解读形变数据
+
+可与几何模型及仿真环境集成
+
+**注意事项**
+
+大多数应用无需显式使用这一映射。
+
+需要精确的几何推理或重建时，才需要使用它。
+
+**获取方式**
+
+可通过以下两种方式获取二维—三维映射：
+
+**预计算的传感器模型资源：**可从 https://github.com/sharpa-robotics/sharpa-tactile-sensor-assets/tree/master/wave_01 下载。
+
+NPY 文件：
+
+NPY files
+// For the four fingers: Normal vector (nx, ny, nz) of each 3D point, pointing outward from the fingertip
+tactileSensor_map_4F_normal.npy
+
+// For the four fingers: Coordinates (x, y, z) of each 3D point, in units of mm
+tactileSensor_map_4F_point.npy
+
+// For the thumb: Normal vector (nx, ny, nz) of each 3D point, pointing outward from the fingertip
+tactileSensor_map_TH_normal.npy
+
+// For the thumb: Coordinates (x, y, z) of each 3D point, in units of mm
+tactileSensor_map_TH_point.npy
+
+二维图像包含 $H\times W$ 个像素，因此上述每个文件均包含一个大小为 $H\times W\times 3$ 的矩阵。
+
+OBJ 文件（用于显示传感器表面形状）：
+
+OBJ files
+// for the four fingers
+tactileSensor_4F.obj
+
+// for thumb
+tactileSensor_TH.obj
+
+以 `v` 开头的行：三维点坐标 (x, y, z)
+
+以 `vt` 开头的行：归一化二维点坐标 (row, column)
+
+以 `vn` 开头的行：三维点的法向量 (nx, ny, nz)
+
+**SDK 接口：**通过 SDK 获取与二维点坐标 (row, column) 对应的三维点法向量 (nx, ny, nz)。
+
+请参阅 Sharpa Wave SDK 中的“触觉数据采集”一节。
+
+系统集成
+
+1. 概述
+
+Sharpa Wave 可灵活集成到多种机器人平台中，适用于从快速原型搭建到完整系统集成的不同阶段。
+
+通过不同的机械与电气接口组合，可以：
+
+利用标准接口和外部布线**快速集成**
+
+采用内部走线，并尽量缩短腕部长度，完成**紧凑集成**
+
+2. 接口
+
+2.1 可用接口
+
+**机械接口**
+
+**法兰：**通过法兰转接件适配标准机器人接口
+
+**腕部：**通过螺钉直接连接机器人腕部，需要定制转接件
+
+**内部：**替换腕部模块，通过内部弹簧针接口集成
+
+下图展示了三种接口的相对位置：
+
+
+
+
+
+**电气接口**
+
+**腕部连接器：**外置航空连接器，用于供电和通信
+
+**内部引脚焊盘：**用于内部供电和通信的弹簧针接口
+
+需要配套的**定制 3 × 6 弹簧针阵列**（非标准连接器）
+
+2.2 接口选择指南
+
+接口
+
+连接方式
+
+适用场景
+
+主要优势
+
+需权衡的因素
+
+法兰
+
+腕部连接器
+
+• 标准机器人法兰接口（例如 UR、xArm、Franka、Flexiv）
+• 需要快速、可靠地集成
+
+• 标准化兼容性
+• 安装简单、牢固
+
+• 需要外部布线
+• 腕部较长
+
+腕部
+
+腕部连接器
+
+• 定制机器人接口
+• 通过定制转接件快速搭建原型
+
+• 可灵活适配定制设计
+• 便于原型搭建
+
+• 需要额外的机械设计工作
+• 需要外部布线
+• 腕部较长
+
+内部
+
+内部引脚焊盘
+
+• 紧凑型集成设计
+• 需要尽量缩短腕部长度并采用内部走线
+
+• 腕部长度最短
+• 集成布线整洁
+
+• 对安装对齐精度要求较高
+• 电气连接需要定制弹簧针阵列
+• 机械与电气集成更复杂
+
+3. 机械集成
+
+3.1 安装接口
+
+**法兰**
+
+**腕部**
+
+**内部**
+
+3.2 负载要求
+
+灵巧手重量：1.3 kg
+
+建议机器人负载能力 ≥ 5 kg
+
+4. 电气集成
+
+4.1 供电要求
+
+电压：18–28 V
+
+最大功耗：
+
+单手：平均 100 W，峰值 180 W
+
+双手：平均 200 W，峰值 360 W
+
+4.2 通信接口
+
+180 Hz 触觉数据传输需要使用以太网（1000BASE-T）。
+
+以太网（100BASE-TX）即可满足灵巧手控制和 30 Hz 触觉数据传输的需求。
+
+典型带宽占用（每只手）：
+
+30 Hz（处理后的输出）：约 14 Mbps（设置方法请参阅“禁用触觉原始图像”一节）
+
+30 Hz（处理后的输出 + 原始图像）：约 80 Mbps（默认）
+
+180 Hz（原始图像）：约 400 Mbps
+
+4.3 双手配置
+
+双手配置支持两种网络连接方式：使用交换机（推荐），或使用多个以太网接口。
+
+使用交换机（推荐）：
+
+通过交换机连接上位机与两台设备。
+
+将同一个上位机 IP（例如 192.168.10.240）设为触觉数据目标 IP。
+
+确保所有设备位于同一网段。
+
+使用多个以太网接口：
+
+上位机的每个接口必须使用不同的 IP 地址。
+
+每只灵巧手必须与对应的上位机接口位于同一子网。
+
+每只灵巧手配置的触觉数据目标 IP 必须与对应上位机接口的 IP 一致。
+
+4.4 腕部连接器
+
+连接器位于灵巧手背面的腕部位置。引脚排列如下：
+
+
+
+
+
+引脚编号
+
+信号名称
+
+说明
+
+
+
+1, 2
+
+PWR
+
+电源输入（正极）
+
+
+
+8, 9
+
+GND
+
+电源输入（负极）
+
+
+
+12
+
+MDI0_N
+
+以太网
+1000BASE-T
+
+以太网
+100BASE-TX
+
+10
+
+MDI0_P
+
+6
+
+MDI1_N
+
+7
+
+MDI1_P
+
+4
+
+MDI2_N
+
+100BASE-TX 不使用
+
+5
+
+MDI2_P
+
+3
+
+MDI3_N
+
+11
+
+MDI3_P
+
+4.5 连接盒
+
+连接盒将定制腕部接口转换为标准电源接口和以太网接口，通常与腕部连接器配合使用。
+
+连接盒的端口如下：
+
+端口
+
+连接器
+
+说明
+
+注意事项
+
+**A**
+
+定制连接器
+
+通过定制线束连接灵巧手
+
+接口与灵巧手相同
+
+**B**
+
+RJ45
+
+以太网接口（1000BASE-T）
+
+支持可锁紧网线（防松设计）
+
+**C**
+
+DC 5.5 × 2.5
+
+外部电源输入（兼容随附的电源适配器）
+
+端口 C 或 D 任选其一单独使用
+请勿同时连接两个端口
+
+**D**
+
+XT-30
+
+外部电源输入（兼容 XT30 电源连接器）
+
+4.6 内部引脚焊盘
+
+
+
+
+
+引脚
+
+信号
+
+说明
+
+
+
+1, 2, 3
+
+PWR
+
+电源输入（正极）
+
+
+
+4, 5, 6
+
+GND
+
+电源输入（负极）
+
+
+
+13
+
+FAN_PWR
+
+风扇供电（6 V，最大 0.2 A）
+
+
+
+7,8,14
+
+RESERVED
+
+请勿使用
+
+
+
+15
+
+MDI0_N
+
+以太网
+1000BASE-T
+
+以太网
+100BASE-TX
+
+9
+
+MDI0_P
+
+16
+
+MDI1_N
+
+10
+
+MDI1_P
+
+17
+
+MDI2_N
+
+100BASE-TX 不使用
+
+11
+
+MDI2_P
+
+18
+
+MDI3_N
+
+12
+
+MDI3_P
+
+5. 集成示例
+
+本节介绍一种通过法兰接口集成的典型方案。在此示例中，电源线和网线通过机器人本体走线，机器人板载系统采用 ARM 架构，运行 Ubuntu 22.04。
+
+5.1 安装灵巧手
+
+本节介绍如何通过法兰接口将灵巧手安装到机械臂上。
+
+将定位销（φ6 × 10）插入机械臂末端的定位孔。
+
+将法兰转接件对准并装到机器人末端，确保与定位销正确配合，且安装面贴合平整。
+
+安装 M6 × 10 螺钉，并按对角（交叉）顺序拧紧。
+
+将 Sharpa Wave 灵巧手装到法兰转接件上，并使用 M4 × 12 螺钉固定
+
+5.2 连接电源和网络
+
+将灵巧手连接到连接盒。
+
+将电源输入连接至机器人电源接口（XT30 或 DC 5.5 × 2.5），也可将随附的电源适配器插入交流电源插座供电。
+
+连接以太网接口：
+
+如果上位机有多个以太网端口，将每个连接盒直接连接到上位机的一个端口。
+
+如果上位机只有一个以太网端口，通过**交换机**连接所有设备（上位机 ↔ 交换机 ↔ 连接盒）。
+
+5.3 检查线缆走线
+
+确保线缆沿机器人结构固定牢固。
+
+避免干涉机器人运动。
+
+避免线缆过度弯折或受拉。
+
+5.4 上电并连接
+
+确保 Sharpa Wave 与上位机（ARM 计算机）位于同一网段
+
+按照第 5.1 节“默认网络设置”配置上位机 IP 地址，例如 192.168.10.240
+
+下载 ARM 版 Sharpa Wave SDK
+
+按照 README.md 中的说明运行 sharpa_wave_example
+
+如果 Sharpa Wave 开始运动，表示连接成功。
+
+6. 腕部相机集成
+
+在腕部安装相机，可显著增强操作和遥操作任务中的感知能力。
+本节介绍通过**腕部接口**安装相机的设计要点。
+
+以下以 Intel RealSense D405 等深度相机为参考，相关建议同样适用于类似设备。
+
+6.1 设计前的确认事项
+
+集成前，请查看相机数据手册并确认以下信息：
+
+机械安装接口
+
+线缆类型及走线要求
+
+Field of view（FOV），视场
+
+这些参数直接影响相机位置、可见范围和集成复杂度。
+
+6.2 相机位置建议
+
+观察方向
+
+相机应朝向手掌前方的工作区域。
+
+建议略微向下倾斜（约 **20°**），以便：
+
+更清楚地观察接触区域
+
+减少手指遮挡
+
+在操作过程中保持视野稳定
+
+具体角度应根据实际应用调整。
+
+视场覆盖范围
+
+相机的安装位置应确保其视场覆盖**手掌和手指**。
+
+设计时：
+
+使用 CAD 或简单几何模型估算视场
+
+确认关键交互区域位于视野内
+
+视场模型只是近似结果，需通过实际硬件验证
+
+走线与避让空间
+
+设计初期就必须考虑线缆走线：
+
+避免干涉手指运动和工作区域
+
+与周围结构保持足够间距
+
+为线缆预留足够的弯曲空间
+
+常见走线路径包括：
+
+沿腕部侧面
+
+沿腕部下侧
+
+6.3 安装结构设计
+
+通过腕部接口安装相机，通常需要定制转接件。
+
+转接件结构
+
+为便于制造并提高设计灵活性，转接件通常分为两部分：
+
+连接腕部接口的**腕部侧组件**
+
+安装相机的**相机侧组件**
+
+定位与重复安装一致性
+
+为确保每次装配后的相机位姿一致：
+
+设置精密定位结构（例如定位销）
+
+避免仅依靠螺钉定位
+
+如果转接件需要频繁拆装，这一点尤为重要。
+
+原型制作与生产
+
+使用 **3D 打印**快速制作原型并验证设计
+
+验证完成后，使用 **CNC 加工**制造最终零件，以保证强度和精度
+
+6.4 要点汇总
+
+腕部相机集成应满足以下要求：
+
+工作区域的视野稳定、无遮挡
+
+不干涉灵巧手运动
+
+线缆走线可靠
+
+重复装配后仍能保持定位一致
+
+Sharpa Pilot
+
+敬请期待
+
+开发指南
+
+SDK 概述
+
+Sharpa Wave SDK 提供统一的编程接口，用于控制灵巧手、读取实时状态反馈，并将触觉感知集成到机器人应用中。
+
+它既适合快速原型开发，也适用于生产级系统集成。
+
+1. 支持的语言
+
+Sharpa Wave SDK 提供 Python 和 C++ 两个版本，两者的核心抽象和 API 保持一致。
+
+**Python SDK** 推荐用于：
+
+快速开发与原型验证
+
+算法开发与研究
+
+数据处理与机器学习集成
+
+**C++ SDK** 推荐用于：
+
+对性能要求较高的应用
+
+实时控制系统
+
+嵌入式或生产环境部署
+
+两个 SDK 均提供设备管理、运动控制、状态反馈和触觉感知等核心功能，切换语言时只需少量调整。
+
+典型的开发方式是先用 Python 验证原型，再在需要更高性能或更紧密的系统集成时迁移到 C++。
+
+2. 核心功能
+
+通过 SDK 可使用设备的全部功能：
+
+**设备管理**
+
+发现网络中的可用设备
+
+连接或断开设备
+
+查询设备元数据和状态
+
+**运动控制**
+
+关节位置控制
+
+导纳控制（力 → 运动）
+
+MIT 阻抗控制
+
+运行时参数调节（刚度、阻尼等）
+
+**状态反馈**
+
+关节角度、速度和力矩（500 Hz）
+
+设备状态与故障信息
+
+**触觉感知**
+
+获取多模态触觉数据：
+
+原始图像
+
+形变图
+
+六维力
+
+接触点
+
+支持轮询和回调两种数据处理方式
+
+**系统配置**
+
+切换控制源和控制模式
+
+网络与设备配置
+
+运行时参数调整
+
+**时间同步**
+
+查询和配置时间同步方式
+
+读取时间同步状态
+
+获取数据帧的采集时间及其有效性和精度
+
+3. 架构概述
+
+SDK 采用**管理器–设备架构**：
+
+**SharpaWaveManager**
+
+单例入口
+
+负责设备发现和连接生命周期管理
+
+**SharpaWave**
+
+表示已连接的灵巧手设备
+
+提供运行期间所需的全部控制与感知接口
+
+Python 和 C++ 使用相同的抽象结构。
+
+4. 典型使用流程
+
+SDK 的典型使用流程如下：
+
+获取全局管理器实例
+
+发现可用设备
+
+连接设备
+
+等待设备就绪
+
+配置控制源和控制模式
+
+发送指令或读取数据
+
+正常断开连接
+
+使用触觉感知时，还可能需要：
+
+等待触觉功能就绪
+
+执行触觉标定
+
+通过轮询获取触觉帧
+
+通过回调处理触觉数据
+
+5. 与 Sharpa Pilot 的关系
+
+Sharpa Pilot 与 SDK 使用相同的底层通信接口：
+
+同一时刻仅允许**一个控制源**发送运动指令
+
+两者共用触觉数据流端口
+
+**重要提示：**
+
+请勿同时运行 SDK 触觉程序和 Sharpa Pilot
+
+发送指令前，确保已将控制源切换为 SDK
+
+安装与配置
+
+1. 系统要求
+
+**组件**
+
+**要求**
+
+CPU
+
+x86_64 / arm64
+
+操作系统
+
+Ubuntu 22.04 / 24.04
+
+Python SDK
+
+Python 3.10-3.13
+
+C++ SDK
+
+C++17 或更高版本
+
+2. 安装
+
+2.1 下载
+
+从以下地址下载 Sharpa Wave SDK：[https://www.sharpa.com/pages/downloads](https://www.sharpa.com/pages/download)
+
+选择与 CPU 架构匹配的安装包（例如 amd64 或 arm64）。
+
+2.2 安装 SDK 软件包
+
+安装 Debian 软件包：
+
+sudo dpkg -i <sharpa-wave-sdk-package>.deb
+
+安装内容包括：
+
+运行库
+
+C++ 头文件
+
+Python 绑定
+
+配置文件和示例
+
+2.3 软件包目录结构
+
+SDK 的典型安装目录结构如下：
+
+/opt/sharpa-wave-sdk/include/SharpaWaveSDK.h
+/opt/sharpa-wave-sdk/lib/libsharpa-wave-sdk.so
+/opt/sharpa-wave-sdk/python/sharpa/__init__.py
+/opt/sharpa-wave-sdk/python/sharpa/sharpa.cpython-310-x86_64-linux-gnu.so
+/opt/sharpa-wave-sdk/python/sharpa/sharpa.cpython-311-x86_64-linux-gnu.so
+/opt/sharpa-wave-sdk/python/sharpa/sharpa.cpython-312-x86_64-linux-gnu.so
+/opt/sharpa-wave-sdk/python/sharpa/sharpa.cpython-313-x86_64-linux-gnu.so
+/opt/sharpa-wave-sdk/README.md
+/opt/sharpa-wave-sdk/config/...
+/opt/sharpa-wave-sdk/sample/...
+
+最常用的路径包括：
+
+公共 C++ 头文件：`/opt/sharpa-wave-sdk/SharpaWaveSDK.h`
+
+运行库：`/opt/sharpa-wave-sdk/`
+
+Python 包：`/opt/sharpa-wave-sdk/python/`
+
+配置文件和示例：`/opt/sharpa-wave-sdk/`
+
+2.4 各语言的环境配置
+
+**Python SDK**
+
+Python 模块随 `sharpa-wave-sdk` Debian 软件包自动安装。
+
+模块位于 `/opt/sharpa-wave-sdk/python/`。
+
+安装 Python 示例所需的可选依赖：
+
+pip install -r python/requirements.txt
+
+如果只运行触觉可视化示例，且希望使用系统软件包，可安装：
+
+sudo apt install python3-numpy python3-opencv
+
+**C++ SDK**
+
+公共 C++ 头文件和运行库随 sharpa-wave-sdk Debian 软件包自动安装。
+
+编译 C++ 示例前，请安装 C++ 构建工具链：
+
+sudo apt install build-essential pkg-config
+
+编译触觉 C++ 示例前，请安装 OpenCV 开发头文件：
+
+sudo apt install libopencv-dev
+
+链接应用程序时使用：
+
+-I/opt/sharpa-wave-sdk \
+-L/opt/sharpa-wave-sdk \
+-lsharpa-wave-sdk -ldl \
+-Wl,-rpath,/opt/sharpa-wave-sdk/
+
+Python SDK 指南
+
+1. 快速入门
+
+本节介绍完成基本集成的最简推荐流程。
+
+1.1 开始前的准备
+
+运行示例前：
+
+为 Sharpa Wave 上电
+
+将上位机与设备连接到同一网段
+
+确认 SDK 的 Python 模块已正确安装
+
+硬件连接、安全操作和设备启动方法，请参阅产品用户手册。
+
+1.2 最简 Python 示例
+
+import sys
+import time
+
+sys.path.insert(0, "/opt/sharpa-wave-sdk/python")
+
+from sharpa import ControlMode, ControlSource, SharpaWaveManager
+
+def main() -> int:
+    manager = SharpaWaveManager.get_instance()
+    time.sleep(1)
+
+    sns = manager.get_all_device_sn()
+    if not sns:
+        print("No device found")
+        return 1
+
+    wave = manager.connect(sns[0])
+
+    if not wave.start():
+        print("Failed to start device")
+        manager.disconnect_all()
+        return 1
+
+    try:
+        while not wave.is_hand_ready():
+            time.sleep(0.2)
+
+        err_source = wave.set_control_source(ControlSource.SDK)
+        err_mode = wave.set_control_mode(ControlMode.POSITION)
+        if err_source.code != 0 or err_mode.code != 0:
+            print("Failed to initialize control state")
+            return 1
+
+        state = wave.get_states()
+        print(f"Current joint angles: {state.angles}")
+
+        target_angles_deg = [0.0] * 22
+        err = wave.set_joint_position_degree(target_angles_deg)
+        if err.code != 0:
+            message = getattr(err, "to_string", None)
+            print(message() if callable(message) else err.message)
+        else:
+            print("Command sent: move all joints to 0 degree")
+
+        time.sleep(1)
+        return 0
+    finally:
+        wave.set_control_mode(ControlMode.ZERO_FORCE)
+        wave.stop()
+        manager.disconnect_all()
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+
+1.3 运行
+
+假设 SDK 已安装到默认系统路径，可使用以下命令运行示例：
+
+python3 sharpa_wave_quick_start.py
+
+更多示例请参阅：
+
+/opt/sharpa-wave-sdk/sample
+
+2. API 使用指南
+
+2.1 设备发现与连接
+
+2.1.1 获取管理器实例
+
+通过单例管理器发现并连接设备。
+
+manager = SharpaWaveManager.get_instance()
+
+2.1.2 发现设备
+
+获取所有已发现设备的序列号：
+
+sns = manager.get_all_device_sn()_map_uv
+
+获取所有已发现设备的完整信息：
+
+devices = manager.get_all_devices()
+
+`get_all_devices()` 返回 `DeviceInfo` 结构体列表。
+
+2.1.3 按序列号连接
+
+wave = manager.connect(device_sn)
+
+已知目标序列号时，使用此重载。
+
+2.1.4 按左右手连接
+
+from sharpa import HandSide
+
+wave = manager.connect(HandSide.RIGHT)
+
+需要按逻辑上的左手或右手连接，而不指定序列号时，使用此重载。
+
+2.1.5 使用自定义配置连接
+
+需要自定义触觉或启动行为时，使用 `SharpaWaveConfig`。
+
+from sharpa import SharpaWaveConfig
+
+config = SharpaWaveConfig()
+config.disable_tactile = False
+config.disable_sync_time = False
+config.tactile_config_file = ""
+
+wave = manager.connect(device_sn, config)
+
+将 `disable_sync_time` 设为 `True` 可禁用自动和手动 HTTPS 校时。此选项不影响设备已有的 NTP/PTP/gPTP 配置、同步管理接口和单调时间映射。
+
+2.1.6 检查连接状态
+
+connected = manager.is_connected(device_sn)
+
+2.1.7 断开连接
+
+manager.disconnect(device_sn)
+manager.disconnect_all()
+
+断开连接后，不得再次使用旧的 `SharpaWave` 对象引用。
+
+2.2 设备生命周期
+
+2.2.1 等待就绪
+
+连接后，须等待设备就绪再发送指令。
+
+while not wave.is_hand_ready():
+    time.sleep(0.2)
+
+如果已启用触觉功能，还可以检查：
+
+tactile_ready = wave.is_tactile_ready()
+
+2.2.2 显式启动与停止
+
+连接设备后，先调用 `start()` 启动时间映射和触觉处理。启动成功不代表时间源已同步；同步状态须单独查询。
+
+started = wave.start()
+
+使用 `stop()` 停止 SDK 的时间同步后台处理和触觉处理，保留设备连接。此调用不是关节运动停止指令，也不关闭设备端已配置的墙钟同步服务。
+
+stopped = wave.stop()
+
+2.2.3 销毁设备对象
+
+wave.destroy()
+destroyed = wave.is_destroyed()
+
+调用 `destroy()` 后，内部资源会被释放。在管理器重新连接设备之前，应将该对象引用视为无效。
+
+2.2.4 重启设备
+
+err = wave.reboot()
+
+重启后，需要再次等待设备就绪。
+
+2.3 设备信息与配置
+
+2.3.1 读取设备信息
+
+需要结构化元数据时，使用 `get_device_info()`。
+
+info = wave.get_device_info()
+
+需要序列化的 JSON 表示时，使用 `get_device_info_json()`。
+
+json_str = wave.get_device_info_json()
+
+常见字段包括：
+
+序列号
+
+固件版本
+
+左手或右手
+
+设备类型
+
+IP 地址
+
+TCP/UDP 端口
+
+运行状态
+
+has_fingertip_tactile
+
+2.3.2 时间同步
+
+设备连接可用时，可查询或设置时间同步。能力查询成功后也会按设备能力启动或复用单调时间映射；持续采集时调用 `start()` 启动后台状态监测。
+
+**查询同步信息**
+
+分别读取支持的同步方式、当前配置和同步状态：
+
+err, caps = wave.get_wall_clock_sync_capabilities()
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+err, config = wave.get_wall_clock_sync_config()
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+err, status = wave.get_wall_clock_sync_status()
+if err.code != 0:
+    raise RuntimeError(err.message)
+print(status.state, status.accuracy)
+
+**配置同步方式**
+
+例如配置 NTP。`ntp_server` 为现场服务器地址；提交前确认设备支持 NTP 及示例使用的默认轮询参数。
+
+from sharpa import NtpConfig, WallClockSyncConfigRequest
+
+ntp = NtpConfig()
+ntp.server_address = ntp_server
+request = WallClockSyncConfigRequest()
+request.version = caps.version
+request.selection = ntp
+
+err, accepted = wave.set_wall_clock_sync_config(request)
+if err.code != 0:
+    raise RuntimeError(err.message)
+print("Requested revision:", accepted.config_revision)
+
+同步配置由所有客户端共享。设置成功仅表示请求被接受；继续查询配置版本、同步状态和精度，确认实际生效情况。
+
+**HTTPS 一次校时**
+
+设备采用 HTTPS 配置、该配置已生效且允许校时时，可调用 `sync_time()`。连接时须设置 `disable_sync_time = False`；此调用与上述 NTP 配置分别使用。
+
+err = wave.sync_time()
+if err.code != 0:
+    print(err.message)
+
+调用后检查 `FREE_RUNNING` 状态及精度。已完成校时时，重复调用可能成功但不再次写钟。
+
+典型配置示例、参数范围和 NTP 配置与等待示例，请参阅附录 5“时间同步参考”。采集时间的读取，请参阅“读取关节状态”和“帧内容模型”。
+
+2.3.3 设置设备 IP 地址
+
+err = wave.set_device_ip("192.168.10.30")
+
+更改设备 IP 地址会触发设备重启。重启后：
+
+按需更新上位机网络设置
+
+确保上位机与设备位于同一网段
+
+重新连接设备
+
+2.3.4 电流系数与速度系数
+
+这些接口可在设备运行期间按比例调整电流和速度的有效上限，无需更改应用层运动逻辑。
+
+电流系数用于调节关节电流输出的上限比例。
+
+err_set = wave.set_current_coeff(0.6)
+if err_set.code != 0:
+    print(err_set.message)
+
+err_get, coeff = wave.get_current_coeff()
+if err_get.code == 0:
+    print(f"Current coefficient: {coeff}")
+
+需要降低输出力或让运行更保守时，可减小该系数。
+
+速度系数用于调节关节角速度的上限比例。
+
+err_set = wave.set_speed_coeff(0.5)
+if err_set.code != 0:
+    print(err_set.message)
+
+err_get, coeff = wave.get_speed_coeff()
+if err_get.code == 0:
+    print(f"Speed coefficient: {coeff}")
+}
+
+测试、演示或交互过程中需要降低运动速度、提高交互安全性时，可减小该系数。
+
+**安全建议：**
+
+调整电流系数或速度系数时：
+
+从推荐的默认值开始
+
+只有在应用经过充分验证后才提高系数
+
+执行任务前，先在受控环境中验证调整效果
+
+控制效果尚不确定或调参尚未完成时，强烈建议采用保守的系数设置。系数过大可能导致运动不稳定、机械负载过大或硬件损坏。
+
+2.3.5 硬件累计在线时长
+
+这些接口用于查询设备上各硬件组件的累计在线时长，单位为秒。
+
+电机：22 个条目（`MotorLivetimeEntry`）。使用 `is_valid()` 和 `uid_hex()`；UID 全为零表示该位置无效或离线。
+
+指尖：10 个通道（`FingerLivetimeEntry`）。右手为通道 0–4，左手为通道 5–9。`channel_id == -1` 表示该位置无效（未安装或不支持）。
+
+err, livetime = wave.get_hardware_livetime()
+if err.code != 0:
+    print(err.message)
+else:
+    for i, m in enumerate(livetime.motors):
+        if m.is_valid():
+            print(f"Motor[{i:02d}] uid={m.uid_hex()} live={m.live_secs}s")
+        else:
+            print(f"Motor[{i:02d}] (invalid / offline slot)")
+
+    for f in livetime.right_hand_fingers():
+        print(f"Right finger ch{f.channel_id}: {f.live_secs}s")
+
+    for f in livetime.left_hand_fingers():
+        print(f"Left finger ch{f.channel_id}: {f.live_secs}s")
+
+2.3.6 读取背隙历史记录
+
+设备上的背隙标定历史以 JSON 记录存储在文件 `0x0004` 中。先用 `json_store_stat` 查询记录数量，再用 `json_store_read` 分页读取。
+
+步骤 1 — 获取记录数量
+
+BACKLASH_JSON_STORE = 0x0004
+
+err_stat, total = wave.json_store_stat(BACKLASH_JSON_STORE)
+if err_stat.code != 0:
+    print(err_stat.message)
+else:
+    print(f"Backlash history records: {total}")
+
+步骤 2 — 分页读取全部记录
+
+import json
+
+BACKLASH_JSON_STORE = 0x0004
+
+err_stat, total = wave.json_store_stat(BACKLASH_JSON_STORE)
+if err_stat.code != 0:
+    print(err_stat.message)
+elif total == 0:
+    print("No backlash history on device.")
+else:
+    page_size = 50
+    offset = 0
+    while offset < total:
+        err_read, _, records = wave.json_store_read(
+            BACKLASH_JSON_STORE, offset, page_size
+        )
+        if err_read.code != 0:
+            print(err_read.message)
+            break
+
+        for raw in records:
+            record = json.loads(raw)
+            ts = record.get("ts", 0)
+            backlash = record.get("backlash_data")
+            print(f"timestamp={ts}, backlash_data={backlash}")
+
+        if not records:
+            break
+        offset += len(records)
+
+每条记录都是一个 JSON 对象。背隙历史使用以下字段：
+
+`ts` — 保存记录时的 Unix 时间戳，单位为秒。
+
+`backlash_data` — 各关节背隙值组成的数组，单位为度；`null` 表示该条记录中未保存此关节的数据。
+
+如果 `total` 为 0，表示 JSON 存储中尚无背隙历史记录（例如在支持此功能的固件中，尚未成功提交过背隙数据）。
+
+2.3.7 通用参数访问
+
+可通过通用 JSON 接口控制高级设置。
+
+设置参数：
+
+import json
+
+err = wave.set_parameter(json.dumps({"key": "value"}))
+
+获取参数：
+
+err, json_str = wave.get_parameter(["key1", "key2"])
+
+其他参数的定义将在相关章节中说明。
+
+2.4 运动控制
+
+2.4.1 使能状态
+
+执行运动控制前，必须确保设备处于使能状态。
+
+err1, enabled = wave.get_enable_state()
+err2 = wave.set_enable_state(True)
+
+调用 `set_control_mode` 或 `set_control_source` 接口时，设备会自动切换为使能状态。
+
+调用硬件设置修改接口时，设备会自动取消使能；调用完成后，自动恢复使能状态。
+
+2.4.2 控制源
+
+通过 SDK 驱动灵巧手的应用程序应显式将控制源设为 SDK。
+
+from sharpa import ControlSource
+
+wave.set_control_source(ControlSource.SDK)
+err, source = wave.get_control_source()
+
+2.4.3 控制模式
+
+发送某一模式的指令前，先设置对应的控制模式。
+
+from sharpa import ControlMode
+
+wave.set_control_mode(ControlMode.POSITION)
+err, mode = wave.get_control_mode()
+
+可用的公开控制模式包括：
+
+`ZERO_FORCE`
+
+`POSITION`
+
+`ADMITTANCE`
+
+`MIT`
+
+2.4.4 位置控制
+
+以弧度发送关节位置：
+
+wave.set_control_mode(ControlMode.POSITION)
+angles_rad = [0.0] * 22
+err = wave.set_joint_position(angles_rad)
+
+显式指定弧度的接口：
+
+auto err = wave.set_joint_position_rad(angles_rad);
+
+以度发送关节位置：
+
+angles_deg = [0.0] * 22
+err = wave.set_joint_position_degree(angles_deg)
+
+所有基于整手关节向量的运动接口，其输入向量都必须遵循 SDK 定义的关节自由度顺序。
+这适用于位置指令及其他使用整手关节向量的 API。
+完整顺序定义请参阅**附录 1“关节自由度顺序”**。
+
+2.4.5 导纳控制
+
+在导纳模式下，控制器调节机器人对外部交互力的动态响应。导纳控制以外力为输入，生成运动指令（位置）作为输出，模拟虚拟质量–弹簧–阻尼系统。
+
+其中：
+
+$F_{ext}$：测得的外力/力矩（N·m）
+
+$M_{d}$：虚拟质量/惯量（kg·m²）
+
+$B_{d}$：虚拟阻尼（N·m·s/rad）
+
+$K_{d}$：虚拟刚度（N·m/rad）
+
+$x_{d}$：标称目标轨迹（rad）
+
+$x_{ref}$：修正后的参考轨迹（rad）
+
+使用此模式时，先将控制模式切换为 `ADMITTANCE`，再通过关节位置接口设置标称目标轨迹：
+
+wave.set_control_mode(sharpa::ControlMode::ADMITTANCE);
+std::vector<float> angles_rad(22, 0.0f);
+auto err = wave.set_joint_position(angles_rad);
+
+启用该模式后，可通过参数设置接口配置各关节的虚拟动态特性（质量、阻尼和刚度），从而调节交互时机器人的“柔软程度”或“沉重感”：
+
+import json
+
+params = {
+    "stiffness_coeff": 0.5,
+    "stiffness": [
+        3.6, 3.6, 2.4, 2.4, 2.4, 3.6, 3.6, 2.4, 0.8, 3.6, 3.6,
+        2.4, 0.8, 3.6, 3.6, 2.4, 0.8, 3.6, 3.6, 3.6, 2.4, 0.8,
+    ],
+    "mass": [0.001] * 22,
+    "damping": [
+        0.25, 0.25, 0.25, 0.25, 0.15, 0.25, 0.25, 0.15, 0.05,
+        0.25, 0.25, 0.15, 0.05, 0.25, 0.25, 0.15, 0.05, 0.25,
+        0.25, 0.25, 0.15, 0.05,
+    ],
+    "torque_threshold": [
+        0.8, 1.0, 0.5, 1.0, 0.08, 0.5, 1.0, 0.08, 0.08, 0.5, 1.0,
+        0.08, 0.08, 0.5, 1.0, 0.08, 0.08, 0.24, 0.5, 1.0, 0.08, 0.08,
+    ],
+}
+
+err_param = wave.set_parameter(json.dumps(params))
+if err_param.code != 0:
+    print(err_param.message)
+
+参数定义：
+
+参数
+
+类型
+
+长度
+
+说明
+
+单位
+
+mass
+
+float
+
+22
+
+质量（可逐关节调整）
+
+kg·m²
+
+damping
+
+float
+
+22
+
+阻尼（可逐关节调整）
+
+N·m·s/rad
+
+stiffness
+
+float
+
+22
+
+刚度（可逐关节调整）
+
+N·m/rad
+
+stiffness_coeff
+
+float
+
+1
+
+刚度系数（全局）。各关节的最终刚度计算方式为：stiffness[i] * stiffness_coeff
+
+无单位
+
+torque_threshold
+
+float
+
+22
+
+力矩阈值。仅当关节力矩超过此值时触发导纳逻辑，以避免摩擦等因素的干扰。
+
+N·m
+
+torque_source
+
+int
+
+22
+
+力矩来源类型（可逐关节调整）：
+• 0：电流（默认）
+• 1：力传感器（仅各手指根部关节可用，例如拇指 CMC 和四指 MCP 关节配备此传感器）
+
+-
+
+2.4.6 MIT 控制
+
+在 MIT 模式下，位置环与速度环并联，两者的输出与前馈力矩 $t_{ff}$相加，得到参考力矩 $T_ref$：
+
+其中：
+
+$T_ref$：参考力矩，单位为 N·m
+
+$Kp$：位置增益
+
+$Kd$：速度增益
+
+$p_target$：目标关节位置，单位为 rad
+
+$p_actual$：实际关节位置，单位为 rad
+
+$v_target$：目标关节速度，单位为 rad/s
+
+$v_actual$：实际关节速度，单位为 rad/s
+
+$t_{ff}$：前馈力矩，单位为 N.m
+
+wave.set_control_mode(ControlMode.MIT)
+
+pos = [0.0] * 22
+vel = [0.0] * 22
+tau = [0.0] * 22
+
+err = wave.set_mit_control(pos, vel, tau)
+
+MIT 控制模式提供一组默认的 `kp` 和 `kd` 参数。如果默认值不适合当前应用，可通过 `set_parameter` 接口修改。
+
+import json
+
+params = {
+    "torque_source": [0] * 22,
+    "mit_kp": [20, 20, 8, 25, 4, 5, 25, 4, 1, 5, 25, 4, 1, 5, 25, 4, 1, 2, 5, 25, 4, 1],
+    "mit_kd": [
+        0.5, 0.5, 0.2, 0.25, 0.1, 0.2, 0.25, 0.1, 0.01, 0.2, 0.25,
+        0.1, 0.01, 0.2, 0.25, 0.1, 0.01, 0.01, 0.2, 0.25, 0.1, 0.01,
+    ],
+}
+
+err_param = wave.set_parameter(json.dumps(params))
+if err_param.code != 0:
+    print(err_param.message)
+
+参数定义：
+
+参数
+
+类型
+
+长度
+
+说明
+
+单位
+
+mit_kp
+
+float
+
+22
+
+刚度（可逐关节调整）
+
+N·m/rad
+
+mit_kd
+
+float
+
+22
+
+阻尼（可逐关节调整）
+
+N·m·s/rad
+
+**注意：**`kp` 和 `kd` 的值不合适可能导致系统振荡。
+
+建议保持 `Kd` 的默认值，通过调整 `Kp` 调节关节刚度。`Kp` 的推荐范围如下（仅适用于 `torque_source` 设为 current（默认值）的情况；**否则可能发生振荡**）：
+
+关节索引
+
+Kp_min
+
+Kp_max
+
+0
+
+10
+
+40
+
+1
+
+10
+
+40
+
+2
+
+2
+
+20
+
+3
+
+10
+
+25
+
+4
+
+2
+
+8
+
+5
+
+2
+
+20
+
+6
+
+10
+
+25
+
+7
+
+2
+
+8
+
+8
+
+0.2
+
+1.2
+
+9
+
+2
+
+20
+
+10
+
+10
+
+25
+
+11
+
+2
+
+8
+
+12
+
+0.2
+
+1.2
+
+13
+
+2
+
+20
+
+14
+
+10
+
+25
+
+15
+
+2
+
+8
+
+16
+
+0.2
+
+1.2
+
+17
+
+1
+
+2
+
+18
+
+2
+
+20
+
+19
+
+10
+
+25
+
+20
+
+2
+
+8
+
+21
+
+0.2
+
+1.2
+
+2.4.7 读取关节状态
+
+使用 `get_states()` 读取最新的关节状态数据包。
+
+state = wave.get_states();
+
+返回的 `State` 包含：
+
+`timestamp`
+
+`sequence`
+
+`angles`
+
+`velocities`
+
+`torques`
+
+`time`
+
+`time` 包含同帧的接收时间、采集时间及其状态和精度。例如：
+
+from sharpa import FrameTimeState
+
+timing = state.time
+if timing.host_mono_state == FrameTimeState.VALID:
+    print(timing.acquire_host_mono_us, timing.host_mono_accuracy)
+if timing.hand_wall_state == FrameTimeState.VALID:
+    print(timing.acquire_hand_wall_us, timing.hand_wall_accuracy)
+
+分别检查两种采集时间的有效性和精度，相关定义请参阅附录 5“时间同步参考”。墙钟无效时仍可处理有效关节数据；旧 `timestamp` 不能单独用于判断新帧。
+
+2.4.8 仅读取关节位置
+
+SDK 提供了仅读取位置的便捷 API。
+
+err_rad, positions_rad = wave.get_joint_position_rad()
+err_deg, positions_deg = wave.get_joint_position_degree()
+
+2.4.9 MCU 控制
+
+MCU 使能 API 通过 PM_CTL 电源管理通道，在设备层控制 MCU 的供电/使能状态。
+
+`get_mcu_enable()` 读取当前 MCU 使能状态。
+
+err, enabled = wave.get_mcu_enable()
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+`set_mcu_enable(bool enable)` 设置是否使能 MCU。
+
+from sharpa import SharpaWaveManager
+
+manager = SharpaWaveManager.get_instance()
+wave = manager.connect(device_sn)
+wave.start()
+
+err = wave.set_mcu_enable(True)   # Enable MCU
+err = wave.set_mcu_enable(False)  # Disable MCU
+
+2.5 触觉数据
+
+Sharpa Wave SDK 通过轮询和回调接口，为支持触觉功能的设备提供触觉数据访问。根据设备能力和运行时配置，数据可包括原始图像、形变图、力相关特征、接触点信息及其他结构化输出。
+
+2.5.1 功能支持与就绪状态
+
+使用触觉 API 前，请同时检查设备是否支持触觉功能，以及该功能是否就绪。
+
+supported = wave.has_tactile_support();
+ready = wave.is_tactile_ready();
+
+`has_tactile_support()` 表示已连接的设备是否支持触觉感知。
+
+`is_tactile_ready()` 表示触觉处理流程是否已成功初始化，并可提供数据。
+
+如果设备不支持触觉功能或该功能尚未就绪，触觉帧 API 可能调用失败或无法返回有效数据。
+
+2.5.2 触觉标定
+
+触觉信号随时间发生漂移时，可通过触觉标定将触觉输出归零，在任务开始前建立清晰的参考基线。
+
+建议在开始新的任务、实验或数据采集流程之前执行触觉标定。
+
+标定触觉零点：
+
+ok = wave.calib_tactile(num_frames =20, max_retry =10);
+
+标定前：
+
+保持灵巧手静止
+
+确保指尖不接触外部物体
+
+2.5.3 获取触觉帧
+
+同步获取触觉帧：
+
+frame = wave.fetch_tactile_frame(0, 1.0)
+if frame is not None:
+    raw = frame["content"].get("RAW")
+    deform = frame["content"].get("DEFORM")
+    f6 = frame["content"].get("F6")
+    contact_point = frame["content"].get("CONTACT_POINT")
+
+其中：
+
+channel：触觉通道索引。触觉通道索引的定义**请参阅附录 2“触觉通道映射”。**
+
+timeout：最长等待时间，单位为秒
+
+不应假定每一帧都包含全部数据载荷。读取对应数据前，务必先检查相应键是否存在。
+
+2.5.4 触觉回调
+
+异步处理触觉数据：
+
+def tactile_callback(frame):
+    if frame is None:
+        return
+
+    channel = frame["channel"]
+    timestamp = frame["ts"]
+    raw = frame["content"].get("RAW")
+    deform = frame["content"].get("DEFORM")
+    f6 = frame["content"].get("F6")
+    contact_point = frame["content"].get("CONTACT_POINT")
+
+
+wave.set_tactile_callback(tactile_callback)
+
+回调在数据采集流程中执行，应尽量保持轻量。耗时处理应交给工作线程或队列。
+
+2.5.5 帧内容模型
+
+在 Python 中，触觉帧以类字典对象提供。常见字段包括：
+
+`channel`：触觉通道索引
+
+`ts`：帧时间戳
+
+`content`：数据载荷名称到载荷数据的映射
+
+`shape`：数据载荷名称到形状信息的映射
+
+`time`：同帧的接收时间、采集时间、状态和精度
+
+完整帧和紧凑帧均通过 `frame["time"]` 提供时间信息。例如：
+
+from sharpa import FrameTimeState
+
+if frame is not None:
+    timing = frame.get("time")
+    if timing is not None:
+        if timing["host_mono_state"] == FrameTimeState.VALID:
+            print(timing["acquire_host_mono_us"], timing["host_mono_accuracy"])
+        if timing["hand_wall_state"] == FrameTimeState.VALID:
+            print(timing["acquire_hand_wall_us"], timing["hand_wall_accuracy"])
+
+时间字段定义请参阅附录 5“时间同步参考”。旧 `ts` 不替代采集时间；墙钟无效时仍可处理有效触觉数据。
+
+`content` 字段可能包含以下数据载荷：
+
+raw_jpg = frame["content"].get("RAW_JPG")
+raw = frame["content"].get("RAW")
+force = frame["content"].get("F6")
+deform_jpg = frame["content"].get("DEFORM_JPG")
+deform = frame["content"].get("DEFORM")
+contact_point = frame["content"].get("CONTACT_POINT")
+
+`frame["content"]` 中的典型数据载荷包括：
+
+类型
+
+说明
+
+典型形状
+
+数据格式
+
+RAW
+
+原始图像
+
+[1, H, W] (H=240,W=320)
+
+numpy.uint8
+
+DEFORM
+
+形变图
+
+[1, H, W] (H=240,W=240)
+
+numpy.uint8
+
+F6
+
+力/触觉特征（例如六维或多通道浮点特征）
+
+[1, 1, 6]
+
+numpy.float32
+
+RAW_JPG / DEFORM_JPG
+
+JPEG 压缩图像
+
+[1, 1, N]（N 为 jpeg 的字节数）
+
+numpy.uint8
+
+CONTACT_POINT
+
+接触点相关的浮点数据
+
+[1, N, 3]（N 为检测到的接触点数量）
+
+numpy.float
+
+需要数值运算或图像处理时，可将返回的数据载荷转换为 NumPy 数组。
+
+import numpy as np
+
+raw_data = frame["content"].get("RAW")
+if raw_data is not None:
+    height = frame["shape"]["RAW"][1]
+    width = frame["shape"]["RAW"][2]
+    raw_image = np.asarray(raw_data).reshape(height, width).astype(np.uint8)
+
+deform_data = frame["content"].get("DEFORM")
+if deform_data is not None:
+    height = frame["shape"]["DEFORM"][1]
+    width = frame["shape"]["DEFORM"][2]
+    deform_image = np.asarray(deform_data).reshape(height, width).astype(np.uint8)
+
+2.5.6 形变映射辅助函数
+
+`SDK 提供用于映射触觉图像空间信息的辅助函数。`
+
+point = wave.deform_map_uv(channel, row, col) #default wave00 if wave is not connected, else it will use connected wave data 
+# point = wave.deform_map_uv(channel, row, col, "Wave01-A4") #for wave-00
+# point = wave.deform_map_uv(channel, row, col, "Wave01-B1") #for wave-00
+mm = wave.deform_map_value(value_ui8)
+
+`这些函数可将形变图的坐标或数值转换为更有意义的几何量或物理量。`
+
+2.5.7 触觉统计
+
+检查触觉数据接收质量：
+
+summary = wave.tactile_summary()
+
+可用于检查数据包接收质量、数据丢失情况，以及运行期间的触觉数据流表现。
+
+2.5.8 触觉端口恢复
+
+如果上位机端口冲突导致触觉功能启动失败，可使用以下恢复辅助函数：
+
+ok = wave.retry_tactile_alternate_port()
+ports = wave.get_tactile_alternate_ports()
+port = wave.get_next_available_tactile_port([])
+bound = wave.bind_tactile_port(port)
+
+当默认上位机端口被占用或不可用时，这些 API 可帮助恢复触觉功能。
+
+2.5.9 禁用触觉原始图像
+
+禁用触觉原始图像传输，同时保留形变图像和六维力数据。
+
+# after wave.start()：
+err = wave.set_parameter(json.dumps({
+    "secret_function": "set_tactile_jpeg_enable",
+    "enable": False,
+    "channel": -1,
+}))
+if err.code != 0:
+    print(err.message)
+time.sleep(0.05)
+
+2.6 硬件管理与控制
+
+2.6.1 电机升级概述
+
+固件包必须是命名有效的 `.hex` 文件：
+
+电机：`MotorDriver_x.y.z.hex`（例如 `MotorDriver_0.0.19.hex`）
+
+典型流程：
+
+Connect → Query versions → Upload .hex → Confirm package on device → Start upgrade → Poll progress → Verify versions
+
+注意事项
+
+升级期间应保持 TCP/PTC 会话稳定。`start_motor_update` 仅启动升级任务，需通过 `get_motor_update_process` 轮询进度。客户端断开连接后，设备可能仍在烧录电机固件。轮询失败或 SDK 超时并不一定表示升级已停止。
+
+仅允许一个客户端控制灵巧手（请勿同时通过 Pilot 和自定义脚本操作同一设备）。
+
+请勿并行运行两个升级会话。如果已有会话处于活动状态，`batch_motor_update` 将返回 `OPERATION_NOT_ALLOWED`。
+
+设备报告忙碌或处于恢复窗口期间，请勿调用 `start_motor_update` / `batch_motor_update`。
+
+`batch_motor_update` 是阻塞调用；升级 22 个电机可能耗时较长，调用期间请勿断开连接。
+
+2.6.2 查询电机版本
+
+`get_latest_motor_version()` 返回设备可用的最新电机固件版本。
+
+err, latest = wave.get_latest_motor_version()
+if err.code != 0:
+    raise RuntimeError(err.message)
+# latest example: "0.0.19"
+
+2.6.3 获取电机运行版本
+
+`get_all_motor_versions()` 返回全部 22 个电机（ID 为 `0–21`）当前运行的固件版本。
+
+err, versions = wave.get_all_motor_versions()
+if err.code != 0:
+    raise RuntimeError(err.message)
+for motor_id, ver in enumerate(versions):
+    print(motor_id, ver)
+# versions.size() == 22
+# versions[i] is motor_id i, e.g. "0.0.18"
+
+`get_current_motor_version(motor_id)` 返回 motor_id 指定的单个电机当前运行的固件版本。
+
+motor_id = 5
+err, version = wave.get_current_motor_version(motor_id)
+
+2.6.4 上传电机固件包
+
+`upload_motor_firmware(hex_path, progress_callback)` 通过 HTTPS 将 `.hex` 文件上传到设备。文件的基本名称必须符合上述命名规则。
+
+def on_progress(percent: int) -> None:
+    print(f"upload progress: {percent}%")
+
+err = wave.upload_motor_firmware(
+    "/path/to/MotorDriver_0.0.19.hex",
+    on_progress,
+)
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+err, latest = wave.get_latest_motor_version()
+
+2.6.5 执行电机升级
+
+提供两种升级方式：
+
+API
+
+使用场景
+
+行为
+
+start_motor_update
+
+单个电机或应变通道
+
+异步——仅启动升级；需要轮询进度
+
+batch_motor_update
+
+多个电机（0–21）
+
+阻塞——SDK 在内部轮询直至完成，并验证版本
+
+get_motor_update_process
+
+配合单电机升级使用
+
+查询进度和状态
+
+电机 ID 约定
+
+电机：`0–21`
+
+应变通道：`32–36`（仅 `start_motor_update` 和 `get_motor_update_process` 支持；`batch_motor_update` 仅支持电机 `0–21`）
+
+`MotorUpgradeStatus` 字段
+
+字段
+
+含义
+
+progress
+
+-1：未知/尚未开始；100：已完成；≥101：失败
+
+isActive
+
+升级进行中时为 true
+
+targetVersion
+
+目标固件版本
+
+motor_id
+
+当前正在处理的电机 ID
+
+errorMessage
+
+失败时的错误说明
+
+升级单个电机
+
+import time
+
+motor_id = 5
+target_version = "0.0.19"
+
+err = wave.start_motor_update(motor_id, target_version)
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+while True:
+    poll_err, status = wave.get_motor_update_process(motor_id)
+    if poll_err.code != 0:
+        raise RuntimeError(poll_err.message)
+
+    if not status.isActive and status.progress == 100:
+        break
+    if not status.isActive and status.progress >= 101:
+        raise RuntimeError(status.errorMessage or "motor update failed")
+
+    time.sleep(0.5)
+
+err, current = wave.get_current_motor_version(motor_id)
+
+批量升级
+
+targets = [
+    (0, "0.0.19"),
+    (1, "0.0.19"),
+    (5, "0.0.20"),
+]
+
+err, results = wave.batch_motor_update(targets)
+if err.code != 0:
+    raise RuntimeError(err.message)
+
+for motor_id, ok in results.items():
+    print(motor_id, "OK" if ok else "FAILED")
+
+2.6.6 升级固件
+
+WaveSDK 支持通过 `upgrade_firmware_from_file` 升级灵巧手固件。传入本地固件包路径即可开始升级。SDK 会上传固件包，报告上传与安装进度，并在设备开始重启后返回。设备重启完成后，请重新连接 SDK。
+
+    def on_progress(stage: str, percent: int) -> None:
+        print(f'\r{stage.capitalize()} progress: {percent}%   ', end='', flush=True)
+        if percent >= 100:
+            print()
+
+    try:
+        err = hand.upgrade_firmware_from_file(firmware_path, on_progress)
+        if err.code != 0:
+            print(f'Firmware upgrade failed: code={err.code}, message={err.message}')
+            return 1
+        return 0
+    finally:
+        SharpaWaveManager.get_instance().disconnect_all()
+
+2.6.7 获取灵巧手型号变体
+
+用于区分标准版 Wave01 与 SE，影响 OTA、触觉策略、电流/速度系数限值及相关行为。
+
+值
+
+含义
+
+"normal"
+
+标准版 Wave01
+
+"se"
+
+Wave01-SE
+
+"unknown"
+
+未识别
+
+variant = wave.get_hand_variant()  # "normal" | "se" | "unknown"
+
+3. 故障排查与错误处理
+
+3.1 错误模型
+
+大多数 SDK 操作返回一个 `Error` 对象，或一个 `(Error, value)` 元组。
+
+`Error.code == 0` 表示本次调用成功；非零时检查 `message` 并按错误码处理。时间同步配置成功仅表示请求被接受；若返回 `RESULT_UNCERTAIN`，先查询实际配置和状态，再决定是否重试。
+
+完整的错误码列表及其含义，请参阅 **附录 3“错误码”**。
+
+示例：
+
+err = wave.set_control_mode(ControlMode.POSITION)
+if err.code != 0:
+    print(err.message)
+
+对于返回 `(Error, value)` 的 API，使用返回值前，务必先检查 `Error` 对象：
+
+err, mode = wave.get_control_mode()
+if err.code == 0:
+    print(mode)
+
+建议做法：
+
+继续执行前，始终检查返回的 `Error`
+
+调试时同时记录 `Error.code` 和 `Error.message`
+
+只有关联的 `Error` 表示成功时，才可认为返回值有效
+
+3.2 检查故障
+
+使用 `get_fault_code()` 检查当前设备和软件的故障状态。
+
+faults = wave.get_fault_code()
+
+返回的映射会在适用时，将每个 `FaultCode` 与相关索引列表关联。索引的含义取决于故障场景。例如：
+
+运动相关故障的索引可能指关节索引
+
+触觉相关故障的索引可能指触觉通道
+
+某些系统级故障没有对应的具体索引，其关联向量可能为空
+
+完整的故障码列表及其含义，请参阅**附录 4“故障码”**。
+
+建议做法：
+
+设备行为异常时，检查上报的故障码
+
+根据涉及的子系统解读关联索引
+
+如有索引信息，可据此缩小运动、触觉或其他子系统问题的排查范围
+
+3.3 常见问题
+
+3.3.1 未发现设备
+
+检查以下事项：
+
+设备已上电
+
+上位机与设备位于同一网段
+
+防火墙或终端安全软件未阻止必要的通信
+
+心跳数据包可到达上位机
+
+3.3.2 连接失败
+
+检查以下事项：
+
+序列号正确
+
+所选的左手或右手可唯一对应到一台设备
+
+可通过网络访问设备
+
+SDK 运行库已正确安装
+
+3.3.3 设备不响应运动指令
+
+检查以下事项：
+
+`is_hand_ready()` 返回 `true`
+
+控制源已设为 `SDK`
+
+已选择正确的控制模式
+
+设备已使能
+
+指令向量的自由度顺序和长度正确
+
+3.3.4 未收到触觉数据
+
+检查以下事项：
+
+设备支持触觉感知
+
+触觉功能已启用且就绪
+
+上位机接收触觉数据所需的端口可用
+
+配置的上位机 IP 和目标端口正确
+
+没有其他应用程序占用触觉端口
+
+3.3.5 端口被占用或触觉端口绑定失败
+
+使用触觉端口恢复辅助函数：
+
+`retry_tactile_alternate_port()`
+
+`get_next_available_tactile_port()`
+
+`bind_tactile_port()`
+
+3.3.6 修改 IP 后无法访问设备
+
+检查以下事项：
+
+设备已完成重启
+
+上位机与设备的新 IP 位于同一网段
+
+应用程序在设备重启后重新连接
+
+3.3.7 调试建议
+
+始终记录 `Error.code` 和 `Error.message`
+
+发送指令前等待设备就绪
+
+启动时记录发现的设备及其 IP 地址
+
+发送运动指令前校验指令向量长度
+
+保持触觉回调轻量
+
+应用程序退出前正常断开连接
+
+C++ SDK 指南
+
+1. 快速入门
+
+本节介绍完成基本集成的最简推荐流程。
+
+1.1 开始前的准备
+
+运行示例前：
+
+为 Sharpa Wave 上电
+
+将上位机与设备连接到同一网段
+
+确认 SDK 运行库已正确安装
+
+硬件连接、安全操作和设备启动方法，请参阅产品用户手册。
+
+1.2 最简 C++ 示例
+
+#include "SharpaWaveSDK.h"
+#include <chrono>
+#include <iostream>
+#include <thread>
+#include <vector>
+
+int main() {
+    auto& manager = sharpa::SharpaWaveManager::get_instance();
+    std::this_thread::sleep_for(std::chrono::seconds(1));
+    auto sns = manager.get_all_device_sn();
+    if (sns.empty()) {
+        std::cout << "No device found" << std::endl;
+        return 1;
+    }
+
+    auto& wave = manager.connect(sns[0]);
+    if (!wave.start()) {
+        std::cerr << "Failed to start device" << std::endl;
+        manager.disconnect_all();
+        return 1;
+    }
+
+    while (!wave.is_hand_ready()) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(200));
+    }
+
+    auto err_source = wave.set_control_source(sharpa::ControlSource::SDK);
+    auto err_mode = wave.set_control_mode(sharpa::ControlMode::POSITION);
+
+    if (err_source.code != 0 || err_mode.code != 0) {
+        std::cerr << "Failed to initialize control state" << std::endl;
+        wave.stop();
+        manager.disconnect_all();
+        return 1;
+    }
+
+    // Get current state
+    auto state = wave.get_states();
+    std::cout << "Current joint count: " << state.angles.size() << std::endl;
+
+    // Move all joints to 0 degree
+    std::vector<float> target_angles_deg(22, 0.0f);
+    auto err = wave.set_joint_position_degree(target_angles_deg);
+
+    if (err.code != 0) {
+        std::cerr << err.to_string() << std::endl;
+    } else {
+        std::cout << "Command sent: move all joints to 0 degree" << std::endl;
+    }
+
+    std::this_thread::sleep_for(std::chrono::seconds(1));
+
+    wave.set_control_mode(sharpa::ControlMode::ZERO_FORCE);
+    wave.stop();
+    manager.disconnect_all();
+    return 0;
+}
+
+1.3 编译与运行
+
+假设 SDK 已安装到默认系统路径，可使用以下命令编译示例：
+
+g++ -std=c++17 sharpa_wave_quick_start.cc -I/opt/sharpa-wave-sdk -L/opt/sharpa-wave-sdk -lsharpa-wave-sdk -ldl -Wl,-rpath,/opt/sharpa-wave-sdk -o sharpa_wave_quick_start
+
+然后运行程序：
+
+./sharpa_wave_quick_start
+
+更多示例请参阅 `/opt/sharpa-wave-sdk/sample`。
+
+2. API 使用指南
+
+2.1 设备发现与连接
+
+2.1.1 获取管理器实例
+
+通过单例管理器发现并连接设备。
+
+auto& manager = sharpa::SharpaWaveManager::get_instance();
+
+2.1.2 发现设备
+
+获取所有已发现设备的序列号：
+
+auto sns = manager.get_all_device_sn();
+
+获取所有已发现设备的完整信息：
+
+auto devices = manager.get_all_devices();
+
+`get_all_devices()` 返回 `DeviceInfo` 结构体列表。
+
+2.1.3 按序列号连接
+
+auto& wave = manager.connect(device_sn);
+
+已知目标序列号时，使用此重载。
+
+2.1.4 按左右手连接
+
+auto& wave = manager.connect(sharpa::HandSide::RIGHT);
+
+需要按逻辑上的左手或右手连接，而不指定序列号时，使用此重载。
+
+2.1.5 使用自定义配置连接
+
+需要自定义触觉或启动行为时，使用 `SharpaWaveConfig`。
+
+sharpa::SharpaWaveConfig config;
+config.disable_tactile = false;
+config.disable_sync_time = false;
+config.tactile_config_file = "";
+
+auto& wave = manager.connect(device_sn, config);
+
+将 `disable_sync_time` 设为 true 可禁用自动和手动 HTTPS 校时。此选项不影响设备已有的 NTP/PTP/gPTP 配置、同步管理接口和单调时间映射。
+
+2.1.6 检查连接状态
+
+bool connected = manager.is_connected(device_sn);
+
+2.1.7 断开连接
+
+manager.disconnect(device_sn);
+manager.disconnect_all();
+
+断开连接后，不得再次使用旧的 `SharpaWave` 对象引用。
+
+2.2 设备生命周期
+
+2.2.1 等待就绪
+
+连接后，须等待设备就绪再发送指令。
+
+while (!wave.is_hand_ready()) {
+    std::this_thread::sleep_for(std::chrono::milliseconds(200));
+}
+
+如果已启用触觉功能，还可以检查：
+
+bool tactile_ready = wave.is_tactile_ready();
+
+2.2.2 显式启动与停止
+
+连接设备后，先调用 `start()` 启动时间映射和触觉处理。启动成功不代表时间源已同步；同步状态须单独查询。
+
+bool started = wave.start();
+
+使用 `stop()` 停止 SDK 的时间同步后台处理和触觉处理，保留设备连接。此调用不是关节运动停止指令，也不关闭设备端已配置的墙钟同步服务。
+
+bool stopped = wave.stop();
+
+2.2.3 销毁设备对象
+
+wave.destroy();
+bool destroyed = wave.is_destroyed();
+
+调用 `destroy()` 后，内部资源会被释放。在管理器重新连接设备之前，应将该对象引用视为无效。
+
+2.2.4 重启设备
+
+auto err = wave.reboot();
+
+重启后，需要再次等待设备就绪。
+
+2.3 设备信息与配置
+
+2.3.1 读取设备信息
+
+需要结构化元数据时，使用 `get_device_info()`。
+
+auto info = wave.get_device_info();
+
+需要序列化的 JSON 表示时，使用 `get_device_info_json()`。
+
+std::string json = wave.get_device_info_json();
+
+常见字段包括：
+
+序列号
+
+固件版本
+
+左手或右手
+
+设备类型
+
+IP 地址
+
+TCP/UDP 端口
+
+运行状态
+
+has_fingertip_tactile
+
+2.3.2 时间同步
+
+设备连接可用时，可查询或设置时间同步。能力查询成功后也会按设备能力启动或复用单调时间映射；持续采集时调用 `start()` 启动后台状态监测。
+
+**查询同步信息**
+
+分别读取支持的同步方式、当前配置和同步状态：
+
+auto [caps_err, caps] = wave.get_wall_clock_sync_capabilities();
+if (caps_err.code != 0) throw std::runtime_error(caps_err.message);
+
+auto [config_err, config] = wave.get_wall_clock_sync_config();
+if (config_err.code != 0) throw std::runtime_error(config_err.message);
+
+auto [status_err, status] = wave.get_wall_clock_sync_status();
+if (status_err.code != 0) throw std::runtime_error(status_err.message);
+std::cout << static_cast<int>(status.state) << " "
+          << static_cast<int>(status.accuracy) << '\n';
+
+**配置同步方式**
+
+例如配置 NTP。`ntp_server` 为现场服务器地址；提交前确认设备支持 NTP 及示例使用的默认轮询参数。
+
+sharpa::NtpConfig ntp;
+ntp.server_address = ntp_server;
+sharpa::WallClockSyncConfigRequest request;
+request.version = caps.version;
+request.selection = ntp;
+
+auto [set_err, accepted] = wave.set_wall_clock_sync_config(request);
+if (set_err.code != 0) throw std::runtime_error(set_err.message);
+std::cout << "Requested revision: " << accepted.config_revision << '\n';
+
+同步配置由所有客户端共享。设置成功仅表示请求被接受；继续查询配置版本、同步状态和精度，确认实际生效情况。
+
+**HTTPS 一次校时**
+
+设备采用 HTTPS 配置、该配置已生效且允许校时时，可调用 `sync_time()`。连接时须设置 `disable_sync_time=false`；此调用与上述 NTP 配置分别使用。
+
+auto err = wave.sync_time();
+if (err.code != 0) {
+    std::cout << err.message << '\n';
+}
+
+调用后检查 `FREE_RUNNING` 状态及精度。已完成校时时，重复调用可能成功但不再次写钟。
+
+典型配置示例、参数范围和 NTP 配置与等待示例，请参阅附录 5“时间同步参考”。采集时间的读取，请参阅“读取关节状态”和“帧内容模型”。
+
+2.3.3 设置设备 IP 地址
+
+auto err = wave.set_device_ip("192.168.10.30");
+
+更改设备 IP 地址会触发设备重启。重启后：
+
+按需更新上位机网络设置
+
+确保上位机与设备位于同一网段
+
+重新连接设备
+
+2.3.4 电流系数与速度系数
+
+这些接口可在设备运行期间按比例调整电流和速度的有效上限，无需更改应用层运动逻辑。
+
+电流系数用于调节关节电流输出的上限比例。
+
+auto err_set = wave.set_current_coeff(0.6f);
+if (err_set.code != 0) {
+    std::cerr << err_set.to_string() << std::endl;
+}
+
+auto [err_get, coeff] = wave.get_current_coeff();
+if (err_get.code == 0) {
+    std::cout << "Current coefficient: " << coeff << std::endl;
+}
+
+需要降低输出力或让运行更保守时，可减小该系数。
+
+速度系数用于调节关节角速度的上限比例。
+
+auto err_set = wave.set_speed_coeff(0.5f);
+if (err_set.code != 0) {
+    std::cerr << err_set.to_string() << std::endl;
+}
+
+auto [err_get, coeff] = wave.get_speed_coeff();
+if (err_get.code == 0) {
+    std::cout << "Speed coefficient: " << coeff << std::endl;
+}
+
+测试、演示或交互过程中需要降低运动速度、提高交互安全性时，可减小该系数。
+
+**安全建议：**
+
+调整电流系数或速度系数时：
+
+从推荐的默认值开始
+
+只有在应用经过充分验证后才提高系数
+
+执行任务前，先在受控环境中验证调整效果
+
+控制效果尚不确定或调参尚未完成时，强烈建议采用保守的系数设置。系数过大可能导致运动不稳定、机械负载过大或硬件损坏。
+
+2.3.5 硬件累计在线时长
+
+这些接口用于查询设备上各硬件组件的累计在线时长，单位为秒。
+
+电机：22 个条目（`MotorLivetimeEntry`）。使用 `is_valid()` 和 `uid_hex()`；UID 全为零表示该位置无效或离线。
+
+指尖：10 个通道（`FingerLivetimeEntry`）。右手为通道 0–4，左手为通道 5–9。`channel_id == -1` 表示该位置无效（未安装或不支持）。
+
+#include "SharpaWaveSDK.h"
+#include <cstdio>
+#include <iostream>
+
+auto [err, livetime] = wave->get_hardware_livetime();
+if (err.code != 0) {
+    std::cout << err.message << std::endl;
+} else {
+    for (size_t i = 0; i < livetime.motors.size(); ++i) {
+        const auto& m = livetime.motors[i];
+        if (m.is_valid()) {
+            std::string uid_hex;
+            char buf[3];
+            for (uint8_t b : m.uid) {
+                std::snprintf(buf, sizeof(buf), "%02x", b);
+                uid_hex += buf;
+            }
+            std::cout << "Motor[" << i << "] uid=" << uid_hex
+                      << " live=" << m.live_secs << "s" << std::endl;
+        } else {
+            std::cout << "Motor[" << i << "] (invalid / offline slot)" << std::endl;
+        }
+    }
+
+    for (const auto& f : livetime.right_hand_fingers()) {
+        std::cout << "Right finger ch" << static_cast<int>(f.channel_id)
+                  << ": " << f.live_secs << "s" << std::endl;
+    }
+
+    for (const auto& f : livetime.left_hand_fingers()) {
+        std::cout << "Left finger ch" << static_cast<int>(f.channel_id)
+                  << ": " << f.live_secs << "s" << std::endl;
+    }
+}
+
+2.3.6 读取背隙历史记录
+
+设备上的背隙标定历史以 JSON 记录存储在文件 `0x0004` 中。先用 `json_store_stat` 查询记录数量，再用 `json_store_read` 分页读取。
+
+步骤 1 — 获取记录数量
+
+constexpr uint16_t BACKLASH_JSON_STORE = 0x0004;
+
+auto [err_stat, total] = wave->json_store_stat(BACKLASH_JSON_STORE);
+if (err_stat.code != 0) {
+    std::cout << err_stat.message << std::endl;
+} else {
+    std::cout << "Backlash history records: " << total << std::endl;
+}
+
+步骤 2 — 分页读取全部记录
+
+#include <nlohmann/json.hpp>
+
+constexpr uint16_t BACKLASH_JSON_STORE = 0x0004;
+
+auto [err_stat, total] = wave->json_store_stat(BACKLASH_JSON_STORE);
+if (err_stat.code != 0) {
+    std::cout << err_stat.message << std::endl;
+} else if (total == 0) {
+    std::cout << "No backlash history on device." << std::endl;
+} else {
+    const uint16_t page_size = 50;
+    uint16_t offset = 0;
+    while (offset < total) {
+        auto [err_read, store_total, records] =
+            wave->json_store_read(BACKLASH_JSON_STORE, offset, page_size);
+        if (err_read.code != 0) {
+            std::cout << err_read.message << std::endl;
+            break;
+        }
+
+        for (const std::string& raw : records) {
+            auto record = nlohmann::json::parse(raw);
+            int64_t ts = record.value("ts", 0);
+            auto backlash = record.find("backlash_data");
+            std::cout << "timestamp=" << ts << ", backlash_data="
+                      << (backlash != record.end() ? backlash->dump() : "null")
+                      << std::endl;
+        }
+
+        if (records.empty()) {
+            break;
+        }
+        offset += static_cast<uint16_t>(records.size());
+    }
+}
+
+每条记录都是一个 JSON 对象。背隙历史使用以下字段：
+
+`ts` — 保存记录时的 Unix 时间戳，单位为秒。
+
+`backlash_data` — 各关节背隙值组成的数组，单位为度；`null` 表示该条记录中未保存此关节的数据。
+
+如果 `total` 为 0，表示 JSON 存储中尚无背隙历史记录（例如在支持此功能的固件中，尚未成功提交过背隙数据）。
+
+2.3.7 通用参数访问
+
+可通过通用 JSON 接口控制高级设置。
+
+设置参数：
+
+auto err = wave.set_parameter(R"({"key":"value"})");
+
+获取参数：
+
+auto [err, json_str] = wave.get_parameter({"key1", "key2"});
+
+其他参数的定义将在相关章节中说明。
+
+2.4 运动控制
+
+2.4.1 使能状态
+
+执行运动控制前，必须确保设备处于使能状态。
+
+auto [err1, enabled] = wave.get_enable_state();
+auto err2 = wave.set_enable_state(true);
+
+调用 `set_control_mode` 或 `set_control_source` 接口时，设备会自动切换为使能状态。
+
+调用硬件设置修改接口时，设备会自动取消使能；调用完成后，自动恢复使能状态。
+
+2.4.2 控制源
+
+通过 SDK 驱动灵巧手的应用程序应显式将控制源设为 SDK。
+
+wave.set_control_source(sharpa::ControlSource::SDK);
+auto [err, source] = wave.get_control_source();
+
+2.4.3 控制模式
+
+发送某一模式的指令前，先设置对应的控制模式。
+
+wave.set_control_mode(sharpa::ControlMode::POSITION);
+auto [err, mode] = wave.get_control_mode();
+
+可用的公开控制模式包括：
+
+`ZERO_FORCE`
+
+`POSITION`
+
+`ADMITTANCE`
+
+`MIT`
+
+2.4.4 位置控制
+
+以弧度发送关节位置：
+
+wave.set_control_mode(sharpa::ControlMode::POSITION);
+std::vector<float> angles_rad(22, 0.0f);
+auto err = wave.set_joint_position(angles_rad);
+
+显式指定弧度的接口：
+
+auto err = wave.set_joint_position_rad(angles_rad);
+
+以度发送关节位置：
+
+std::vector<float> angles_deg(22, 0.0f);
+auto err = wave.set_joint_position_degree(angles_deg);
+
+所有基于整手关节向量的运动接口，其输入向量都必须遵循 SDK 定义的关节自由度顺序。
+这适用于位置指令及其他使用整手关节向量的 API。
+完整顺序定义请参阅**附录 1“关节自由度顺序”**。
+
+2.4.5 导纳控制
+
+在导纳模式下，控制器调节机器人对外部交互力的动态响应。导纳控制以外力为输入，生成运动指令（位置）作为输出，模拟虚拟质量–弹簧–阻尼系统。
+
+其中：
+
+$F_{ext}$：测得的外力/力矩（N·m）
+
+$M_{d}$：虚拟质量/惯量（kg·m²）
+
+$B_{d}$：虚拟阻尼（N·m·s/rad）
+
+$K_{d}$：虚拟刚度（N·m/rad）
+
+$x_{d}$：标称目标轨迹（rad）
+
+$x_{ref}$：修正后的参考轨迹（rad）
+
+使用此模式时，先将控制模式切换为 `ADMITTANCE`，再通过关节位置接口设置标称目标轨迹：
+
+wave.set_control_mode(sharpa::ControlMode::ADMITTANCE);
+std::vector<float> angles_rad(22, 0.0f);
+auto err = wave.set_joint_position(angles_rad);
+
+启用该模式后，可通过参数设置接口配置各关节的虚拟动态特性（质量、阻尼和刚度），从而调节交互时机器人的“柔软程度”或“沉重感”：
+
+std::string json_str = R"({
+    "stiffness_coeff": 0.5,
+    "stiffness": [3.6, 3.6, 2.4, 2.4, 2.4, 3.6, 3.6, 2.4, 0.8, 3.6, 3.6,
+                  2.4, 0.8, 3.6, 3.6, 2.4, 0.8, 3.6, 3.6, 3.6, 2.4, 0.8],
+    "mass": [0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001,
+             0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001],
+    "damping": [0.25, 0.25, 0.25, 0.25, 0.15, 0.25, 0.25, 0.15, 0.05, 0.25, 0.25,
+                0.15, 0.05, 0.25, 0.25, 0.15, 0.05, 0.25, 0.25, 0.25, 0.15, 0.05],
+    "torque_threshold": [0.8, 1.0, 0.5, 1.0, 0.08, 0.5, 1.0, 0.08,
+                         0.08, 0.5, 1.0, 0.08, 0.08, 0.5, 1.0, 0.08,
+                         0.08, 0.24, 0.5, 1.0, 0.08, 0.08]
+})";
+
+auto err_param = wave.set_parameter(json_str);
+if (err_param.code != 0) {
+    std::cerr << err_param.to_string() << std::endl;
+}
+
+参数定义：
+
+参数
+
+类型
+
+长度
+
+说明
+
+单位
+
+mass
+
+float
+
+22
+
+质量（可逐关节调整）
+
+kg·m²
+
+damping
+
+float
+
+22
+
+阻尼（可逐关节调整）
+
+N·m·s/rad
+
+stiffness
+
+float
+
+22
+
+刚度（可逐关节调整）
+
+N·m/rad
+
+stiffness_coeff
+
+float
+
+1
+
+刚度系数（全局）。各关节的最终刚度计算方式为：stiffness[i] * stiffness_coeff
+
+无单位
+
+torque_threshold
+
+float
+
+22
+
+力矩阈值。仅当关节力矩超过此值时触发导纳逻辑，以避免摩擦等因素的干扰。
+
+N·m
+
+torque_source
+
+int
+
+22
+
+力矩来源类型（可逐关节调整）：
+• 0：电流（默认）
+• 1：力传感器（仅各手指根部关节可用，例如拇指 CMC 和四指 MCP 关节配备此传感器）
+
+-
+
+2.4.6 MIT 控制
+
+在 MIT 模式下，位置环与速度环并联，两者的输出与前馈力矩 $t_{ff}$相加，得到参考力矩 $T_ref$：
+
+其中：
+
+$T_ref$：参考力矩，单位为 N·m
+
+$Kp$：位置增益
+
+$Kd$：速度增益
+
+$p_target$：目标关节位置，单位为 rad
+
+$p_actual$：实际关节位置，单位为 rad
+
+$v_target$：目标关节速度，单位为 rad/s
+
+$v_actual$：实际关节速度，单位为 rad/s
+
+$t_{ff}$：前馈力矩，单位为 N.m
+
+std::vector<float> pos(22, 0.0f);
+std::vector<float> vel(22, 0.0f);
+std::vector<float> tau(22, 0.0f);
+auto err = wave.set_mit_control(pos, vel, tau);
+// Alternatively, if velocity and torque are constantly zero, use:
+auto err = wave.set_joint_position(pos);
+
+MIT 控制模式提供一组默认的 `kp` 和 `kd` 参数。如果默认值不适合当前应用，可通过 `set_parameter` 接口修改。
+
+std::string json_str = R"({
+    "torque_source": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "mit_kp": [20, 20, 8, 25, 4, 5, 25, 4, 1, 5, 25, 4, 1, 5, 25, 4, 1, 2, 5, 25, 4, 1],
+    "mit_kd": [0.5, 0.5, 0.2, 0.25, 0.1, 0.2, 0.25, 0.1, 0.01, 0.2, 0.25,
+               0.1, 0.01, 0.2, 0.25, 0.1, 0.01, 0.01, 0.2, 0.25, 0.1, 0.01]
+})";
+
+auto err_param = wave.set_parameter(json_str);
+if (err_param.code != 0) {
+    std::cerr << err_param.to_string() << std::endl;
+}
+
+参数定义：
+
+参数
+
+类型
+
+长度
+
+说明
+
+单位
+
+mit_kp
+
+float
+
+22
+
+刚度（可逐关节调整）
+
+N·m/rad
+
+mit_kd
+
+float
+
+22
+
+阻尼（可逐关节调整）
+
+N·m·s/rad
+
+**注意：**`kp` 和 `kd` 的值不合适可能导致系统振荡。
+
+建议保持 `Kd` 的默认值，通过调整 `Kp` 调节关节刚度。`Kp` 的推荐范围如下（仅适用于 `torque_source` 设为 current（默认值）的情况；**否则可能发生振荡**）：
+
+关节索引
+
+Kp_min
+
+Kp_max
+
+0
+
+10
+
+40
+
+1
+
+10
+
+40
+
+2
+
+2
+
+20
+
+3
+
+10
+
+25
+
+4
+
+2
+
+8
+
+5
+
+2
+
+20
+
+6
+
+10
+
+25
+
+7
+
+2
+
+8
+
+8
+
+0.2
+
+1.2
+
+9
+
+2
+
+20
+
+10
+
+10
+
+25
+
+11
+
+2
+
+8
+
+12
+
+0.2
+
+1.2
+
+13
+
+2
+
+20
+
+14
+
+10
+
+25
+
+15
+
+2
+
+8
+
+16
+
+0.2
+
+1.2
+
+17
+
+1
+
+2
+
+18
+
+2
+
+20
+
+19
+
+10
+
+25
+
+20
+
+2
+
+8
+
+21
+
+0.2
+
+1.2
+
+2.4.7 读取关节状态
+
+使用 `get_states()` 读取最新的关节状态数据包。
+
+auto state = wave.get_states();
+
+返回的 `State` 包含：
+
+`timestamp`
+
+`sequence`
+
+`angles`
+
+`velocities`
+
+`torques`
+
+`time`
+
+`time` 包含同帧的接收时间、采集时间及其状态和精度。例如：
+
+const auto& timing = state.time;
+if (timing.host_mono_state == sharpa::FrameTimeState::VALID) {
+    std::cout << timing.acquire_host_mono_us << " "
+              << static_cast<int>(timing.host_mono_accuracy) << '\n';
+}
+if (timing.hand_wall_state == sharpa::FrameTimeState::VALID) {
+    std::cout << timing.acquire_hand_wall_us << " "
+              << static_cast<int>(timing.hand_wall_accuracy) << '\n';
+}
+
+分别检查两种采集时间的有效性和精度，相关定义请参阅附录 5“时间同步参考”。墙钟无效时仍可处理有效关节数据；旧 `timestamp` 不能单独用于判断新帧。
+
+2.4.8 仅读取关节位置
+
+SDK 提供了仅读取位置的便捷 API。
+
+auto [err_rad, positions_rad] = wave.get_joint_position_rad();
+auto [err_deg, positions_deg] = wave.get_joint_position_degree();
+
+2.4.9 MCU 控制
+
+MCU 使能 API 通过 PM_CTL 电源管理通道，在设备层控制 MCU 的供电/使能状态。
+
+`get_mcu_enable()` 读取当前 MCU 使能状态。
+
+auto [err, enabled] = wave.get_mcu_enable();
+if (err.code == 0) {
+    // enabled == true  -> MCU enabled
+    // enabled == false -> MCU disabled
+}
+
+`set_mcu_enable(bool enable)` 设置是否使能 MCU。
+
+#include "SharpaWaveSDK.h"
+
+auto& manager = sharpa::SharpaWaveManager::get_instance();
+auto& wave = manager.connect(device_sn);
+wave.start();
+
+sharpa::Error err = wave.set_mcu_enable(true);   // Enable MCU
+if (err.code != 0) {
+    // handle error
+}
+
+err = wave.set_mcu_enable(false);  // Disable MCU
+
+2.5 触觉数据
+
+Sharpa Wave SDK 通过轮询和回调接口，为支持触觉功能的设备提供触觉数据访问。根据设备能力和运行时配置，数据可包括原始图像、形变图、力相关特征、接触点信息及其他结构化输出。
+
+2.5.1 功能支持与就绪状态
+
+使用触觉 API 前，请同时检查设备是否支持触觉功能，以及该功能是否就绪。
+
+bool supported = wave.has_tactile_support();
+bool ready = wave.is_tactile_ready();
+
+`has_tactile_support()` 表示已连接的设备是否支持触觉感知。
+
+`is_tactile_ready()` 表示触觉处理流程是否已成功初始化，并可提供数据。
+
+如果设备不支持触觉功能或该功能尚未就绪，触觉帧 API 可能调用失败或无法返回有效数据。
+
+2.5.2 触觉标定
+
+触觉信号随时间发生漂移时，可通过触觉标定将触觉输出归零，在任务开始前建立清晰的参考基线。
+
+建议在开始新的任务、实验或数据采集流程之前执行触觉标定。
+
+标定触觉零点：
+
+bool ok = wave.calib_tactile(/*num_frames =*/20, /*max_retry =*/ 10);
+
+标定前：
+
+保持灵巧手静止
+
+确保指尖不接触外部物体
+
+2.5.3 获取触觉帧
+
+SDK 提供两种同步获取触觉数据的方式。
+
+获取完整触觉帧：
+
+auto frame = wave.fetch_tactile_frame(/*channel=*/0, /*timeout=*/1.0);
+if (frame) {
+    // use frame->content
+}
+
+获取紧凑触觉帧：
+
+auto frame = wave.fetch_tactile_frame_compact(/*channel=*/0, /*timeout=*/1.0);
+if (frame.frame_id > 0) {
+    // use compact vectors
+}
+
+其中：
+
+channel：触觉通道索引。触觉通道索引的定义**请参阅附录 2“触觉通道映射”。**
+
+timeout：最长等待时间，单位为秒
+
+需要最通用的数据表示时，使用 `fetch_tactile_frame()`。
+需要更简洁的结构，且希望将常用输出直接展开为向量时，使用 `fetch_tactile_frame_compact()`。
+
+2.5.4 触觉回调
+
+异步处理触觉数据：
+
+wave.set_tactile_callback([](sharpa::tactile::Frame::Ptr frame) {
+    if (!frame) return;
+    // lightweight processing only
+});
+
+紧凑帧的回调：
+
+wave.set_tactile_callback_compact([](const sharpa::tactile::CompactFrame& frame) {
+    // lightweight processing only
+});
+
+回调在数据采集流程中执行，应尽量保持轻量。耗时处理应交给工作线程或队列。
+
+2.5.5 帧内容模型
+
+完整帧通过 `frame->time` 提供时间信息。对已经取得的帧，可按以下方式读取：
+
+if (frame) {
+    const auto& timing = frame->time;
+    if (timing.host_mono_state == sharpa::tactile::FrameTimeState::VALID) {
+        std::cout << timing.acquire_host_mono_us << " "
+                  << static_cast<int>(timing.host_mono_accuracy) << '\n';
+    }
+    if (timing.hand_wall_state == sharpa::tactile::FrameTimeState::VALID) {
+        std::cout << timing.acquire_hand_wall_us << " "
+                  << static_cast<int>(timing.hand_wall_accuracy) << '\n';
+    }
+}
+
+紧凑帧使用 `frame.time`，其状态枚举为 `sharpa::FrameTimeState`。
+
+时间字段定义请参阅附录 5“时间同步参考”。旧 `ts` 不替代采集时间；墙钟无效时仍可处理有效触觉数据。
+
+`fetch_tactile_frame()` 返回的帧，或通过 `set_tactile_callback()` 传入的帧，都包含 `content` 字段：
+
+// Type:
+std::map<std::string, sharpa::tactile::DataBlock::Ptr>
+
+`Frame::content` 是数据载荷名称到载荷数据块的映射。
+
+**键**是触觉数据类型的名称，例如 `"RAW"`、`"DEFORM"`、`"F6"` 或 `"CONTACT_POINT"`。
+
+**值**是 `sharpa::tactile::DataBlock` 实例，用于存储底层类张量数据缓冲区及其形状信息。
+
+因此，触觉帧并不局限于单张图像或单个数值向量，而是一个容器，可包含同一帧生成的一种或多种触觉输出。
+
+`DataBlock` 是触觉数据载荷的通用表示形式，提供：
+
+`shape()` → 数据载荷的维度，例如 `[1, H, W]` 或 `[1, 1, 6]`
+
+`size()` → 元素数量
+
+`nbytes()` → 总字节数
+
+`data()` → 指向底层缓冲区的原始指针
+
+示例：
+
+auto frame = wave.fetch_tactile_frame(0, 1.0);
+if (!frame) return;
+
+auto raw_jpg = frame->content["RAW_JPG"]; // get original image in JPG format
+auto raw = frame->content["RAW"];  // get original image in matrix format
+auto force  = frame->content["F6"]; // get 6-DOF force
+auto deform_jpg = frame->content["DEFORM_JPG"]; // get deformation depth map in JPG format
+auto deform = frame->content["DEFORM"]; // get deformation depth map in matrix format
+auto contact_point = frame->content["CONTACT_POINT"]; // get contact point in matrix format
+
+由于 `data()` 返回原始指针，应用程序必须根据所读取的数据载荷，将其转换为正确的元素类型，例如 `uint8_t*` 或 `float*`。
+
+`Frame::content` 中的典型数据载荷包括：
+
+类型
+
+说明
+
+典型形状
+
+数据格式
+
+RAW
+
+原始图像
+
+[1, H, W] (H=240,W=320)
+
+uint8_t
+
+DEFORM
+
+形变图
+
+[1, H, W] (H=240,W=240)
+
+uint8_t
+
+F6
+
+力/触觉特征（例如六维或多通道浮点特征）
+
+[1, 1, 6]
+
+float32
+
+RAW_JPG / DEFORM_JPG
+
+JPEG 压缩图像
+
+[1, 1, N]（N 为 jpeg 的字节数）
+
+uint8_t
+
+CONTACT_POINT
+
+接触点相关的浮点数据
+
+[N, 3]（N 为检测到的接触点数量）
+
+float
+
+不应假定每一帧都包含全部数据载荷。读取对应数据前，务必先检查相应键是否存在。
+
+`CompactFrame` 通过直接的向量和形状对象提供常用数据载荷，而不是使用通用的 `content` 映射。需要更简便地访问标准触觉输出时，使用 `CompactFrame`；需要灵活查找数据载荷时，使用完整的 `Frame` 表示。
+
+auto frame = wave.fetch_tactile_frame_compact(0, 1.0);
+if (frame.frame_id <= 0) {
+    return;
+}
+
+// Access compact payloads directly
+const auto& raw = frame.raw_data;
+const auto& deform = frame.deform_data;
+const auto& f6 = frame.f6_data;
+const auto& contact_points = frame.contact_point_data;
+
+// Access shape metadata
+auto raw_shape = frame.raw_shape;
+auto deform_shape = frame.deform_shape;
+auto f6_shape = frame.f6_shape;
+auto contact_shape = frame.contact_point_shape;
+
+2.5.6 形变映射辅助函数
+
+SDK 提供用于映射触觉图像空间信息的辅助函数。
+
+auto point = wave.deform_map_uv(channel, row, col); //default wave00 if wave is not connected, else it will use connected wave data 
+// point = wave.deform_map_uv(channel, row, col, "Wave01-A4") //for wave-00
+// point = wave.deform_map_uv(channel, row, col, "Wave01-B1") //for wave-00
+float mm = wave.deform_map_value(value_ui8);
+
+这些函数可将形变图的坐标或数值转换为更有意义的几何量或物理量。
+
+2.5.7 触觉统计
+
+检查触觉数据接收质量：
+
+std::string summary = wave.tactile_summary();
+
+可用于检查数据包接收质量、数据丢失情况，以及运行期间的触觉数据流表现。
+
+2.5.8 触觉端口恢复
+
+如果上位机端口冲突导致触觉功能启动失败，可使用以下恢复辅助函数：
+
+bool ok = wave.retry_tactile_alternate_port();
+auto ports = wave.get_tactile_alternate_ports();
+int port = wave.get_next_available_tactile_port({});
+bool bound = wave.bind_tactile_port(port);
+
+当默认上位机端口被占用或不可用时，这些 API 可帮助恢复触觉功能。
+
+2.5.9 禁用触觉原始图像
+
+禁用触觉原始图像传输，同时保留形变图像和六维力数据。
+
+// after hand.start()：
+const std::string kDisableJpeg =
+    R"({"secret_function":"set_tactile_jpeg_enable","enable":false,"channel":-1})";
+auto err = hand.set_parameter(kDisableJpeg); 
+if (err.code != 0) {
+    std::cerr << err.to_string() << std::endl;
+}
+std::this_thread::sleep_for(std::chrono::milliseconds(50));
+
+2.6 硬件管理与控制
+
+2.6.1 电机升级概述
+
+固件包必须是命名有效的 `.hex` 文件：
+
+电机：`MotorDriver_x.y.z.hex`（例如 `MotorDriver_0.0.19.hex`）
+
+典型流程：
+
+Connect → Query versions → Upload .hex → Confirm package on device → Start upgrade → Poll progress → Verify versions
+
+注意事项
+
+升级期间应保持 TCP/PTC 会话稳定。`start_motor_update` 仅启动升级任务，需通过 `get_motor_update_process` 轮询进度。客户端断开连接后，设备可能仍在烧录电机固件。轮询失败或 SDK 超时并不一定表示升级已停止。
+
+仅允许一个客户端控制灵巧手（请勿同时通过 Pilot 和自定义脚本操作同一设备）。
+
+请勿并行运行两个升级会话。如果已有会话处于活动状态，`batch_motor_update` 将返回 `OPERATION_NOT_ALLOWED`。
+
+设备报告忙碌或处于恢复窗口期间，请勿调用 `start_motor_update` / `batch_motor_update`。
+
+`batch_motor_update` 是阻塞调用；升级 22 个电机可能耗时较长，调用期间请勿断开连接。
+
+2.6.2 查询电机版本
+
+`get_latest_motor_version()` 返回设备可用的最新电机固件版本。
+
+#include "SharpaWaveSDK.h"
+
+auto [err, latest] = wave.get_latest_motor_version();
+if (err.code != 0) {
+    // handle error
+}
+// latest example: "0.0.19"
+
+2.6.3 获取电机运行版本
+
+`get_all_motor_versions()` 返回全部 22 个电机（ID 为 `0–21`）当前运行的固件版本。
+
+auto [err, versions] = wave.get_all_motor_versions();
+if (err.code != 0) {
+    // handle error
+}
+// versions.size() == 22
+// versions[i] is motor_id i, e.g. "0.0.18"
+
+`get_current_motor_version(motor_id)` 返回 motor_id 指定的单个电机当前运行的固件版本。
+
+uint8_t motor_id = 5;
+auto [err, version] = wave.get_current_motor_version(motor_id);
+
+2.6.4 上传电机固件包
+
+`upload_motor_firmware(hex_path, progress_callback)` 通过 HTTPS 将 `.hex` 文件上传到设备。文件的基本名称必须符合上述命名规则。
+
+std::string hex_path = "/path/to/MotorDriver_0.0.19.hex";
+
+sharpa::Error err = wave.upload_motor_firmware(
+    hex_path,
+    [](int percent) {
+        std::cout << "upload progress: " << percent << "%" << std::endl;
+    });
+if (err.code != 0) {
+    // handle error
+}
+
+// Optional: confirm the device sees the uploaded package
+auto [ver_err, latest] = wave.get_latest_motor_version();
+
+2.6.5 执行电机升级
+
+提供两种升级方式：
+
+API
+
+使用场景
+
+行为
+
+start_motor_update
+
+单个电机或应变通道
+
+异步——仅启动升级；需要轮询进度
+
+batch_motor_update
+
+多个电机（0–21）
+
+阻塞——SDK 在内部轮询直至完成，并验证版本
+
+get_motor_update_process
+
+配合单电机升级使用
+
+查询进度和状态
+
+电机 ID 约定
+
+电机：`0–21`
+
+应变通道：`32–36`（仅 `start_motor_update` 和 `get_motor_update_process` 支持；`batch_motor_update` 仅支持电机 `0–21`）
+
+`MotorUpgradeStatus` 字段
+
+字段
+
+含义
+
+progress
+
+-1：未知/尚未开始；100：已完成；≥101：失败
+
+isActive
+
+升级进行中时为 true
+
+targetVersion
+
+目标固件版本
+
+motor_id
+
+当前正在处理的电机 ID
+
+errorMessage
+
+失败时的错误说明
+
+升级单个电机
+
+uint8_t motor_id = 5;
+std::string target_version = "0.0.19";
+
+sharpa::Error start_err = wave.start_motor_update(motor_id, target_version);
+if (start_err.code != 0) {
+    // handle error
+}
+
+while (true) {
+    auto [poll_err, status] = wave.get_motor_update_process(motor_id);
+    if (poll_err.code != 0) {
+        break;
+    }
+
+    if (!status.isActive && status.progress == 100) {
+        break;  // success
+    }
+    if (!status.isActive && status.progress >= 101) {
+        // failed: status.errorMessage
+        break;
+    }
+
+    std::this_thread::sleep_for(std::chrono::milliseconds(500));
+}
+
+auto [ver_err, current] = wave.get_current_motor_version(motor_id);
+
+批量升级
+
+std::vector<std::pair<uint8_t, std::string>> targets = {
+    {0, "0.0.19"},
+    {1, "0.0.19"},
+    {5, "0.0.20"},  // different target version is allowed
+};
+
+auto [err, results] = wave.batch_motor_update(targets);
+// results[motor_id] == true  -> verified success
+// results[motor_id] == false -> failed or skipped
+
+2.6.6 升级固件
+
+WaveSDK 支持通过 `upgrade_firmware_from_file` 升级灵巧手固件。传入本地固件包路径即可开始升级。SDK 会上传固件包，报告上传与安装进度，并在设备开始重启后返回。设备重启完成后，请重新连接 SDK。
+
+void on_progress(const std::string& stage, int percent) {
+  std::cout << "\r" << stage << " progress: " << percent << "%   " << std::flush;
+  if (percent >= 100) {
+    std::cout << "\n";
+  }
+}
+
+
+  const sharpa::Error err =
+      hand->upgrade_firmware_from_file(firmware_path.string(), on_progress);
+  sharpa::SharpaWaveManager::get_instance().disconnect_all();
+
+  if (err.code != 0) {
+    std::cerr << "Firmware upgrade failed: code=" << err.code << " message=" << err.message
+              << "\n";
+    return 1;
+  }
+
+2.6.7 获取灵巧手型号变体
+
+用于区分标准版 Wave01 与 SE，影响 OTA、触觉策略、电流/速度系数限值及相关行为。
+
+值
+
+含义
+
+"normal"
+
+标准版 Wave01
+
+"se"
+
+Wave01-SE
+
+"unknown"
+
+未识别
+
+auto variant = wave.get_hand_variant()  # "normal" | "se" | "unknown"
+
+3. 故障排查与错误处理
+
+3.1 错误模型
+
+大多数 SDK 操作返回 `sharpa::Error` 或 `std::pair<Error, T>`。
+
+`Error.code == 0` 表示本次调用成功；非零时检查 `message` 并按错误码处理。时间同步配置成功仅表示请求被接受；若返回 `RESULT_UNCERTAIN`，先查询实际配置和状态，再决定是否重试。
+
+完整的错误码列表及其含义，请参阅 **附录 3“错误码”**。
+
+示例：
+
+auto err = wave.set_control_mode(sharpa::ControlMode::POSITION);
+if (err.code != 0) {
+    std::cerr << err.to_string() << std::endl;
+}
+
+对于返回 `std::pair<Error, T>` 的 API，使用返回值前，务必先检查 `Error` 对象：
+
+auto [err, mode] = wave.get_control_mode();
+if (err.code == 0) {
+    // use mode
+}
+
+建议做法：
+
+继续执行前，始终检查返回的 `Error`
+
+调试时同时记录 `Error.code` 和 `Error.message`
+
+只有关联的 `Error` 表示成功时，才可认为返回值有效
+
+3.2 检查故障
+
+使用 `get_fault_code()` 检查当前设备和软件的故障状态。
+
+std::map<FaultCode, std::vector<int>> faults = wave.get_fault_code();
+
+返回的映射会在适用时，将每个 `FaultCode` 与相关索引列表关联。
+索引的含义取决于故障场景。例如：
+
+运动相关故障的索引可能指关节索引
+
+触觉相关故障的索引可能指触觉通道
+
+某些系统级故障没有对应的具体索引，其关联向量可能为空
+
+完整的故障码列表及其含义，请参阅**附录 4“故障码”**。
+
+建议做法：
+
+设备行为异常时，检查上报的故障码
+
+根据涉及的子系统解读关联索引
+
+如有索引信息，可据此缩小运动、触觉或其他子系统问题的排查范围
+
+3.3 常见问题
+
+3.3.1 未发现设备
+
+检查以下事项：
+
+设备已上电
+
+上位机与设备位于同一网段
+
+防火墙或终端安全软件未阻止必要的通信
+
+心跳数据包可到达上位机
+
+3.3.2 连接失败
+
+检查以下事项：
+
+序列号正确
+
+所选的左手或右手可唯一对应到一台设备
+
+可通过网络访问设备
+
+SDK 运行库已正确安装
+
+3.3.3 设备不响应运动指令
+
+检查以下事项：
+
+`is_hand_ready()` 返回 `true`
+
+控制源已设为 `SDK`
+
+已选择正确的控制模式
+
+设备已使能
+
+指令向量的自由度顺序和长度正确
+
+3.3.4 未收到触觉数据
+
+检查以下事项：
+
+设备支持触觉感知
+
+触觉功能已启用且就绪
+
+上位机接收触觉数据所需的端口可用
+
+配置的上位机 IP 和目标端口正确
+
+没有其他应用程序占用触觉端口
+
+3.3.5 端口被占用或触觉端口绑定失败
+
+使用触觉端口恢复辅助函数：
+
+`retry_tactile_alternate_port()`
+
+`get_next_available_tactile_port()`
+
+`bind_tactile_port()`
+
+3.3.6 修改 IP 后无法访问设备
+
+检查以下事项：
+
+设备已完成重启
+
+上位机与设备的新 IP 位于同一网段
+
+应用程序在设备重启后重新连接
+
+3.3.7 调试建议
+
+始终记录 `Error.code` 和 `Error.message`
+
+发送指令前等待设备就绪
+
+启动时记录发现的设备及其 IP 地址
+
+发送运动指令前校验指令向量长度
+
+保持触觉回调轻量
+
+应用程序退出前正常断开连接
+
+附录
+
+1. 关节自由度顺序
+
+涉及全部关节自由度的向量，其元素顺序如下：
+
+**索引**
+
+**关节名称**
+
+**手指**
+
+**类型**
+
+0
+
+拇指 CMC FE
+
+拇指
+
+FE
+
+1
+
+拇指 CMC AA
+
+拇指
+
+AA
+
+2
+
+拇指 MCP FE
+
+拇指
+
+FE
+
+3
+
+拇指 MCP AA
+
+拇指
+
+AA
+
+4
+
+拇指 IP
+
+拇指
+
+FE
+
+5
+
+食指 MCP FE
+
+食指
+
+FE
+
+6
+
+食指 MCP AA
+
+食指
+
+AA
+
+7
+
+食指 PIP
+
+食指
+
+FE
+
+8
+
+食指 DIP
+
+食指
+
+FE
+
+9
+
+中指 MCP FE
+
+中指
+
+FE
+
+10
+
+中指 MCP AA
+
+中指
+
+AA
+
+11
+
+中指 PIP
+
+中指
+
+FE
+
+12
+
+中指 DIP
+
+中指
+
+FE
+
+13
+
+无名指 MCP FE
+
+无名指
+
+FE
+
+14
+
+无名指 MCP AA
+
+无名指
+
+AA
+
+15
+
+无名指 PIP
+
+无名指
+
+FE
+
+16
+
+无名指 DIP
+
+无名指
+
+FE
+
+17
+
+小指 CMC
+
+小指
+
+FE
+
+18
+
+小指 MCP FE
+
+小指
+
+FE
+
+19
+
+小指 MCP AA
+
+小指
+
+AA
+
+20
+
+小指 PIP
+
+小指
+
+FE
+
+21
+
+小指 DIP
+
+小指
+
+FE
+
+2. 触觉通道映射
+
+触觉通道按左右手分配，范围如下：
+
+**通道**
+
+**左右手**
+
+**手指**
+
+0
+
+右手
+
+小指
+
+1
+
+右手
+
+无名指
+
+2
+
+右手
+
+中指
+
+3
+
+右手
+
+食指
+
+4
+
+右手
+
+拇指
+
+5
+
+左手
+
+小指
+
+6
+
+左手
+
+无名指
+
+7
+
+左手
+
+中指
+
+8
+
+左手
+
+食指
+
+9
+
+左手
+
+拇指
+
+示例：
+
+`wave.fetch_tactile_frame(0, 1.0)` 表示从右手通道 `0` 获取触觉数据，最长等待 `1.0` 秒。
+
+`wave.fetch_tactile_frame(5, 1.0)` 表示从左手通道 `5` 获取触觉数据，最长等待 `1.0` 秒。
+
+注意：
+
+应用程序应根据目标手指或感知位置，使用正确的触觉通道。
+
+3. ErrorCode（API 级错误码）
+
+下表列出 API 函数返回的结果码，主要用于表示单条指令的通信是否成功、数据是否完整，以及协议校验是否通过。
+
+**ErrorCode**
+
+**等级**
+
+**类别**
+
+**说明**
+
+**处理方法**
+
+0x00
+
+信息
+
+成功
+
+操作成功
+
+—
+
+0x01
+
+错误
+
+输入
+
+参数无效
+
+检查 API 参数的类型、长度和范围，然后重试
+
+0x02
+
+错误
+
+网络
+
+连接失败
+
+检查供电、IP/端口、线缆及防火墙，然后重试
+
+0x03
+
+错误
+
+网络
+
+未返回数据
+
+确保设备在线且处于活动状态；检查指令预期返回的内容；重试或延长超时时间
+
+0x04
+
+严重故障
+
+系统
+
+内存不足
+
+降低请求负载并重试；必要时重启
+
+0x05
+
+警告
+
+版本
+
+不支持的指令
+
+检查 SDK 与固件的兼容性；更新版本或避免使用该 API
+
+0x06
+
+严重故障
+
+系统
+
+内部通信故障
+
+重启设备；如果问题持续，收集日志并联系技术支持
+
+0x07
+
+错误
+
+系统
+
+系统内部错误
+
+记录日志，重启后重试；如果问题持续，联系技术支持
+
+0x08
+
+错误
+
+系统
+
+Flash 写入失败
+
+确认设备允许保存参数；重试或联系技术支持
+
+0x09
+
+错误
+
+协议
+
+报文头无效
+
+检查线缆是否完好及协议版本是否正确
+
+0x0A
+
+错误
+
+协议
+
+数据载荷过大
+
+减小数据量
+
+0x0B
+
+错误
+
+协议
+
+数据载荷不完整
+
+检查网络稳定性
+
+0x0C
+
+错误
+
+协议
+
+校验和校验失败
+
+检查 EMI 干扰或线缆质量
+
+0x0D
+
+警告
+
+状态
+
+不允许执行此操作
+
+检查设备状态（例如是否忙碌或处于保护状态）
+
+0x10
+
+错误
+
+网络
+
+TCP 发送失败
+
+检查网络链路及上位机 TCP/IP
+
+0x11
+
+错误
+
+网络
+
+TCP 接收失败
+
+检查网络负载和设备响应
+
+0x12
+
+错误
+
+协议
+
+响应格式错误
+
+检查 SDK 与固件的兼容性
+
+0x14
+
+警告
+
+状态
+
+BUSY：当前操作忙或配置尚未应用
+
+等待后查询配置及状态；不要高频重复写入
+
+0x15
+
+错误
+
+协议
+
+PROTOCOL_INCOMPATIBLE：时间同步协议不兼容
+
+核对SDK、固件和Capabilities版本
+
+0x16
+
+错误
+
+配置
+
+CONFIG_NOT_EXPRESSIBLE：当前内部配置无法由公开结构表达
+
+保留原配置并核查版本；不要用默认NONE覆盖
+
+0x17
+
+错误
+
+持久化
+
+PERSISTENCE_FAILED：配置持久化失败
+
+记录错误并查询实际配置和状态；不要假定当前运行配置未变化
+
+0x18
+
+警告
+
+结果不确定
+
+RESULT_UNCERTAIN：无法确定写操作的最终结果
+
+先GetConfig/Status核实revision和实际配置，再决定是否重试
+
+4. FaultCode（设备级故障码）
+
+下表详细说明设备内部的健康与安全状态。固件通过这些故障码报告系统警告、硬件故障或环境保护机制的触发情况。
+
+**FaultCode**
+
+**等级**
+
+**类别**
+
+**说明**
+
+**处理方法**
+
+0x0101
+
+警告
+
+系统
+
+CPU 过载
+
+联系技术支持
+
+0x0181
+
+严重故障
+
+标定
+
+零位错误
+
+联系技术支持
+
+0x0182
+
+严重故障
+
+标定
+
+标定数据加载失败
+
+联系技术支持
+
+0x0240
+
+错误
+
+供电
+
+欠压
+
+检查电源；如果问题持续，联系技术支持
+
+0x0280
+
+严重故障
+
+供电
+
+过流
+
+检查电源，并将设备断电后重新上电；如果问题持续，联系技术支持
+
+0x0281
+
+严重故障
+
+供电
+
+过压
+
+检查电源，并将设备断电后重新上电；如果问题持续，联系技术支持
+
+0x0302
+
+警告
+
+电机
+
+电机角度异常
+
+断电后重新上电；如果问题持续，联系技术支持
+
+0x0340
+
+错误
+
+电机
+
+电机软件错误
+
+联系技术支持
+
+0x0341
+
+错误
+
+电机
+
+电机过压保护
+
+联系技术支持
+
+0x0342
+
+错误
+
+电机
+
+电机欠压保护
+
+联系技术支持
+
+0x0343
+
+错误
+
+电机
+
+电机过温保护
+
+停止运行，等待冷却
+
+0x0344
+
+错误
+
+电机
+
+电机启动错误
+
+联系技术支持
+
+0x0345
+
+错误
+
+电机
+
+速度反馈错误
+
+联系技术支持
+
+0x0348
+
+错误
+
+电机
+
+编码器错误（高速）
+
+联系技术支持
+
+0x0349
+
+错误
+
+电机
+
+编码器错误（低速）
+
+联系技术支持
+
+0x034C
+
+错误
+
+电机
+
+电机对齐错误
+
+联系技术支持
+
+0x0351
+
+错误
+
+电机
+
+电机通信异常/离线
+
+断电后重新上电；如果问题持续，联系技术支持
+
+0x0353
+
+错误
+
+电机
+
+电机角度错误
+
+联系技术支持
+
+0x0401
+
+警告
+
+力
+
+传感器可能损坏
+
+联系技术支持
+
+0x0402
+
+警告
+
+力
+
+力/力矩超限
+
+检查是否存在外部负载或碰撞；如果问题持续，联系技术支持
+
+0x0440
+
+错误
+
+标定
+
+标定参数错误
+
+联系技术支持
+
+0x0441
+
+错误
+
+力
+
+传感器采样错误
+
+联系技术支持
+
+0x0501
+
+警告
+
+运动
+
+关节角度超限
+
+检查控制模式；若在零力模式下手动移动，可忽略
+
+0x0503
+
+警告
+
+运动
+
+关节力矩超限
+
+承受负载时无需处理；否则联系技术支持
+
+0x0601
+
+警告
+
+温度
+
+70–80°C
+
+停止运行，等待冷却
+
+0x0602
+
+警告
+
+温度
+
+80–90°C
+
+停止运行，等待冷却
+
+0x0603
+
+警告
+
+温度
+
+>90°C
+
+立即停止运行，等待冷却
+
+0x0640
+
+错误
+
+温度
+
+散热系统错误
+
+联系技术支持
+
+0x0701
+
+警告
+
+触觉
+
+配置读取错误
+
+重试；如果问题持续，将设备断电后重新上电
+
+0x0702
+
+警告
+
+触觉
+
+配置写入错误
+
+重试；如果问题持续，将设备断电后重新上电
+
+0x0703
+
+警告
+
+触觉
+
+Flash 读取错误
+
+重试；如果问题持续，将设备断电后重新上电
+
+0x0704
+
+警告
+
+触觉
+
+Flash 写入错误
+
+重试；如果问题持续，将设备断电后重新上电
+
+0x0705
+
+警告
+
+触觉
+
+配置解析错误
+
+重新发送配置；如果问题持续，将设备断电后重新上电
+
+0x0706
+
+警告
+
+触觉
+
+配置无效
+
+检查配置参数
+
+0x0740
+
+错误
+
+触觉
+
+未检测到传感器
+
+检查连接，并将设备断电后重新上电；如果问题持续，联系技术支持
+
+0x0741
+
+错误
+
+触觉
+
+MCU 通信错误
+
+检查连接，并将设备断电后重新上电；如果问题持续，联系技术支持
+
+0x0742
+
+错误
+
+触觉
+
+缺少 NPU 模型
+
+联系技术支持
+
+0x0743
+
+错误
+
+触觉
+
+I2C 通信错误
+
+检查线缆及 EMI 干扰
+
+0x0800
+
+错误
+
+系统
+
+生命周期配置错误
+
+联系技术支持
+
+0x0801
+
+错误
+
+系统
+
+设备连接错误
+
+检查连接并重试；如果问题持续，联系技术支持
+
+0x0802
+
+警告
+
+系统
+
+运行错误
+
+重启系统；如果问题持续，联系技术支持
+
+0x0803
+
+警告
+
+系统
+
+停止错误
+
+重启系统；如果问题持续，联系技术支持
+
+0x0811
+
+警告
+
+系统
+
+灵巧手对象构建错误
+
+联系技术支持
+
+0x0812
+
+警告
+
+系统
+
+初始化错误
+
+重启系统；如果问题持续，联系技术支持
+
+0x0815
+
+警告
+
+系统
+
+触觉对象构建错误
+
+重启系统；如果问题持续，联系技术支持
+
+0x0816
+
+警告
+
+系统
+
+触觉初始化错误
+
+重启系统；如果问题持续，联系技术支持
+
+0x0817
+
+警告
+
+网络
+
+上位机 IP 无效
+
+检查 IP 和子网设置
+
+0x0818
+
+警告
+
+网络
+
+端口被占用
+
+检查端口占用情况（例如使用 netstat）
+
+0x0819
+
+警告
+
+网络
+
+上位机监听失败
+
+检查网络与端口配置
+
+0x0821
+
+警告
+
+功能
+
+不支持该控制模式
+
+检查控制模式设置
+
+0x0822
+
+警告
+
+网络
+
+心跳发送失败
+
+检查连接和线缆；如果问题持续，联系技术支持
+
+0x0830
+
+警告
+
+版本
+
+硬件版本不匹配
+
+使用兼容的 SDK/固件
+
+0x0831
+
+警告
+
+版本
+
+固件不匹配
+
+使用兼容的 SDK/固件
+
+0x0832
+
+警告
+
+版本
+
+缺少版本配置
+
+更新 SDK/固件
+
+5. 时间同步参考
+
+本节列出时间同步配置、状态和帧时间字段。接口调用请参阅 Python 或 C++ SDK 指南 2.3.2“时间同步”。
+
+**典型场景与推荐配置**
+
+按现场时间源选择以下起始配置。提交前查询设备能力，并确认服务器地址、时间域和报文参数与上游匹配；这些配置不构成实机精度承诺。
+
+使用场景
+
+Hand 起始配置
+
+SDK 设置
+
+预期状态
+
+仅需当前主机内的数据对齐
+
+`NoWallClockSyncConfig`；其他应用需要的已有墙钟配置可保留
+
+`disable_sync_time = true`；持续采集调用 `start()`
+
+同帧 `host_mono_state = VALID`
+
+无持续时间源，使用可信主机一次校时
+
+`HttpsWallClockSyncConfig`
+
+`disable_sync_time = false`；配置应用且允许校时时调用 `sync_time()`
+
+`FREE_RUNNING`
+
+已有可达的 NTP 服务器
+
+`NtpConfig`；现场服务器地址，轮询指数 `6 / 10`，`iburst = true`
+
+可设 `disable_sync_time = true`；无需调用 `sync_time()`
+
+`LOCKED`
+
+标准 PTP：UDP/IPv4、E2E
+
+`PtpConfig`；采用下表参数并与上游匹配
+
+可设 `disable_sync_time = true`；无需调用 `sync_time()`
+
+`LOCKED`
+
+标准 gPTP：L2、P2P
+
+`GptpConfig`；显式设置下表参数，时延阈值符合链路条件
+
+可设 `disable_sync_time = true`；无需调用 `sync_time()`
+
+`gptp_as_capable = true` 且 `LOCKED`
+
+PTP / gPTP 参数如下。`common.*` 为对应配置中的公共参数；枚举值使用对应枚举类型，Python 布尔值写作 `True` / `False`。
+
+参数
+
+PTP（UDP/IPv4、E2E）
+
+gPTP（L2、P2P）
+
+`common.domain_number`
+
+`0`；按上游调整
+
+`0`；按上游调整
+
+`common.utc_offset_policy`
+
+`FROM_TIME_PROPERTIES`
+
+`FROM_TIME_PROPERTIES`
+
+`common.upstream_selection_mode`
+
+`STANDARD`
+
+`STANDARD`
+
+`common.log_sync_interval`
+
+`0`（1 s）
+
+`-3`（125 ms）
+
+`common.log_announce_interval`
+
+`1`（2 s）
+
+`0`（1 s）
+
+`common.sync_receipt_timeout`
+
+`3`
+
+`3`
+
+`common.announce_receipt_timeout`
+
+`3`
+
+`3`
+
+`network_transport`
+
+`UDP_IPV4`
+
+固定 L2，无此配置字段
+
+`delay_mechanism`
+
+`E2E`
+
+固定 P2P，无此配置字段
+
+`log_min_delay_req_interval`
+
+`0`（1 s）
+
+不适用
+
+`log_min_pdelay_req_interval`
+
+`0`；E2E 不使用此值
+
+`0`（1 s）
+
+`neighbor_prop_delay_threshold_ns`
+
+不适用
+
+`800` ns；须与实际链路匹配
+
+gPTP 的同步和通告间隔需显式赋值，不能只构造默认对象。采用 `FROM_TIME_PROPERTIES` 时，上游须提供有效的 PTP 时间属性和 UTC 偏移；无 Announce 的固定主时钟或直接提供 UTC 的部署需另行确认配置，不套用本表。
+
+公共流程：查询设备能力 → 提交支持的配置 → 确认 `config_revision` 和 `applied_revision` 均等于本次接受的版本 → 检查上表状态及同帧时间的有效性和精度。跨设备关联墙钟时，各端须对齐同一可信时间体系。单调时间映射独立判断；表中状态不代表最终误差小于 10 ms。
+
+**同步配置**
+
+`WallClockSyncConfigRequest` 包含 `version` 和 `selection`；查询结果通过 `configured` 返回当前配置。`selection` 每次选择一种配置。
+
+配置类型
+
+参数
+
+说明
+
+`NoWallClockSyncConfig`
+
+无
+
+停止持续墙钟同步；不关闭主机单调时间映射
+
+`HttpsWallClockSyncConfig`
+
+无
+
+选择 HTTPS 一次校时；设置方式本身不写钟
+
+`NtpConfig`
+
+`server_address`
+
+单个 NTP 服务器地址；长度不超过能力声明
+
+`NtpConfig`
+
+`min_poll_exponent`、`max_poll_exponent`、`iburst`
+
+轮询间隔为 2ⁿ 秒，最小值不大于最大值；默认 6、10、true，须符合设备能力
+
+`PtpConfig`
+
+`common`、`network_transport`、`delay_mechanism`
+
+公共参数及传输方式 UDP_IPV4/L2、延迟机制 E2E/P2P；组合须受设备支持
+
+`PtpConfig`
+
+`log_min_delay_req_interval`、`log_min_pdelay_req_interval`
+
+请求间隔为 2ⁿ 秒，取值须符合对应能力范围
+
+`GptpConfig`
+
+`common`、`log_min_pdelay_req_interval`、`neighbor_prop_delay_threshold_ns`
+
+公共参数、Pdelay 间隔及邻居传播时延阈值；阈值单位为纳秒
+
+`PtpCommonConfig`
+
+`domain_number`、`utc_offset_policy`、`upstream_selection_mode`
+
+时间域、UTC 偏移策略及上游选择方式
+
+`PtpCommonConfig`
+
+`log_sync_interval`、`log_announce_interval`
+
+同步和通告间隔，单位为 2ⁿ 秒
+
+`PtpCommonConfig`
+
+`sync_receipt_timeout`、`announce_receipt_timeout`
+
+接收超时计数，取值须符合设备能力
+
+设置操作替换整份共享配置，后接受的请求生效。与已持久化的有效配置相同时，沿用原版本；首次显式配置会生成非零版本号。`config_revision` 不提供写入锁。读取到 `CONFIG_NOT_EXPRESSIBLE` 时，应核查实际配置，不用默认值覆盖。
+
+**同步条件**
+
+方式或选项
+
+使用条件
+
+HTTPS
+
+主机墙钟可信，设备 HTTPS 服务可达；配置已生效且处于 ACQUIRING 或 UNSYNCED 时接收校时样本，完成后为 FREE_RUNNING
+
+NTP
+
+配置可达的外部 NTP 服务器
+
+PTP / gPTP
+
+外部时间源与网络须匹配时间域、传输方式、延迟机制和上游选择；gPTP 使用 L2 网络
+
+`utc_offset_policy`
+
+FROM_TIME_PROPERTIES 从时间属性获取 UTC 偏移；UPSTREAM_IS_UTC 仅用于已确认上游直接提供 UTC 的部署
+
+`upstream_selection_mode`
+
+STANDARD 使用标准选择流程；STATIC_SINGLE_UPSTREAM 用于指定的单上游部署，须符合设备能力
+
+`disable_sync_time`
+
+默认 false；为 true 时禁用自动和显式 HTTPS 校时，不影响 NTP/PTP/gPTP、管理接口和单调时间映射
+
+`start()`
+
+在支持管理接口的固件上，仅对已配置的 HTTPS 且状态为 ACQUIRING/UNSYNCED、允许校时时尝试一次校时；不切换已有 NTP/PTP/gPTP 配置
+
+**配置与状态字段**
+
+字段
+
+说明
+
+`config_revision`
+
+已接受的配置版本；与本次设置结果比较，判断配置是否被其他请求替换
+
+`applied_revision`
+
+已应用的配置版本；应与目标 config_revision 一致
+
+`state`、`accuracy`
+
+当前墙钟同步状态与精度；不代表某一历史帧的最终精度
+
+`wall_generation`
+
+墙钟世代，状态中为 uint32；帧中仅保存低 8 位，可能回绕，0 不是无效标记
+
+`last_error`
+
+时间服务诊断，可能保留历史错误；与本次 API 返回的 Error.code 分开判断
+
+`active_source`、`gptp_as_capable`
+
+当前源诊断信息及 gPTP 链路能力；不能据此推断完整配置或已锁定
+
+WallClockSyncState
+
+含义
+
+DISABLED
+
+未启用持续墙钟同步
+
+SWITCHING
+
+正在切换配置
+
+ACQUIRING
+
+正在获取同步
+
+LOCKED
+
+持续同步源已锁定；仍需检查精度
+
+FREE_RUNNING
+
+一次校时后自由运行
+
+HOLDOVER
+
+时间源暂时丢失，处于保持状态；重新检查精度
+
+UNSYNCED
+
+尚未同步
+
+FAULT
+
+时间服务异常，检查 last_error
+
+设置成功后，先确认目标配置已应用，再按所选方式检查状态和精度。配置被替换或等待超时时应重新查询，不自动切换时间源。API 错误处理请参阅附录 3“错误码”；`RESULT_UNCERTAIN` 时先核实实际配置，再决定是否重试。
+
+**帧时间字段**
+
+关节帧通过 `state.time` 读取。Python 触觉帧使用 `frame["time"]`；C++ 完整触觉帧使用 `frame->time`，紧凑帧使用 `frame.time`。
+
+完整触觉帧通过轮询或回调交付时，各自保存独立的 `time` 元数据；另一交付路径不会覆盖已取得帧的时间信息。底层传感器数据缓冲区可能共享，需要修改数据时先复制。始终使用本次取得帧的时间与状态，不拼接另一帧或后续查询结果。
+
+字段
+
+单位或类型
+
+说明
+
+`host_recv_mono_us`
+
+微秒；主机单调时钟
+
+主机接收时刻，用于收包间隔和超时；不是采集时刻
+
+`host_recv_wall_us`
+
+微秒；主机 Unix 时间
+
+主机接收时的墙钟时间，可能发生跳变
+
+`acquire_host_mono_us`
+
+微秒；主机单调时钟
+
+映射到当前主机时钟域的采集时间，不与其他主机的单调时间直接比较
+
+`acquire_hand_wall_us`
+
+微秒；设备 Unix 时间
+
+设备采集墙钟时间，用于 UTC 时间关联
+
+`host_mono_state`、`hand_wall_state`
+
+FrameTimeState
+
+两种采集时间各自的有效性
+
+`host_mono_accuracy`、`hand_wall_accuracy`
+
+TimeAccuracyClass
+
+两种采集时间各自的最终精度分档
+
+`wall_generation`
+
+uint8
+
+墙钟世代低 8 位；不能按数值大小判断时间先后
+
+FrameTimeState
+
+值
+
+含义
+
+UNSUPPORTED
+
+0
+
+未提供该时间能力或字段
+
+INVALID
+
+1
+
+不可用
+
+ACQUIRING
+
+2
+
+正在建立
+
+VALID
+
+3
+
+有效；仍需检查精度
+
+STALE
+
+4
+
+陈旧或保持状态，不等同于 VALID
+
+使用同帧的状态和精度判断采集时间，不把最新查询状态追溯应用到历史帧。
+
+墙钟无效不影响有效业务载荷的处理，也不一定影响主机单调时间映射。
+
+旧 `timestamp` 或触觉 `ts` 不替代新时间字段；不能仅凭墙钟值判断新帧，不用主机当前时间回填设备采集墙钟。
+
+切换时间源、设备重连或墙钟世代变化后，重新建立跨帧比较关系。
+
+**时间精度**
+
+TimeAccuracyClass
+
+值
+
+含义
+
+INVALID
+
+0
+
+精度无效
+
+UNKNOWN
+
+1
+
+精度未知
+
+COARSE
+
+2
+
+粗略精度，无明确小误差保证
+
+LT_100_MILLISECOND
+
+3
+
+小于 100 ms
+
+LT_10_MILLISECOND
+
+4
+
+小于 10 ms
+
+LT_1_MILLISECOND
+
+5
+
+小于 1 ms
+
+LT_100_MICROSECOND
+
+6
+
+小于 100 μs
+
+LT_10_MICROSECOND
+
+7
+
+小于 10 μs
+
+`stream_timing` 中的 `capture_to_stamp_error_upper_bound_us` 仅表示采集到设备打戳的误差上界，单位为微秒；0 表示未提供量化上界。
+
+配套实现的 JOINT、TACTILE、ESKIN、IMU 记录可声明上界 10000 μs、精度值 4。这是负责人确认的产品采集段上界，不是独立测量结果，也不是最终总误差。
+
+主机单调采集时间总上界 = 采集到打戳上界 + 单调时间映射上界
+
+设备墙钟采集时间总上界 = 采集到打戳上界 + 墙钟同步上界
+
+10000 μs 加上正的映射或同步上界后，最终精度可能降为 `LT_100_MILLISECOND` 或更低。当前配套 Platform 的 NTP/PTP/gPTP 锁定及 HTTPS 一次校时后，墙钟精度仍保守报告 `COARSE`，不能据此宣称最终墙钟采集时间误差小于 10 ms。微秒分辨率、收包抖动及时间源自报偏移均不能替代最终误差上界。
+
+**适用范围**
+
+时间字段与管理接口须使用配套固件、SDK 头文件和库；ABI 变化后重编译 C++ 应用，Python 扩展须匹配解释器。具体支持版本以发布兼容信息为准。
+
+当前 V1 关节解析不承诺旧 V0 兼容；接口不支持与数据协议不兼容应分别排查。
+
+W01/SE 指尖使用触觉通道。能力表含 ESKIN/IMU 记录不代表设备具备对应硬件；IMU 批次时间描述最新样本，具体流支持以实际设备为准。
+
+**示例文件**
+
+附件提供 Python/C++ 的 NTP 配置与状态等待源码。配置函数会修改共享同步设置；120 秒为示例等待上限，超时不会撤销已接受的配置。返回后仍需检查精度是否满足应用要求。
+
+**[w01_timesync_examples_51e22866bf82_r2.zip]**
+
+遥操作
+
+MANUS Metagloves Pro
+
+敬请期待
+
+支持
+
+故障排查
+
+本节帮助您快速诊断并解决使用 Sharpa Wave 时的常见问题。请根据实际现象，按下述步骤排查。
+
+1. 快速诊断
+
+发生问题时，按以下顺序检查：
+
+**检查手背上的指示灯**
+
+**检查 Sharpa Pilot 中是否显示设备**
+
+在 **Sharpa Pilot** 中**检查 ErrorCode**（API/通信问题）
+
+在 **Sharpa Pilot** 中**检查 FaultCode**（硬件/安全问题）
+
+2. 指示灯说明
+
+通过手背指示灯可快速判断系统状态。
+
+**状态**
+
+**含义**
+
+**处理方法**
+
+青色呼吸灯
+
+设备已初始化并就绪
+
+无需处理
+
+白色常亮
+
+设备已使能并运行
+
+无需处理
+
+黄色常亮
+
+存在警告
+
+检查 FaultCode
+
+红色常亮
+
+存在错误
+
+停止运行并检查 FaultCode
+
+红色闪烁
+
+严重故障
+
+立即停止运行并检查 FaultCode
+
+青色
+
+白色
+
+黄色
+
+红色
+
+3. 设备问题
+
+3.1 未发现设备
+
+**现象**
+Sharpa Pilot 无法检测到设备。
+
+**排查步骤**
+
+确认设备已完成启动（等待约 20 秒）
+
+检查电源连接，并使用官方电源适配器
+
+确保上位机网络设置符合第 5.1 节“默认网络设置”的要求
+
+暂时关闭上位机防火墙
+
+将设备直接连接到计算机，避免经过交换机或路由器
+
+检查网线和以太网端口
+
+如果不知道设备 IP，请恢复出厂网络设置（连续按后侧按钮 3 次）
+
+3.2 已发现设备，但无法控制
+
+**现象**
+Sharpa Pilot 中显示设备，但设备不响应指令。
+
+**排查步骤**
+
+检查 Sharpa Pilot 中的 Control Source 和 Control Mode。
+
+检查界面中的警告提示，并处理相应问题。
+
+检查关节数据频率，正常应约为 500 Hz。
+
+如果频率为 0 Hz，设备可能已离线
+
+检查防火墙设置：
+
+暂时关闭防火墙并测试：
+
+sudo ufw disable
+
+重启 Sharpa Pilot 后重试。
+
+4. 运动问题
+
+4.1 单个关节异常
+
+**现象**
+某个关节不运动或运动异常。
+
+**排查步骤**
+
+检查 FaultCode 中是否存在电机相关错误
+
+将设备断电后重新上电
+
+如果问题持续，请联系 Sharpa 技术支持
+
+4.2 回零或零位不正确
+
+**现象**
+关节未返回正确的零位。
+
+**排查步骤**
+
+在 Sharpa Pilot 中检查当前角度。
+
+如果角度接近 0°，但实际位置不正确，请重新执行关节标定。
+
+如果角度明显偏离 0°，请参阅**第 4.1 节“单个关节异常”**。
+
+4.3 跟踪误差较大
+
+**现象**
+关节实际运动未跟随指令。
+
+**排查步骤**
+
+确保指令频率在支持的范围内。
+
+避免每帧超过 20° 的大幅阶跃变化。
+
+如果仅一个关节受影响，请检查是否存在硬件问题。
+
+如果多个关节受影响，请联系 Sharpa 技术支持。
+
+4.4 握力不足
+
+**现象**
+抓握力不足。
+
+**排查步骤**
+
+在 Sharpa Pilot 中提高关节电流系数，调整范围为 0.5 至 1.0。
+
+检查是否存在温度警告（参阅第 6.2 节）。
+
+如果设备过热，请等待其冷却。
+
+5. 触觉感知问题
+
+5.1 无触觉数据
+
+**现象**
+触觉可视化或 SDK 数据无响应。
+
+无响应
+
+正常响应
+
+**基本检查**
+
+检查 Sharpa Pilot 中的 FaultCode。
+
+通过 ping 设备 IP 地址检查网络连接。
+
+确认 IP 地址和子网设置正确。
+
+**进阶检查**
+
+使用 Wireshark 检查端口 50001 上的 UDP 数据流。
+
+确认全部五个触觉传感器均在发送数据。
+
+5.2 触觉数据异常
+
+**现象**
+未发生接触时，力或形变输出不为零。
+
+**排查步骤**
+
+在 Sharpa Pilot 中执行触觉标定
+
+将设备断电后重新上电。
+
+确保设备启动后的前 20 秒内不发生接触。
+
+5.3 帧率偏低
+
+**现象**
+触觉可视化更新缓慢或频率 <30 Hz。
+
+**排查步骤**
+
+确认以太网链路速率为千兆。
+
+运行以下命令检查以太网速率：
+
+ethtool <interface>
+
+确认显示的速率为 `1000Mb/s`。
+
+检查设备温度和散热状况
+
+6. ErrorCode 与 FaultCode 的区别
+
+6.1 ErrorCode（API 级错误码）
+
+表示指令是否成功或是否存在通信问题
+
+常见原因：
+
+参数无效
+
+网络故障
+
+协议不匹配
+
+**以下情况应查看 ErrorCode：**
+
+指令执行失败
+
+SDK/API 返回错误
+
+Sharpa Pilot 报告错误码
+
+完整的 ErrorCode 列表请参阅 Sharpa Wave SDK。
+
+6.2 FaultCode（设备级故障码）
+
+表示硬件或安全状态
+
+常见原因：
+
+过流/过压
+
+电机或传感器故障
+
+过温
+
+**以下情况应查看 FaultCode：**
+
+指示灯亮黄灯或红灯
+
+设备行为异常
+
+Sharpa Pilot 报告故障码
+
+Sharpa Pilot 中的 FaultCode
+
+完整的 FaultCode 列表请参阅 Sharpa Wave SDK。
+
+7. 常用恢复方法
+
+以下操作可解决大多数常见问题。
+
+7.1 快速恢复检查清单
+
+按顺序尝试以下步骤：
+
+重试操作
+
+重启 **Sharpa Pilot**
+
+将设备断电后重新上电
+
+重新执行关节标定或触觉标定
+
+检查线缆和网络配置
+
+7.2 通过按钮重置与重启
+
+后侧按钮可用于快速重启设备或重置配置。
+
+**操作方法**
+
+**按 2 次：**重启设备
+
+**按 3 次：**重置配置并重启
+
+提示：
+按自然的“双击”或“三击”节奏操作即可。
+
+**配置重置范围**
+
+配置重置会恢复以下设置：
+
+网络设置
+
+参阅第 5.1 节“默认网络设置”。
+
+控制与系统参数
+
+控制模式
+
+控制源
+
+电机电流/速度系数
+
+导纳控制参数
+
+MIT 控制参数
+
+**注意事项**
+
+按键间隔过长可能无法触发操作
+
+重置会覆盖当前网络与控制配置
+
+仅在必要时使用重置功能（例如无法访问设备时）
+
+联系技术支持
+
+出现以下情况时，请联系技术支持：
+
+设备**断电后重新上电 2 次**，故障仍未消除
+
+出现严重故障（红灯闪烁）
+
+报告电机、编码器或传感器错误
+
+标定失败或无法加载参数
+
+出现未知或文档未列出的故障码
+
+**技术支持：**support@sharpa.com
+
+可靠使用建议
+
+敬请期待
+
+法律条款
+
+1. 法律声明
+
+**除非另有单独的书面协议约定，本声明适用于本产品的使用。**
+
+**建议用户在使用本产品前，仔细阅读并理解本法律声明。继续使用本产品，即表示接受并同意受以下条款约束。**
+
+不作保证
+
+除非另有书面约定，本产品按“现状”提供，不附带任何明示或默示保证，包括但不限于对适销性、特定用途适用性、不中断运行或性能的保证。
+
+用户理解并同意，本产品处于持续开发过程中，Sharpa 保留随时修改其功能、结构或性能的权利，且不对本产品在任何特定应用场景中的稳定性或预期效果作出保证。
+
+如有需要，请向 Sharpa 确认产品的开发成熟度。
+
+禁止用途
+
+除非另有明确的书面授权，用户不得将本产品用于以下用途，包括但不限于：
+
+关键任务系统（例如工业自动化中的主控制系统）
+
+交通安全控制系统（例如自动驾驶决策模块）
+
+医疗设备或生命支持系统
+
+任何其他因产品故障可能导致人身伤亡、重大财产损失或公共安全风险的场景
+
+责任限制
+
+在适用法律允许的最大范围内，且 Sharpa 不存在重大过失或故意不当行为的前提下，Sharpa 不对因使用或无法使用本产品而产生的任何直接、间接、附带、特殊或后果性损失承担责任，包括但不限于数据丢失、业务中断或利润损失。
+
+出口管制与制裁合规
+
+本产品及相关技术可能受相关司法管辖区适用的出口管制与制裁法规约束。用户应遵守所有此类法规，不得将本产品出口、再出口或转移至任何受制裁或禁运的国家、地区、个人、实体、军事最终用户或执法机构。用户亦不得将本产品用于军事最终用途或任何其他被禁止的最终用途。
+
+知识产权声明
+
+本产品，包括其软件、固件、设计、外观及技术文档，均为 Sharpa 或其许可方的财产，受著作权法、专利法及其他适用法律保护。未经 Sharpa 事先书面许可，用户不得以任何形式复制、修改、分发、反编译、逆向工程或将其用于商业用途。
+
+Sharpa 保留所有权利。未经 Sharpa 事先书面授权，不得以任何形式使用、复制、重制或分发本手册的任何部分。
+
+Sharpa Wave 及其标识是 Sharpa 的注册商标。本手册或 Sharpa 官方网站中的所有其他商标、服务标志和公司名称，均归各自所有者所有。
+
+保修条款
+
+Sharpa 保证，其制造并交付的产品及配件不存在材料和工艺缺陷，且符合书面约定的规格。除非另有书面规定，Sharpa 提供自交付之日起十二（12）个月的保修期。
+
+保修期内，如发现产品存在缺陷，请以书面形式联系 Sharpa 技术支持。经确认问题属于保修范围后，Sharpa 将免费维修或更换产品。
+
+保修除外情形
+
+以下情形不属于 Sharpa 保修服务范围，由此产生的责任和费用由用户承担：
+
+用户或第三方未经 Sharpa 授权，擅自拆卸、改装或维修产品
+
+未按照行业最佳实践及本手册中的相关说明合理存储、安装、操作或维护产品，导致故障
+
+超出产品或配件自身的运行限制而导致故障
+
+修订声明
+
+Sharpa 保留更新、修改或替换本手册内容，并发布最新版本的权利，恕不另行通知。
+建议用户在使用产品前联系 Sharpa，获取本手册的最新版本。除非另有约定，以最新版本为准。
+
+2. 维修
+
+除更换指尖配件外，未经 Sharpa 明确书面同意，不得自行或通过第三方拆卸、维修、改装或改动本产品。
+
+未经授权的拆卸、维修、改装或改动：
+
+可能导致产品损坏、财产损失和/或人身伤害；
+
+构成对保修条款的违反。
+
+如需维修相关支持，请联系 Sharpa 或 Sharpa 授权的服务商。
+
+2.1 操作产品时
+
+遵守本手册中的全部说明。
+
+未遵守说明可能导致产品损坏、财产损失、人身伤害和/或违反保修条款。
+
+如需技术支持，请联系 **support@sharpa.com**。
+
+2.2 产品升级后
+
+产品升级后，请获取本手册的最新版本。
+
+可采用以下任一方式：
+
+联系您的 Sharpa 销售代表。
+
+通过 **support@sharpa.com** 联系 Sharpa 技术支持。
+
+2.3 将产品集成到您的应用中时
+
+向您产品的预期用户提供本手册，或提供访问本手册的途径。
+
+本灵巧手旨在作为最终产品的组成部件使用。
+
+最终产品供应商负责：
+
+按照适用标准评估使用风险；
+
+向预期用户告知安全相关信息。

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/recover.md",
+    "path": "hand2_v2.3/recover.md",
+    "version": "WUJI Hand 2 v2.3 Beta"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/about.md",
+    "path": "hand2_v2.3/about.md",
+    "version": "WUJI Hand 2 v2.3 Beta"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand/v1/overview.md",
+    "path": "hand1_archived/overview.md",
+    "version": "WUJI Hand v1 archived"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/compatibility.md",
+    "path": "sdk_latest/compatibility.md",
+    "version": "current SDK v2026.12.7"
+  }
+]

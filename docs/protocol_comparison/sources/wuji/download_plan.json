@@ -1,0 +1,150 @@
+[
+  {
+    "url": "https://docs.wuji.tech/llms.txt",
+    "path": "official_docs_index.txt",
+    "version": "site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/specs.md",
+    "path": "hand2_v2.3/specs.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/interfaces.md",
+    "path": "hand2_v2.3/interfaces.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/ip-port.md",
+    "path": "hand2_v2.3/ip-port.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/joint-table.md",
+    "path": "hand2_v2.3/joint-table.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/mit-control.md",
+    "path": "hand2_v2.3/mit-control.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/enable-and-faults.md",
+    "path": "hand2_v2.3/enable-and-faults.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/fault-levels.md",
+    "path": "hand2_v2.3/fault-levels.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-reference.md",
+    "path": "hand2_v2.3/sdk-reference.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/version-compatibility.md",
+    "path": "hand2_v2.3/version-compatibility.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/best-practices.md",
+    "path": "hand2_v2.3/best-practices.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/set-origin.md",
+    "path": "hand2_v2.3/set-origin.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/position-mode.md",
+    "path": "hand2_v2.3/sdk-practice/position-mode.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/stream-rate.md",
+    "path": "hand2_v2.3/sdk-practice/stream-rate.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/emergency-stop.md",
+    "path": "hand2_v2.3/sdk-practice/emergency-stop.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/transport.md",
+    "path": "sdk_latest/transport.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/connection.md",
+    "path": "sdk_latest/connection.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/subscription.md",
+    "path": "sdk_latest/subscription.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2.md",
+    "path": "sdk_latest/api/wuji-hand-2.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2-types.md",
+    "path": "sdk_latest/api/wuji-hand-2-types.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/errors.md",
+    "path": "sdk_latest/api/errors.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/types.md",
+    "path": "sdk_latest/api/types.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/subscription.md",
+    "path": "sdk_latest/api/subscription.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/introduction.md",
+    "path": "hand1_archived/introduction.md",
+    "version": "Archived Wuji Hand SDK"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/tutorial.md",
+    "path": "hand1_archived/tutorial.md",
+    "version": "Archived Wuji Hand SDK"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/api-reference.md",
+    "path": "hand1_archived/api-reference.md",
+    "version": "Archived Wuji Hand SDK"
+  },
+  {
+    "url": "https://codeload.github.com/wuji-technology/wujihandpy/zip/468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "path": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7"
+  },
+  {
+    "url": "https://github.com/wuji-technology/wuji-sdk/releases/download/v2026.12.7/wuji-sdk-examples-2026.12.7.zip",
+    "path": "wuji-sdk-examples-2026.12.7.zip",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da"
+  },
+  {
+    "url": "https://github.com/wuji-technology/wuji-sdk/releases/download/v2026.12.7/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "path": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da"
+  }
+]

@@ -1,0 +1,21 @@
+Open On-Chip Debugger 0.12.0+dev-00003-g02cebd827 (2026-05-25-03:00)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : J-Link V13 compiled Jul  8 2052 10:03:19
+Info : Hardware version: 13.00
+Info : VTarget = 3.385 V
+Info : clock speed 1000 kHz
+Info : JTAG tap: hpm6264.cpu tap/device found: 0x1000563d (mfg: 0x31e (Andes Technology Corporation), part: 0x0005, ver: 0x1)
+Info : [hpm6264.cpu0] datacount=4 progbufsize=8
+Info : [hpm6264.cpu0] Examined RISC-V core
+Info : [hpm6264.cpu0]  XLEN=32, misa=0x4094112d
+[hpm6264.cpu0] Target successfully examined.
+Info : [hpm6264.cpu0] Examination succeed
+Info : [hpm6264.cpu0] gdb port disabled
+hpm6264.cpu0 halted due to debug-request.
+flash 'hpm_xpi' found at 0x80000000
+dumped 122880 bytes in 10.777567s (11.134 KiB/s)
+dumped 8192 bytes in 0.696734s (11.482 KiB/s)
+FLASH_STAGE_FINISHED
+shutdown command invoked

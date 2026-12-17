@@ -1,0 +1,242 @@
+{
+  "start_received_us": 206430765000,
+  "end_received_us": 206465812000,
+  "elapsed_s": 35.047,
+  "streams": {
+    "HEARTBEAT": {
+      "rate": {
+        "count": 352,
+        "expected_hz": 10,
+        "observed_hz": 9.999999145299219,
+        "report_seq_steps": 351,
+        "missing_reports": 0,
+        "clock": "time_us",
+        "elapsed_source_s": 35.100003,
+        "passed": true
+      },
+      "valid_frames": 0,
+      "total_frames": 352,
+      "ready_masks": {
+        "207": 352
+      },
+      "fault_masks": {
+        "48": 352
+      },
+      "all_ready": false,
+      "first_valid": null
+    },
+    "IMU": {
+      "rate": {
+        "count": 7011,
+        "expected_hz": 200,
+        "observed_hz": 199.98684252043216,
+        "report_seq_steps": 7010,
+        "missing_reports": 0,
+        "clock": "time_us",
+        "elapsed_source_s": 35.052306,
+        "passed": true
+      },
+      "valid_frames": 7011,
+      "total_frames": 7011,
+      "all_valid": true,
+      "complete_valid_masks": 7011,
+      "first_valid": {
+        "time_us": 56774959,
+        "received_us": 206430765000,
+        "seq": 11349
+      }
+    },
+    "FT": {
+      "rate": {
+        "count": 7011,
+        "expected_hz": 200,
+        "observed_hz": 199.9852393205671,
+        "report_seq_steps": 7010,
+        "missing_reports": 0,
+        "clock": "time_us",
+        "elapsed_source_s": 35.052587,
+        "passed": true
+      },
+      "valid_frames": 7011,
+      "total_frames": 7011,
+      "all_valid": true,
+      "complete_valid_masks": 7011,
+      "first_valid": {
+        "time_us": 56773662,
+        "received_us": 206430765000,
+        "seq": 11349
+      }
+    },
+    "TACT1": {
+      "rate": {
+        "count": 2920,
+        "expected_hz": 83.3,
+        "observed_hz": 83.30003757490904,
+        "report_seq_steps": 2919,
+        "missing_reports": 0,
+        "clock": "time_us",
+        "elapsed_source_s": 35.042001,
+        "passed": true
+      },
+      "valid_frames": 2920,
+      "total_frames": 2920,
+      "all_valid": true,
+      "sources": {
+        "3025_array": {
+          "valid": 2920,
+          "total": 2920,
+          "flags": {
+            "33": 2869,
+            "97": 51
+          },
+          "first_valid": {
+            "time_us": 56780068,
+            "received_us": 206430765000,
+            "seq": 4727
+          }
+        },
+        "2015_array": {
+          "valid": 2920,
+          "total": 2920,
+          "flags": {
+            "33": 2895,
+            "97": 25
+          },
+          "first_valid": {
+            "time_us": 56780068,
+            "received_us": 206430765000,
+            "seq": 4727
+          }
+        },
+        "3025_force": {
+          "valid": 2920,
+          "total": 2920,
+          "flags": {
+            "33": 2904,
+            "97": 16
+          },
+          "first_valid": {
+            "time_us": 56780068,
+            "received_us": 206430765000,
+            "seq": 4727
+          }
+        },
+        "2015_force": {
+          "valid": 2920,
+          "total": 2920,
+          "flags": {
+            "33": 2892,
+            "97": 28
+          },
+          "first_valid": {
+            "time_us": 56780068,
+            "received_us": 206430765000,
+            "seq": 4727
+          }
+        }
+      },
+      "first_valid": {
+        "time_us": 56780068,
+        "received_us": 206430765000,
+        "seq": 4727
+      }
+    },
+    "TACT2": {
+      "rate": {
+        "count": 2921,
+        "expected_hz": 83.3,
+        "observed_hz": 83.30004184400732,
+        "report_seq_steps": 2920,
+        "missing_reports": 0,
+        "clock": "time_us",
+        "elapsed_source_s": 35.054004,
+        "passed": true
+      },
+      "valid_frames": 0,
+      "total_frames": 2921,
+      "all_valid": false,
+      "sources": {
+        "3025_array": {
+          "valid": 2921,
+          "total": 2921,
+          "flags": {
+            "33": 2867,
+            "97": 54
+          },
+          "first_valid": {
+            "time_us": 56774068,
+            "received_us": 206430765000,
+            "seq": 4726
+          }
+        },
+        "2015_array": {
+          "valid": 0,
+          "total": 2921,
+          "flags": {
+            "122": 2873,
+            "106": 48
+          },
+          "first_valid": null
+        },
+        "3025_force": {
+          "valid": 2921,
+          "total": 2921,
+          "flags": {
+            "33": 2900,
+            "97": 21
+          },
+          "first_valid": {
+            "time_us": 56774068,
+            "received_us": 206430765000,
+            "seq": 4726
+          }
+        },
+        "2015_force": {
+          "valid": 0,
+          "total": 2921,
+          "flags": {
+            "26": 2850,
+            "10": 71
+          },
+          "first_valid": null
+        }
+      },
+      "first_valid": null
+    },
+    "MOTOR_STATE": {
+      "rate": {
+        "count": 7011,
+        "expected_hz": 200,
+        "observed_hz": 200.01711986760637,
+        "report_seq_steps": 7010,
+        "missing_reports": 0,
+        "clock": "received_us",
+        "elapsed_host_s": 35.047,
+        "passed": true
+      },
+      "valid_frames": 7011,
+      "total_frames": 7011,
+      "all_valid": true,
+      "first_valid": {
+        "time_us": 56777677,
+        "received_us": 206430765000,
+        "seq": 11349
+      }
+    }
+  },
+  "errors": {
+    "parse_errors": 0,
+    "adapter_errors": 0,
+    "adapter_rejections": 0
+  },
+  "tactile_groups_dropped": 0,
+  "all_streams_pass": false,
+  "boot_ids": [
+    837600735
+  ],
+  "operator_reported_power_cycle": true,
+  "complete_power_transition_captured": false,
+  "scope": "35-second post-startup CAN observation; initial startup is in power_cycle_watch_20261215_02",
+  "configuration_retention": "PASS",
+  "final_stop_confirmed": true
+}

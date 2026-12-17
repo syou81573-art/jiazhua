@@ -1,0 +1,26 @@
+SharpaWave SDK — Third-Party Software Notices
+=============================================
+
+This product includes third-party software. Those components remain subject to
+their own licenses. The proprietary SharpaWave SDK License applies only to
+portions owned by Sharpa Group.
+
+Major third-party components that may be included in binary distributions
+(exact set depends on build options such as CUDA tactile inference):
+
+  - pybind11          — BSD-style license
+  - nlohmann/json     — MIT License
+  - spdlog            — MIT License
+  - fmt               — MIT License
+  - protobuf          — BSD-style license
+  - yaml-cpp          — MIT License
+  - zlib              — zlib License
+  - msgpack11         — MIT License
+  - OpenCV            — Apache License 2.0 (when linked / bundled)
+  - ONNX Runtime      — MIT License (when linked / bundled)
+  - NVIDIA CUDA / TensorRT — NVIDIA proprietary licenses (CUDA builds only)
+
+Full license texts for vendored sources may also appear under their respective
+directories in the source tree (for example `3rdparty/`).
+
+For questions about third-party licensing, contact: support@sharpa.com

@@ -1,0 +1,12 @@
+{
+  "backup": "C:\\Users\\jiangwl\\AppData\\Local\\Temp\\jiazhua_before_cleanup_20261110_202758.zip",
+  "files": 1061,
+  "bytes": 38045699,
+  "verified_zip_crc": true,
+  "excluded_regenerable": [
+    "build",
+    ".venv",
+    ".uv-cache",
+    "__pycache__"
+  ]
+}

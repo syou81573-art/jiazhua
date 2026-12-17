@@ -1,0 +1,6 @@
+{
+  "reason": "Initial SN empty; legal SN_REQ cannot clear it. Restore original NV-sector backup/factory-blank configuration after these tests, reboot, then run phase restore.",
+  "baseline": "baseline.json",
+  "original_node": 1,
+  "test_sn": "JZ26121499999999"
+}

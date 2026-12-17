@@ -1,0 +1,7 @@
+{
+  "elf": "D:\\project\\jiazhua\\firmware_0x2b\\build\\firmware\\output\\demo.elf",
+  "binary_sha256": "5c484d190a6878a1bdba29846d30bee478f6caaadf57a9d4ed0630bfd96e7cbf",
+  "ram_download": false,
+  "flash_written": false,
+  "started": "2026-12-15T15:19:47.373669"
+}

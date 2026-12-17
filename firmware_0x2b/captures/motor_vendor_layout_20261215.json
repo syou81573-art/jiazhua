@@ -1,0 +1,1562 @@
+{
+  "schema": "motor_vendor_layout_v1",
+  "created_date": "2026-12-15",
+  "method": "Offline riscv32-unknown-elf-gdb -batch: ptype /o and p &symbol; no hardware operations",
+  "byte_order": "little",
+  "elf": "D:/project/jiazhua/firmware_0x2b/build/firmware/output/demo.elf",
+  "elf_size": 1967924,
+  "elf_sha256": "c75fbb9eb871883d83f6eb23ff58b0db73e5e760b5daab0c8ee5978b1cdda12c",
+  "binary": "D:/project/jiazhua/firmware_0x2b/build/firmware/output/demo.bin",
+  "binary_size": 110168,
+  "binary_sha256": "5c484d190a6878a1bdba29846d30bee478f6caaadf57a9d4ed0630bfd96e7cbf",
+  "binary_load_address": 0,
+  "verification_requirement": "Match both local artifact hashes and the full running ILM image at address 0 before using any RAM layout address.",
+  "enums": {
+    "gw_motor_state_t": {
+      "0": "GW_MOTOR_IDLE",
+      "1": "GW_MOTOR_ACTIVE",
+      "2": "GW_MOTOR_STOPPING",
+      "3": "GW_MOTOR_FAULT"
+    },
+    "tx_kind_t": {
+      "0": "TX_NONE",
+      "1": "TX_IDENTITY",
+      "2": "TX_PARAMETER",
+      "3": "TX_STATUS",
+      "4": "TX_MOTION",
+      "5": "TX_DISABLE",
+      "6": "TX_CLEAR"
+    }
+  },
+  "structures": {
+    "gw_frame_t": {
+      "size": 80,
+      "fields": {
+        "id": {
+          "offset": 0,
+          "size": 4,
+          "type": "u32"
+        },
+        "len": {
+          "offset": 4,
+          "size": 1,
+          "type": "u8"
+        },
+        "extended": {
+          "offset": 5,
+          "size": 1,
+          "type": "bool"
+        },
+        "fd": {
+          "offset": 6,
+          "size": 1,
+          "type": "bool"
+        },
+        "brs": {
+          "offset": 7,
+          "size": 1,
+          "type": "bool"
+        },
+        "data": {
+          "offset": 8,
+          "size": 64,
+          "type": "u8[64]"
+        },
+        "time_us": {
+          "offset": 72,
+          "size": 8,
+          "type": "u64"
+        }
+      }
+    },
+    "gw_hemm_identity_t": {
+      "size": 40,
+      "fields": {
+        "rx_us": {
+          "offset": 0,
+          "size": 8,
+          "type": "u64"
+        },
+        "application_version": {
+          "offset": 8,
+          "size": 4,
+          "type": "u32"
+        },
+        "boot_version": {
+          "offset": 12,
+          "size": 4,
+          "type": "u32"
+        },
+        "board_id": {
+          "offset": 16,
+          "size": 4,
+          "type": "u32"
+        },
+        "region": {
+          "offset": 20,
+          "size": 1,
+          "type": "u8"
+        },
+        "application_valid": {
+          "offset": 21,
+          "size": 1,
+          "type": "u8"
+        },
+        "uid": {
+          "offset": 22,
+          "size": 12,
+          "type": "u8[12]"
+        },
+        "node": {
+          "offset": 34,
+          "size": 1,
+          "type": "u8"
+        },
+        "valid": {
+          "offset": 35,
+          "size": 1,
+          "type": "bool"
+        }
+      }
+    },
+    "gw_hemm_status_t": {
+      "size": 40,
+      "fields": {
+        "rx_us": {
+          "offset": 0,
+          "size": 8,
+          "type": "u64"
+        },
+        "session": {
+          "offset": 8,
+          "size": 4,
+          "type": "u32"
+        },
+        "seq": {
+          "offset": 12,
+          "size": 2,
+          "type": "u16"
+        },
+        "alarms": {
+          "offset": 14,
+          "size": 2,
+          "type": "u16"
+        },
+        "position_millirad": {
+          "offset": 16,
+          "size": 4,
+          "type": "i32"
+        },
+        "velocity_centirad_s": {
+          "offset": 20,
+          "size": 2,
+          "type": "i16"
+        },
+        "torque_millnm": {
+          "offset": 22,
+          "size": 2,
+          "type": "i16"
+        },
+        "temperature_decic": {
+          "offset": 24,
+          "size": 2,
+          "type": "i16"
+        },
+        "mode": {
+          "offset": 26,
+          "size": 1,
+          "type": "u8"
+        },
+        "rec": {
+          "offset": 27,
+          "size": 1,
+          "type": "u8"
+        },
+        "tec": {
+          "offset": 28,
+          "size": 1,
+          "type": "u8"
+        },
+        "result": {
+          "offset": 29,
+          "size": 1,
+          "type": "u8"
+        },
+        "measured_iq": {
+          "offset": 32,
+          "size": 4,
+          "type": "f32"
+        },
+        "valid": {
+          "offset": 36,
+          "size": 1,
+          "type": "bool"
+        },
+        "from_motion": {
+          "offset": 37,
+          "size": 1,
+          "type": "bool"
+        },
+        "has_iq": {
+          "offset": 38,
+          "size": 1,
+          "type": "bool"
+        }
+      }
+    },
+    "target_t": {
+      "size": 28,
+      "fields": {
+        "base": {
+          "offset": 0,
+          "size": 2,
+          "type": "u16"
+        },
+        "seq": {
+          "offset": 2,
+          "size": 2,
+          "type": "u16"
+        },
+        "value": {
+          "offset": 4,
+          "size": 20,
+          "type": "f32[5]"
+        },
+        "valid": {
+          "offset": 24,
+          "size": 1,
+          "type": "bool"
+        }
+      }
+    },
+    "submitted_t": {
+      "size": 24,
+      "fields": {
+        "base": {
+          "offset": 0,
+          "size": 2,
+          "type": "u16"
+        },
+        "seq": {
+          "offset": 2,
+          "size": 2,
+          "type": "u16"
+        },
+        "submitted_us": {
+          "offset": 8,
+          "size": 8,
+          "type": "u64"
+        },
+        "q": {
+          "offset": 16,
+          "size": 4,
+          "type": "f32"
+        },
+        "valid": {
+          "offset": 20,
+          "size": 1,
+          "type": "bool"
+        },
+        "saturated": {
+          "offset": 21,
+          "size": 1,
+          "type": "bool"
+        }
+      }
+    },
+    "gw_motor_snapshot_t": {
+      "size": 64,
+      "fields": {
+        "sample_us": {
+          "offset": 0,
+          "size": 8,
+          "type": "u64"
+        },
+        "command_submit_us": {
+          "offset": 8,
+          "size": 8,
+          "type": "u64"
+        },
+        "command_base": {
+          "offset": 16,
+          "size": 2,
+          "type": "u16"
+        },
+        "cmd_seq": {
+          "offset": 18,
+          "size": 2,
+          "type": "u16"
+        },
+        "valid_mask": {
+          "offset": 20,
+          "size": 2,
+          "type": "u16"
+        },
+        "axis_fault_mask": {
+          "offset": 24,
+          "size": 4,
+          "type": "u32"
+        },
+        "control_mode": {
+          "offset": 28,
+          "size": 1,
+          "type": "u8"
+        },
+        "state": {
+          "offset": 29,
+          "size": 1,
+          "type": "u8"
+        },
+        "flags": {
+          "offset": 30,
+          "size": 1,
+          "type": "u8"
+        },
+        "axis_status": {
+          "offset": 31,
+          "size": 1,
+          "type": "u8"
+        },
+        "values": {
+          "offset": 32,
+          "size": 32,
+          "type": "f32[8]"
+        }
+      }
+    },
+    "error_t": {
+      "size": 4,
+      "fields": {
+        "reason": {
+          "offset": 0,
+          "size": 2,
+          "type": "u16"
+        },
+        "seq": {
+          "offset": 2,
+          "size": 2,
+          "type": "u16"
+        }
+      }
+    },
+    "motor_state": {
+      "size": 608,
+      "fields": {
+        "node": {
+          "offset": 0,
+          "size": 1,
+          "type": "u8"
+        },
+        "parameter_index": {
+          "offset": 1,
+          "size": 1,
+          "type": "u8"
+        },
+        "state": {
+          "offset": 4,
+          "size": 4,
+          "type": "u32"
+        },
+        "healthy": {
+          "offset": 8,
+          "size": 1,
+          "type": "bool"
+        },
+        "inhibited": {
+          "offset": 9,
+          "size": 1,
+          "type": "bool"
+        },
+        "stop_requested": {
+          "offset": 10,
+          "size": 1,
+          "type": "bool"
+        },
+        "cancel": {
+          "offset": 11,
+          "size": 1,
+          "type": "bool"
+        },
+        "submitted": {
+          "offset": 12,
+          "size": 1,
+          "type": "bool"
+        },
+        "completed": {
+          "offset": 13,
+          "size": 1,
+          "type": "bool"
+        },
+        "early_valid": {
+          "offset": 14,
+          "size": 1,
+          "type": "bool"
+        },
+        "clear_requested": {
+          "offset": 15,
+          "size": 1,
+          "type": "bool"
+        },
+        "clear_verify": {
+          "offset": 16,
+          "size": 1,
+          "type": "bool"
+        },
+        "action_ready": {
+          "offset": 17,
+          "size": 1,
+          "type": "bool"
+        },
+        "soft_enable": {
+          "offset": 18,
+          "size": 1,
+          "type": "bool"
+        },
+        "action_status": {
+          "offset": 20,
+          "size": 4,
+          "type": "i32"
+        },
+        "faults": {
+          "offset": 24,
+          "size": 4,
+          "type": "u32"
+        },
+        "action_faults": {
+          "offset": 28,
+          "size": 4,
+          "type": "u32"
+        },
+        "control_mhz": {
+          "offset": 32,
+          "size": 4,
+          "type": "u32"
+        },
+        "feedback_mhz": {
+          "offset": 36,
+          "size": 4,
+          "type": "u32"
+        },
+        "next_control": {
+          "offset": 40,
+          "size": 8,
+          "type": "u64"
+        },
+        "next_poll": {
+          "offset": 48,
+          "size": 8,
+          "type": "u64"
+        },
+        "tx_deadline": {
+          "offset": 56,
+          "size": 8,
+          "type": "u64"
+        },
+        "tx_complete_us": {
+          "offset": 64,
+          "size": 8,
+          "type": "u64"
+        },
+        "stop_deadline": {
+          "offset": 72,
+          "size": 8,
+          "type": "u64"
+        },
+        "reference": {
+          "offset": 80,
+          "size": 4,
+          "type": "f32"
+        },
+        "zero": {
+          "offset": 84,
+          "size": 4,
+          "type": "f32"
+        },
+        "soft_min": {
+          "offset": 88,
+          "size": 4,
+          "type": "f32"
+        },
+        "soft_max": {
+          "offset": 92,
+          "size": 4,
+          "type": "f32"
+        },
+        "max_speed": {
+          "offset": 96,
+          "size": 4,
+          "type": "f32"
+        },
+        "max_velocity": {
+          "offset": 100,
+          "size": 4,
+          "type": "f32"
+        },
+        "max_acceleration": {
+          "offset": 104,
+          "size": 4,
+          "type": "f32"
+        },
+        "kind": {
+          "offset": 108,
+          "size": 4,
+          "type": "u32"
+        },
+        "tx_function": {
+          "offset": 112,
+          "size": 2,
+          "type": "u16"
+        },
+        "tx": {
+          "offset": 120,
+          "size": 80,
+          "type": "gw_frame_t"
+        },
+        "early": {
+          "offset": 200,
+          "size": 80,
+          "type": "gw_frame_t"
+        },
+        "target": {
+          "offset": 280,
+          "size": 28,
+          "type": "target_t"
+        },
+        "prepared": {
+          "offset": 308,
+          "size": 28,
+          "type": "target_t"
+        },
+        "accepted": {
+          "offset": 336,
+          "size": 28,
+          "type": "target_t"
+        },
+        "record": {
+          "offset": 368,
+          "size": 24,
+          "type": "submitted_t"
+        },
+        "previous": {
+          "offset": 392,
+          "size": 24,
+          "type": "submitted_t"
+        },
+        "prepared_saturated": {
+          "offset": 416,
+          "size": 1,
+          "type": "bool"
+        },
+        "identity": {
+          "offset": 424,
+          "size": 40,
+          "type": "gw_hemm_identity_t"
+        },
+        "latest": {
+          "offset": 464,
+          "size": 40,
+          "type": "gw_hemm_status_t"
+        },
+        "snapshot": {
+          "offset": 504,
+          "size": 64,
+          "type": "gw_motor_snapshot_t"
+        },
+        "errors": {
+          "offset": 568,
+          "size": 32,
+          "type": "error_t[8]"
+        },
+        "error_head": {
+          "offset": 600,
+          "size": 4,
+          "type": "u32"
+        },
+        "error_count": {
+          "offset": 604,
+          "size": 4,
+          "type": "u32"
+        }
+      }
+    },
+    "gw_config_t": {
+      "size": 196,
+      "fields": {
+        "node": {
+          "offset": 0,
+          "size": 1,
+          "type": "u8"
+        },
+        "motor_node": {
+          "offset": 1,
+          "size": 1,
+          "type": "u8"
+        },
+        "revision": {
+          "offset": 4,
+          "size": 4,
+          "type": "u32"
+        },
+        "boot_id": {
+          "offset": 8,
+          "size": 4,
+          "type": "u32"
+        },
+        "rate_millihz": {
+          "offset": 12,
+          "size": 40,
+          "type": "u32[10]"
+        },
+        "stale_us": {
+          "offset": 52,
+          "size": 40,
+          "type": "u32[10]"
+        },
+        "residence_us": {
+          "offset": 92,
+          "size": 40,
+          "type": "u32[10]"
+        },
+        "output_mask": {
+          "offset": 132,
+          "size": 4,
+          "type": "u32"
+        },
+        "motor_control_mhz": {
+          "offset": 136,
+          "size": 4,
+          "type": "u32"
+        },
+        "motor_feedback_mhz": {
+          "offset": 140,
+          "size": 4,
+          "type": "u32"
+        },
+        "pending_node": {
+          "offset": 144,
+          "size": 1,
+          "type": "u8"
+        },
+        "soft_enabled": {
+          "offset": 145,
+          "size": 1,
+          "type": "u8"
+        },
+        "sn": {
+          "offset": 146,
+          "size": 16,
+          "type": "u8[16]"
+        },
+        "pending_sn": {
+          "offset": 162,
+          "size": 16,
+          "type": "u8[16]"
+        },
+        "soft_min": {
+          "offset": 180,
+          "size": 4,
+          "type": "f32"
+        },
+        "soft_max": {
+          "offset": 184,
+          "size": 4,
+          "type": "f32"
+        },
+        "max_speed": {
+          "offset": 188,
+          "size": 4,
+          "type": "f32"
+        },
+        "zero_offset": {
+          "offset": 192,
+          "size": 4,
+          "type": "f32"
+        }
+      }
+    }
+  },
+  "variables": {
+    "m": {
+      "address": 547248,
+      "size": 608,
+      "type": "motor_state",
+      "fields": {
+        "node": {
+          "offset": 0,
+          "size": 1,
+          "type": "u8",
+          "address": 547248
+        },
+        "parameter_index": {
+          "offset": 1,
+          "size": 1,
+          "type": "u8",
+          "address": 547249
+        },
+        "state": {
+          "offset": 4,
+          "size": 4,
+          "type": "u32",
+          "address": 547252
+        },
+        "healthy": {
+          "offset": 8,
+          "size": 1,
+          "type": "bool",
+          "address": 547256
+        },
+        "inhibited": {
+          "offset": 9,
+          "size": 1,
+          "type": "bool",
+          "address": 547257
+        },
+        "stop_requested": {
+          "offset": 10,
+          "size": 1,
+          "type": "bool",
+          "address": 547258
+        },
+        "cancel": {
+          "offset": 11,
+          "size": 1,
+          "type": "bool",
+          "address": 547259
+        },
+        "submitted": {
+          "offset": 12,
+          "size": 1,
+          "type": "bool",
+          "address": 547260
+        },
+        "completed": {
+          "offset": 13,
+          "size": 1,
+          "type": "bool",
+          "address": 547261
+        },
+        "early_valid": {
+          "offset": 14,
+          "size": 1,
+          "type": "bool",
+          "address": 547262
+        },
+        "clear_requested": {
+          "offset": 15,
+          "size": 1,
+          "type": "bool",
+          "address": 547263
+        },
+        "clear_verify": {
+          "offset": 16,
+          "size": 1,
+          "type": "bool",
+          "address": 547264
+        },
+        "action_ready": {
+          "offset": 17,
+          "size": 1,
+          "type": "bool",
+          "address": 547265
+        },
+        "soft_enable": {
+          "offset": 18,
+          "size": 1,
+          "type": "bool",
+          "address": 547266
+        },
+        "action_status": {
+          "offset": 20,
+          "size": 4,
+          "type": "i32",
+          "address": 547268
+        },
+        "faults": {
+          "offset": 24,
+          "size": 4,
+          "type": "u32",
+          "address": 547272
+        },
+        "action_faults": {
+          "offset": 28,
+          "size": 4,
+          "type": "u32",
+          "address": 547276
+        },
+        "control_mhz": {
+          "offset": 32,
+          "size": 4,
+          "type": "u32",
+          "address": 547280
+        },
+        "feedback_mhz": {
+          "offset": 36,
+          "size": 4,
+          "type": "u32",
+          "address": 547284
+        },
+        "next_control": {
+          "offset": 40,
+          "size": 8,
+          "type": "u64",
+          "address": 547288
+        },
+        "next_poll": {
+          "offset": 48,
+          "size": 8,
+          "type": "u64",
+          "address": 547296
+        },
+        "tx_deadline": {
+          "offset": 56,
+          "size": 8,
+          "type": "u64",
+          "address": 547304
+        },
+        "tx_complete_us": {
+          "offset": 64,
+          "size": 8,
+          "type": "u64",
+          "address": 547312
+        },
+        "stop_deadline": {
+          "offset": 72,
+          "size": 8,
+          "type": "u64",
+          "address": 547320
+        },
+        "reference": {
+          "offset": 80,
+          "size": 4,
+          "type": "f32",
+          "address": 547328
+        },
+        "zero": {
+          "offset": 84,
+          "size": 4,
+          "type": "f32",
+          "address": 547332
+        },
+        "soft_min": {
+          "offset": 88,
+          "size": 4,
+          "type": "f32",
+          "address": 547336
+        },
+        "soft_max": {
+          "offset": 92,
+          "size": 4,
+          "type": "f32",
+          "address": 547340
+        },
+        "max_speed": {
+          "offset": 96,
+          "size": 4,
+          "type": "f32",
+          "address": 547344
+        },
+        "max_velocity": {
+          "offset": 100,
+          "size": 4,
+          "type": "f32",
+          "address": 547348
+        },
+        "max_acceleration": {
+          "offset": 104,
+          "size": 4,
+          "type": "f32",
+          "address": 547352
+        },
+        "kind": {
+          "offset": 108,
+          "size": 4,
+          "type": "u32",
+          "address": 547356
+        },
+        "tx_function": {
+          "offset": 112,
+          "size": 2,
+          "type": "u16",
+          "address": 547360
+        },
+        "tx": {
+          "offset": 120,
+          "size": 80,
+          "type": "gw_frame_t",
+          "address": 547368
+        },
+        "tx.id": {
+          "offset": 120,
+          "size": 4,
+          "type": "u32",
+          "address": 547368
+        },
+        "tx.len": {
+          "offset": 124,
+          "size": 1,
+          "type": "u8",
+          "address": 547372
+        },
+        "tx.extended": {
+          "offset": 125,
+          "size": 1,
+          "type": "bool",
+          "address": 547373
+        },
+        "tx.fd": {
+          "offset": 126,
+          "size": 1,
+          "type": "bool",
+          "address": 547374
+        },
+        "tx.brs": {
+          "offset": 127,
+          "size": 1,
+          "type": "bool",
+          "address": 547375
+        },
+        "tx.data": {
+          "offset": 128,
+          "size": 64,
+          "type": "u8[64]",
+          "address": 547376
+        },
+        "tx.time_us": {
+          "offset": 192,
+          "size": 8,
+          "type": "u64",
+          "address": 547440
+        },
+        "early": {
+          "offset": 200,
+          "size": 80,
+          "type": "gw_frame_t",
+          "address": 547448
+        },
+        "early.id": {
+          "offset": 200,
+          "size": 4,
+          "type": "u32",
+          "address": 547448
+        },
+        "early.len": {
+          "offset": 204,
+          "size": 1,
+          "type": "u8",
+          "address": 547452
+        },
+        "early.extended": {
+          "offset": 205,
+          "size": 1,
+          "type": "bool",
+          "address": 547453
+        },
+        "early.fd": {
+          "offset": 206,
+          "size": 1,
+          "type": "bool",
+          "address": 547454
+        },
+        "early.brs": {
+          "offset": 207,
+          "size": 1,
+          "type": "bool",
+          "address": 547455
+        },
+        "early.data": {
+          "offset": 208,
+          "size": 64,
+          "type": "u8[64]",
+          "address": 547456
+        },
+        "early.time_us": {
+          "offset": 272,
+          "size": 8,
+          "type": "u64",
+          "address": 547520
+        },
+        "target": {
+          "offset": 280,
+          "size": 28,
+          "type": "target_t",
+          "address": 547528
+        },
+        "target.base": {
+          "offset": 280,
+          "size": 2,
+          "type": "u16",
+          "address": 547528
+        },
+        "target.seq": {
+          "offset": 282,
+          "size": 2,
+          "type": "u16",
+          "address": 547530
+        },
+        "target.value": {
+          "offset": 284,
+          "size": 20,
+          "type": "f32[5]",
+          "address": 547532
+        },
+        "target.valid": {
+          "offset": 304,
+          "size": 1,
+          "type": "bool",
+          "address": 547552
+        },
+        "prepared": {
+          "offset": 308,
+          "size": 28,
+          "type": "target_t",
+          "address": 547556
+        },
+        "prepared.base": {
+          "offset": 308,
+          "size": 2,
+          "type": "u16",
+          "address": 547556
+        },
+        "prepared.seq": {
+          "offset": 310,
+          "size": 2,
+          "type": "u16",
+          "address": 547558
+        },
+        "prepared.value": {
+          "offset": 312,
+          "size": 20,
+          "type": "f32[5]",
+          "address": 547560
+        },
+        "prepared.valid": {
+          "offset": 332,
+          "size": 1,
+          "type": "bool",
+          "address": 547580
+        },
+        "accepted": {
+          "offset": 336,
+          "size": 28,
+          "type": "target_t",
+          "address": 547584
+        },
+        "accepted.base": {
+          "offset": 336,
+          "size": 2,
+          "type": "u16",
+          "address": 547584
+        },
+        "accepted.seq": {
+          "offset": 338,
+          "size": 2,
+          "type": "u16",
+          "address": 547586
+        },
+        "accepted.value": {
+          "offset": 340,
+          "size": 20,
+          "type": "f32[5]",
+          "address": 547588
+        },
+        "accepted.valid": {
+          "offset": 360,
+          "size": 1,
+          "type": "bool",
+          "address": 547608
+        },
+        "record": {
+          "offset": 368,
+          "size": 24,
+          "type": "submitted_t",
+          "address": 547616
+        },
+        "record.base": {
+          "offset": 368,
+          "size": 2,
+          "type": "u16",
+          "address": 547616
+        },
+        "record.seq": {
+          "offset": 370,
+          "size": 2,
+          "type": "u16",
+          "address": 547618
+        },
+        "record.submitted_us": {
+          "offset": 376,
+          "size": 8,
+          "type": "u64",
+          "address": 547624
+        },
+        "record.q": {
+          "offset": 384,
+          "size": 4,
+          "type": "f32",
+          "address": 547632
+        },
+        "record.valid": {
+          "offset": 388,
+          "size": 1,
+          "type": "bool",
+          "address": 547636
+        },
+        "record.saturated": {
+          "offset": 389,
+          "size": 1,
+          "type": "bool",
+          "address": 547637
+        },
+        "previous": {
+          "offset": 392,
+          "size": 24,
+          "type": "submitted_t",
+          "address": 547640
+        },
+        "previous.base": {
+          "offset": 392,
+          "size": 2,
+          "type": "u16",
+          "address": 547640
+        },
+        "previous.seq": {
+          "offset": 394,
+          "size": 2,
+          "type": "u16",
+          "address": 547642
+        },
+        "previous.submitted_us": {
+          "offset": 400,
+          "size": 8,
+          "type": "u64",
+          "address": 547648
+        },
+        "previous.q": {
+          "offset": 408,
+          "size": 4,
+          "type": "f32",
+          "address": 547656
+        },
+        "previous.valid": {
+          "offset": 412,
+          "size": 1,
+          "type": "bool",
+          "address": 547660
+        },
+        "previous.saturated": {
+          "offset": 413,
+          "size": 1,
+          "type": "bool",
+          "address": 547661
+        },
+        "prepared_saturated": {
+          "offset": 416,
+          "size": 1,
+          "type": "bool",
+          "address": 547664
+        },
+        "identity": {
+          "offset": 424,
+          "size": 40,
+          "type": "gw_hemm_identity_t",
+          "address": 547672
+        },
+        "identity.rx_us": {
+          "offset": 424,
+          "size": 8,
+          "type": "u64",
+          "address": 547672
+        },
+        "identity.application_version": {
+          "offset": 432,
+          "size": 4,
+          "type": "u32",
+          "address": 547680
+        },
+        "identity.boot_version": {
+          "offset": 436,
+          "size": 4,
+          "type": "u32",
+          "address": 547684
+        },
+        "identity.board_id": {
+          "offset": 440,
+          "size": 4,
+          "type": "u32",
+          "address": 547688
+        },
+        "identity.region": {
+          "offset": 444,
+          "size": 1,
+          "type": "u8",
+          "address": 547692
+        },
+        "identity.application_valid": {
+          "offset": 445,
+          "size": 1,
+          "type": "u8",
+          "address": 547693
+        },
+        "identity.uid": {
+          "offset": 446,
+          "size": 12,
+          "type": "u8[12]",
+          "address": 547694
+        },
+        "identity.node": {
+          "offset": 458,
+          "size": 1,
+          "type": "u8",
+          "address": 547706
+        },
+        "identity.valid": {
+          "offset": 459,
+          "size": 1,
+          "type": "bool",
+          "address": 547707
+        },
+        "latest": {
+          "offset": 464,
+          "size": 40,
+          "type": "gw_hemm_status_t",
+          "address": 547712
+        },
+        "latest.rx_us": {
+          "offset": 464,
+          "size": 8,
+          "type": "u64",
+          "address": 547712
+        },
+        "latest.session": {
+          "offset": 472,
+          "size": 4,
+          "type": "u32",
+          "address": 547720
+        },
+        "latest.seq": {
+          "offset": 476,
+          "size": 2,
+          "type": "u16",
+          "address": 547724
+        },
+        "latest.alarms": {
+          "offset": 478,
+          "size": 2,
+          "type": "u16",
+          "address": 547726
+        },
+        "latest.position_millirad": {
+          "offset": 480,
+          "size": 4,
+          "type": "i32",
+          "address": 547728
+        },
+        "latest.velocity_centirad_s": {
+          "offset": 484,
+          "size": 2,
+          "type": "i16",
+          "address": 547732
+        },
+        "latest.torque_millnm": {
+          "offset": 486,
+          "size": 2,
+          "type": "i16",
+          "address": 547734
+        },
+        "latest.temperature_decic": {
+          "offset": 488,
+          "size": 2,
+          "type": "i16",
+          "address": 547736
+        },
+        "latest.mode": {
+          "offset": 490,
+          "size": 1,
+          "type": "u8",
+          "address": 547738
+        },
+        "latest.rec": {
+          "offset": 491,
+          "size": 1,
+          "type": "u8",
+          "address": 547739
+        },
+        "latest.tec": {
+          "offset": 492,
+          "size": 1,
+          "type": "u8",
+          "address": 547740
+        },
+        "latest.result": {
+          "offset": 493,
+          "size": 1,
+          "type": "u8",
+          "address": 547741
+        },
+        "latest.measured_iq": {
+          "offset": 496,
+          "size": 4,
+          "type": "f32",
+          "address": 547744
+        },
+        "latest.valid": {
+          "offset": 500,
+          "size": 1,
+          "type": "bool",
+          "address": 547748
+        },
+        "latest.from_motion": {
+          "offset": 501,
+          "size": 1,
+          "type": "bool",
+          "address": 547749
+        },
+        "latest.has_iq": {
+          "offset": 502,
+          "size": 1,
+          "type": "bool",
+          "address": 547750
+        },
+        "snapshot": {
+          "offset": 504,
+          "size": 64,
+          "type": "gw_motor_snapshot_t",
+          "address": 547752
+        },
+        "snapshot.sample_us": {
+          "offset": 504,
+          "size": 8,
+          "type": "u64",
+          "address": 547752
+        },
+        "snapshot.command_submit_us": {
+          "offset": 512,
+          "size": 8,
+          "type": "u64",
+          "address": 547760
+        },
+        "snapshot.command_base": {
+          "offset": 520,
+          "size": 2,
+          "type": "u16",
+          "address": 547768
+        },
+        "snapshot.cmd_seq": {
+          "offset": 522,
+          "size": 2,
+          "type": "u16",
+          "address": 547770
+        },
+        "snapshot.valid_mask": {
+          "offset": 524,
+          "size": 2,
+          "type": "u16",
+          "address": 547772
+        },
+        "snapshot.axis_fault_mask": {
+          "offset": 528,
+          "size": 4,
+          "type": "u32",
+          "address": 547776
+        },
+        "snapshot.control_mode": {
+          "offset": 532,
+          "size": 1,
+          "type": "u8",
+          "address": 547780
+        },
+        "snapshot.state": {
+          "offset": 533,
+          "size": 1,
+          "type": "u8",
+          "address": 547781
+        },
+        "snapshot.flags": {
+          "offset": 534,
+          "size": 1,
+          "type": "u8",
+          "address": 547782
+        },
+        "snapshot.axis_status": {
+          "offset": 535,
+          "size": 1,
+          "type": "u8",
+          "address": 547783
+        },
+        "snapshot.values": {
+          "offset": 536,
+          "size": 32,
+          "type": "f32[8]",
+          "address": 547784
+        },
+        "errors": {
+          "offset": 568,
+          "size": 32,
+          "type": "error_t[8]",
+          "address": 547816
+        },
+        "error_head": {
+          "offset": 600,
+          "size": 4,
+          "type": "u32",
+          "address": 547848
+        },
+        "error_count": {
+          "offset": 604,
+          "size": 4,
+          "type": "u32",
+          "address": 547852
+        }
+      }
+    },
+    "gw_config": {
+      "address": 527680,
+      "size": 196,
+      "type": "gw_config_t",
+      "fields": {
+        "node": {
+          "offset": 0,
+          "size": 1,
+          "type": "u8",
+          "address": 527680
+        },
+        "motor_node": {
+          "offset": 1,
+          "size": 1,
+          "type": "u8",
+          "address": 527681
+        },
+        "revision": {
+          "offset": 4,
+          "size": 4,
+          "type": "u32",
+          "address": 527684
+        },
+        "boot_id": {
+          "offset": 8,
+          "size": 4,
+          "type": "u32",
+          "address": 527688
+        },
+        "rate_millihz": {
+          "offset": 12,
+          "size": 40,
+          "type": "u32[10]",
+          "address": 527692
+        },
+        "stale_us": {
+          "offset": 52,
+          "size": 40,
+          "type": "u32[10]",
+          "address": 527732
+        },
+        "residence_us": {
+          "offset": 92,
+          "size": 40,
+          "type": "u32[10]",
+          "address": 527772
+        },
+        "output_mask": {
+          "offset": 132,
+          "size": 4,
+          "type": "u32",
+          "address": 527812
+        },
+        "motor_control_mhz": {
+          "offset": 136,
+          "size": 4,
+          "type": "u32",
+          "address": 527816
+        },
+        "motor_feedback_mhz": {
+          "offset": 140,
+          "size": 4,
+          "type": "u32",
+          "address": 527820
+        },
+        "pending_node": {
+          "offset": 144,
+          "size": 1,
+          "type": "u8",
+          "address": 527824
+        },
+        "soft_enabled": {
+          "offset": 145,
+          "size": 1,
+          "type": "u8",
+          "address": 527825
+        },
+        "sn": {
+          "offset": 146,
+          "size": 16,
+          "type": "u8[16]",
+          "address": 527826
+        },
+        "pending_sn": {
+          "offset": 162,
+          "size": 16,
+          "type": "u8[16]",
+          "address": 527842
+        },
+        "soft_min": {
+          "offset": 180,
+          "size": 4,
+          "type": "f32",
+          "address": 527860
+        },
+        "soft_max": {
+          "offset": 184,
+          "size": 4,
+          "type": "f32",
+          "address": 527864
+        },
+        "max_speed": {
+          "offset": 188,
+          "size": 4,
+          "type": "f32",
+          "address": 527868
+        },
+        "zero_offset": {
+          "offset": 192,
+          "size": 4,
+          "type": "f32",
+          "address": 527872
+        }
+      }
+    },
+    "rx_queue": {
+      "address": 551864,
+      "size": 5120,
+      "type": "gw_frame_t[2][32]",
+      "bus_count": 2,
+      "depth": 32,
+      "frame_size": 80,
+      "bus_stride": 2560
+    },
+    "rx_queue_can1": {
+      "address": 554424,
+      "size": 2560,
+      "type": "gw_frame_t[32]",
+      "depth": 32,
+      "frame_size": 80
+    },
+    "rx_head": {
+      "address": 600404,
+      "size": 8,
+      "type": "u32[2]"
+    },
+    "rx_tail": {
+      "address": 600396,
+      "size": 8,
+      "type": "u32[2]"
+    }
+  },
+  "notes": [
+    "m.submitted is the pending native TX-submission flag; there is no member named tx_submitted.",
+    "control_mhz and feedback_mhz are milli-Hz despite the field abbreviation, e.g. 200000 means 200 Hz.",
+    "m.identity.valid absolute address 0x85b7b; m.target.valid 0x85ae0; m.latest.mode 0x85b9a.",
+    "Identity decoding accepts FD extended BRS=0 reply ID (0x2e0<<8)|node, length 32/48/64, data[0]=27.",
+    "The retained decoded identity is not a retained complete raw frame; inspect actual IDs and lengths in m.early/rx_queue.",
+    "This JSON contains layout and image-verification metadata only, not observed live device values."
+  ]
+}

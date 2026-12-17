@@ -1,0 +1,106 @@
+{
+  "time": "2026-12-15T15:54:58.968468+08:00",
+  "flash_written": false,
+  "reset": false,
+  "parameter_written": false,
+  "request": {
+    "id": "0x0001A001",
+    "length": 8,
+    "extended": true,
+    "fd": true,
+    "brs": false,
+    "data": "02 08 01 00 00 00 00 00"
+  },
+  "method": "Idle CAN1 TX slot via J-Link; coherent firmware RX queue capture",
+  "errors": [],
+  "image_match": true,
+  "binary_sha256": "0d59760c9adc3e5576ab3f3783f428972edd9ad28695134dfbcdde2631767523",
+  "before": {
+    "target_valid": 0,
+    "mode": 0,
+    "stop_requested": 0,
+    "cancel": 0,
+    "submitted": 0,
+    "inhibited": 1,
+    "clear_requested": 0,
+    "clear_verify": 0,
+    "latest_valid": 1,
+    "velocity": 0,
+    "faults": 0,
+    "kind": 0
+  },
+  "can_registers": {
+    "txbc": 67264,
+    "txesc": 7,
+    "cccr": 768,
+    "psr": 9992
+  },
+  "tx_slot": 4027082432,
+  "saved_slot": [
+    1073815553,
+    2621440,
+    0,
+    0,
+    0,
+    16256,
+    16384,
+    16384,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "saved_poll": [
+    479979301,
+    0
+  ],
+  "tx_slot_verified": true,
+  "request_submitted": true,
+  "tx_status": {
+    "pending": 0,
+    "occurred": 1,
+    "cancelled": 0,
+    "psr": 9992
+  },
+  "response": {
+    "id": "0x0002A001",
+    "length": 8,
+    "extended": true,
+    "fd": true,
+    "brs": false,
+    "data": "07 08 01 00 00 00 3F 04",
+    "time_us": 480035528,
+    "coherent_double_read": true
+  },
+  "decoded": {
+    "parameter": "0x0108",
+    "name": "Low-speed dither",
+    "value": 0.5,
+    "units": "A",
+    "attribute": "0x04"
+  },
+  "tx_slot_restored": true,
+  "poll_restored": true,
+  "after": {
+    "target_valid": 0,
+    "mode": 0,
+    "stop_requested": 0,
+    "cancel": 0,
+    "submitted": 0,
+    "inhibited": 1,
+    "clear_requested": 0,
+    "clear_verify": 0,
+    "latest_valid": 1,
+    "velocity": 0,
+    "faults": 0,
+    "kind": 3
+  },
+  "stopped_after": true,
+  "faults_unchanged": true
+}

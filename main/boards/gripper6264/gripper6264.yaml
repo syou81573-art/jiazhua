@@ -1,0 +1,10 @@
+board:
+    # SDK 1.12.1 names its shared HPM6200 implementation HPM6280.
+    # RAM applications for CPU0; board peripherals are configured in src/.
+    soc: HPM6280
+    device: HPM6264IEP3
+    openocd-soc: hpm6280-single-core
+    openocd-probe: jlink
+    on-board-flash:
+      type: qspi-nor-flash
+      size: 4M

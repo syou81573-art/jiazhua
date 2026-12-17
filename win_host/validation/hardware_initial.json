@@ -1,0 +1,30 @@
+{
+  "boot_id": 0,
+  "caps": {},
+  "config": {},
+  "connected": false,
+  "counts": {},
+  "error": "通信操作失败：[WinError 5] 拒绝访问。: 'C:\\\\Users\\\\jiangwl\\\\AppData\\\\Local\\\\GripperStudio'",
+  "errors": [
+    "通信操作失败：[WinError 5] 拒绝访问。: 'C:\\\\Users\\\\jiangwl\\\\AppData\\\\Local\\\\GripperStudio'"
+  ],
+  "identity": {},
+  "last_action_id": 0,
+  "latest": {},
+  "log_dir": "",
+  "log_error": "",
+  "metadata_ready": false,
+  "node": 1,
+  "now_us": 206757531000,
+  "pending": "",
+  "queued": 0,
+  "rates": {},
+  "rebooting": false,
+  "recent_events": [],
+  "recent_frames": [],
+  "revision": 0,
+  "sn": {},
+  "stream_kind": "",
+  "streaming": false,
+  "tactile_drops": 0
+}

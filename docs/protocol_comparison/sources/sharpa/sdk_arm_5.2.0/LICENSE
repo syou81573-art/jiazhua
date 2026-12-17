@@ -1,0 +1,92 @@
+Copyright © 2025 Sharpa Group (“COMPANY”). All rights reserved.
+
+NOTICE: Except for third-party software identified in the accompanying NOTICE
+file, all information contained herein, including but not limited to the
+SharpaWave SDK and the intellectual and technical concepts contained therein
+are, and remain proprietary to COMPANY and may be covered by Singapore and/or
+foreign patents, patents in process, and pending patent applications, and are
+protected by trade secret, applicable copyright, patent, and other intellectual
+property laws. Dissemination of this information or reproduction of this
+material is strictly forbidden unless prior written permission is obtained from
+COMPANY. By downloading, installing, accessing, copying, or using SharpaWave
+SDK, you (“Licensee”) accept this License. If you do not accept it, do not use
+SharpaWave SDK.
+
+SharpaWave SDK includes third-party software identified in the accompanying
+NOTICE file. Such third-party software is licensed separately under its
+applicable third-party license. This License applies only to portions of
+SharpaWave SDK owned by COMPANY and does not restrict any rights granted under
+an applicable third-party license.
+
+Subject to Licensee’s continued compliance with this License, COMPANY grants
+Licensee a limited, non-exclusive, non-transferable, non-sublicensable license
+to use the SharpaWave SDK solely to develop and test applications that are
+specifically for use with Sharpa Wave for which the SharpaWave SDK is targeted
+(the “Permitted Purpose”), and solely through the documented APIs and in
+accordance with this License and the relevant documentation (the
+“Documentation”).
+
+Licensee may make copies of the SharpaWave SDK only to the extent expressly
+permitted under this License and reasonably necessary for the Permitted Purpose.
+Licensee shall retain and reproduce in full all COMPANY copyright notices,
+disclaimers, and other proprietary notices in all copies of the applications or
+software that the Licensee is permitted to make under this License.
+
+Unless otherwise permitted under this License, Licensee shall not, without
+COMPANY’s prior written consent:
+
+  - use the SharpaWave SDK for any purpose other than the Permitted Purpose or
+    otherwise not expressly permitted under this License;
+  - separate any component of the SharpaWave SDK for independent use or for any
+    other purpose;
+  - distribute, publish, transmit, make available, sublicense, rent, lease,
+    lend, upload to or host on any website or server, sell, redistribute, or
+    otherwise transfer the SharpaWave SDK, in whole or in part, to any third
+    party;
+  - modify, adapt, translate, or create derivative works of any proprietary
+    component of the SharpaWave SDK;
+  - remove or alter any copyright or proprietary notice.
+
+Notwithstanding the foregoing, Licensee may, for Permitted Purposes, configure
+the SharpaWave SDK through the configuration files, parameters, settings, and
+API configurations specified in the Documentation, and modify sample code that
+COMPANY expressly identifies as modifiable.
+
+Licensee may conduct secondary development of applications for use with Sharpa
+Wave using the documented APIs, subject to this License. Licensee may not, or
+may not enable others to, copy (except as expressly permitted under this
+License), decompile, reverse engineer, disassemble, attempt to derive the source
+code of, modify, decrypt, or create derivative works of the SharpaWave SDK, or
+any part thereof (except as and only to the extent any foregoing restriction is
+prohibited by applicable law, or to the extent as may be permitted by licensing
+terms governing use of open-sourced components or sample code included with the
+SharpaWave SDK).
+
+This license does not convey any ownership in or to the SharpaWave SDK, nor any
+rights by implication, estoppel, or otherwise, except as expressly set forth
+herein.
+
+Subject to the terms and conditions of this License, the COMPANY hereby grant to
+Licensee a limited, non-exclusive, non-transferable, non-sublicensable patent
+license under patent claims owned or controlled by COMPANY that are necessarily
+infringed by Licensee’s authorized use of the SharpaWave SDK in accordance with
+this License. This patent license is granted solely to the extent necessary for
+Licensee to exercise the rights expressly granted under this License, including
+the development and testing of applications for use with Sharpa Wave. If
+Licensee institutes any patent litigation against COMPANY or its affiliates,
+including any cross-claim or counterclaim, alleging that the SharpaWave SDK or
+any component thereof infringes any patent, then all patent licenses granted to
+Licensee under this License shall automatically terminate as of the date such
+litigation is filed.
+
+If a separate written agreement (including a master services agreement, license
+agreement, or other contract) is executed between COMPANY or its affiliates and
+Licensee with respect to the SharpaWave SDK, the terms of that agreement shall
+prevail in the event of any conflict with this License.
+
+THE SHARPAWAVE SDK IS PROVIDED ON AN “AS IS” BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, COMPANY SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, OR
+CONSEQUENTIAL DAMAGES ARISING FROM ITS USE. THIS LICENSE TERMINATES
+AUTOMATICALLY IF LICENSEE BREACHES ITS TERMS. UPON TERMINATION, LICENSEE MUST
+CEASE USING AND DELETE ALL COPIES OF SHARPAWAVE SDK.

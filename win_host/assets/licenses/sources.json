@@ -1,0 +1,72 @@
+[
+  {
+    "file": "Python-LICENSE.txt",
+    "source": "D:\\project\\Sensor\\LanDian_Can\\.python\\cpython-3.12.14-windows-x86_64-none\\LICENSE.txt",
+    "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a"
+  },
+  {
+    "file": "PyInstaller-COPYING.txt",
+    "source": "D:\\project\\jiazhua\\.venv\\Lib\\site-packages\\pyinstaller-6.22.3.dist-info\\licenses\\COPYING.txt",
+    "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+  },
+  {
+    "file": "PyInstaller-hooks-LICENSE.txt",
+    "source": "D:\\project\\jiazhua\\.venv\\Lib\\site-packages\\pyinstaller_hooks_contrib-2026.11.dist-info\\licenses\\LICENSE",
+    "sha256": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0"
+  },
+  {
+    "file": "pyserial-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/pyserial/pyserial/v3.5/LICENSE.txt",
+    "sha256": "f91cb9813de6a5b142b8f7f2dede630b5134160aedaeaf55f4d6a7e2593ca3f3"
+  },
+  {
+    "file": "LGPL-3.0-only.txt",
+    "source": "https://raw.githubusercontent.com/pyside/pyside-setup/6.12.1/LICENSES/LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "file": "GPL-3.0-only.txt",
+    "source": "https://raw.githubusercontent.com/pyside/pyside-setup/6.12.1/LICENSES/GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "file": "GPL-2.0-only.txt",
+    "source": "https://raw.githubusercontent.com/pyside/pyside-setup/6.12.1/LICENSES/GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "file": "PySide6-Essentials-METADATA.txt",
+    "source": "installed PySide6_Essentials 6.12.1 dist-info/METADATA",
+    "sha256": "c93da3e92b9604da59294b2eab6327a3acfdbd0ae40043d257b4f8cfb6bed539"
+  },
+  {
+    "file": "shiboken6-METADATA.txt",
+    "source": "installed shiboken6 6.12.1 dist-info/METADATA",
+    "sha256": "f4e2b8e6fb9570c4a382d32ccb659fb3bc8a6b85714e97e70acd1afa8a10955d"
+  },
+  {
+    "file": "pyserial-METADATA.txt",
+    "source": "installed pyserial 3.5 dist-info/METADATA",
+    "sha256": "c6fd07321ef59f4070f8869b38ad5d4a3e32d8ceee11584a58279cc578510a47"
+  },
+  {
+    "file": "pyinstaller-METADATA.txt",
+    "source": "installed pyinstaller 6.22.3 dist-info/METADATA",
+    "sha256": "e3796975c0ca5441202b8f18a00605bfeb4701fa30498fb0ce1d72063032215a"
+  },
+  {
+    "file": "pyinstaller-hooks-contrib-METADATA.txt",
+    "source": "installed pyinstaller-hooks-contrib 2026.11 dist-info/METADATA",
+    "sha256": "f6d7015af15f033807fad8a3b88c6e020ef377e510c468a6a5290cd789959933"
+  },
+  {
+    "file": "pyside6-essentials-6.12.1.spdx.json",
+    "source": "installed pyside6_essentials-6.12.1.dist-info/sboms/pyside6-essentials-6.12.1.spdx.json",
+    "sha256": "5a8a0eff18a0c7091fed643f435fdd2522261e2ef787e9f3088a456dcb7a1140"
+  },
+  {
+    "file": "shiboken6-6.12.1.spdx.json",
+    "source": "installed shiboken6-6.12.1.dist-info/sboms/shiboken6-6.12.1.spdx.json",
+    "sha256": "264d3da54f9f0ca9bba773e3f24432d445b0324e94bdd921afbd9e03e1d7d69e"
+  }
+]

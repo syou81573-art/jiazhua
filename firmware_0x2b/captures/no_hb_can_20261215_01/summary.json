@@ -1,0 +1,16 @@
+{
+  "counts": {},
+  "rates": {},
+  "last": {},
+  "errors": [],
+  "tactile_groups_dropped": 0,
+  "elapsed_s": 8.172000000020489,
+  "default_rates_hz": {
+    "IMU": 200,
+    "FT": 200,
+    "TACT1": 83.3,
+    "TACT2": 83.3,
+    "HEARTBEAT": 10
+  },
+  "note": "Rates are measured observations; no extra percentage or fixed-duration acceptance threshold."
+}

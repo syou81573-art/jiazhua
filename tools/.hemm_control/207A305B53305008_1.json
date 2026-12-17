@@ -1,0 +1,35 @@
+{
+  "token": "45e7a90b72e64a80b280f2ad63cc476c",
+  "pid": 42092,
+  "port": "COM6",
+  "node": 1,
+  "uid": "200011000C4B353438383630",
+  "expected_uid": null,
+  "adapter_serial": "207A305B53305008",
+  "mode": "position",
+  "phase": "stopped",
+  "stop_confirmed": true,
+  "updated": 1796884013.9182343,
+  "identity": {
+    "node": 1,
+    "uid": "200011000C4B353438383630",
+    "region": 0,
+    "app_valid": 1,
+    "app_version": "0x0102013E"
+  },
+  "feedback": {
+    "mode": 0,
+    "alarms": 0,
+    "position_rad": 0.0,
+    "position_deg": 0.0,
+    "velocity_rad_s": 0.0,
+    "rpm": 0.0,
+    "model_torque_Nm": -0.061,
+    "board_temperature_C": 39.6,
+    "can_rec": 0,
+    "can_tec": 0,
+    "measured_iq_A": -0.07958255708217621,
+    "tx_hz": 190.0191064207751,
+    "skipped_slots": 36
+  }
+}

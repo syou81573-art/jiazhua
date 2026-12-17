@@ -1,0 +1,26 @@
+{
+  "HDMA": {
+    "enabled_before": 0,
+    "idmisc_before": 0,
+    "resource": 0,
+    "group0": 553700352,
+    "group1": 0,
+    "clock_gated": true
+  },
+  "XDMA": {
+    "enabled_before": 0,
+    "idmisc_before": 0,
+    "resource": 0,
+    "group0": 553700352,
+    "group1": 0,
+    "clock_gated": true
+  },
+  "MCAN0": {
+    "cccr_before": 768,
+    "cccr_after": 769
+  },
+  "MCAN1": {
+    "cccr_before": 768,
+    "cccr_after": 769
+  }
+}

@@ -1,0 +1,2739 @@
+[
+  {
+    "url": "https://docs.wuji.tech/llms.txt",
+    "path": "official_docs_index.txt",
+    "version": "site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:29.0255266Z",
+    "bytes": 32329
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/specs.md",
+    "path": "hand2_v2.3/specs.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:29.1952464Z",
+    "bytes": 16021
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/interfaces.md",
+    "path": "hand2_v2.3/interfaces.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:29.2529347Z",
+    "bytes": 5017
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/ip-port.md",
+    "path": "hand2_v2.3/ip-port.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:29.5918384Z",
+    "bytes": 3955
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/joint-table.md",
+    "path": "hand2_v2.3/joint-table.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:29.8938068Z",
+    "bytes": 6279
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/mit-control.md",
+    "path": "hand2_v2.3/mit-control.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:30.2925541Z",
+    "bytes": 10486
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/enable-and-faults.md",
+    "path": "hand2_v2.3/enable-and-faults.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:30.7199989Z",
+    "bytes": 2978
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/fault-levels.md",
+    "path": "hand2_v2.3/fault-levels.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:31.0674391Z",
+    "bytes": 2420
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-reference.md",
+    "path": "hand2_v2.3/sdk-reference.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:32.1475148Z",
+    "bytes": 60101
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/version-compatibility.md",
+    "path": "hand2_v2.3/version-compatibility.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:32.2184515Z",
+    "bytes": 4451
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/best-practices.md",
+    "path": "hand2_v2.3/best-practices.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:32.3234086Z",
+    "bytes": 29059
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/set-origin.md",
+    "path": "hand2_v2.3/set-origin.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:33.1339677Z",
+    "bytes": 5754
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/position-mode.md",
+    "path": "hand2_v2.3/sdk-practice/position-mode.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:33.2223789Z",
+    "bytes": 4107
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/stream-rate.md",
+    "path": "hand2_v2.3/sdk-practice/stream-rate.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:33.5085552Z",
+    "bytes": 2984
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/sdk-practice/emergency-stop.md",
+    "path": "hand2_v2.3/sdk-practice/emergency-stop.md",
+    "version": "WUJI Hand 2 v2.3 Beta; site snapshot 2026-12-11",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:33.8182470Z",
+    "bytes": 2629
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/transport.md",
+    "path": "sdk_latest/transport.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:33.8614736Z",
+    "bytes": 2108
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/connection.md",
+    "path": "sdk_latest/connection.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:34.1890497Z",
+    "bytes": 5587
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/subscription.md",
+    "path": "sdk_latest/subscription.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:34.5188199Z",
+    "bytes": 6072
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2.md",
+    "path": "sdk_latest/api/wuji-hand-2.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:34.6449974Z",
+    "bytes": 69166
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/wuji-hand-2-types.md",
+    "path": "sdk_latest/api/wuji-hand-2-types.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:34.7501963Z",
+    "bytes": 34399
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/errors.md",
+    "path": "sdk_latest/api/errors.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:34.8527466Z",
+    "bytes": 45512
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/types.md",
+    "path": "sdk_latest/api/types.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:35.2125169Z",
+    "bytes": 51302
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/api/subscription.md",
+    "path": "sdk_latest/api/subscription.md",
+    "version": "latest; retrieved 2026-12-11; current public SDK v2026.12.7",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:36.0358071Z",
+    "bytes": 36731
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/introduction.md",
+    "path": "hand1_archived/introduction.md",
+    "version": "Archived Wuji Hand SDK",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:36.4857828Z",
+    "bytes": 9980
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/tutorial.md",
+    "path": "hand1_archived/tutorial.md",
+    "version": "Archived Wuji Hand SDK",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:36.9129533Z",
+    "bytes": 21844
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wujihandpy/latest/api-reference.md",
+    "path": "hand1_archived/api-reference.md",
+    "version": "Archived Wuji Hand SDK",
+    "commit": null,
+    "downloaded_at": "2026-12-11T11:00:36.9803716Z",
+    "bytes": 50509
+  },
+  {
+    "url": "https://codeload.github.com/wuji-technology/wujihandpy/zip/468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "path": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": "2026-12-11T11:00:38.4848730Z",
+    "bytes": 387168
+  },
+  {
+    "url": "https://github.com/wuji-technology/wuji-sdk/releases/download/v2026.12.7/wuji-sdk-examples-2026.12.7.zip",
+    "path": "wuji-sdk-examples-2026.12.7.zip",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": "2026-12-11T11:00:40.6766896Z",
+    "bytes": 1917992
+  },
+  {
+    "url": "https://github.com/wuji-technology/wuji-sdk/releases/download/v2026.12.7/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "path": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": "2026-12-11T11:00:46.0459639Z",
+    "bytes": 10721005
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/recover.md",
+    "path": "hand2_v2.3/recover.md",
+    "version": "WUJI Hand 2 v2.3 Beta",
+    "downloaded_at": "2026-12-11T11:02:11.2245388Z",
+    "bytes": 16738
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand2/v2.3/about.md",
+    "path": "hand2_v2.3/about.md",
+    "version": "WUJI Hand 2 v2.3 Beta",
+    "downloaded_at": "2026-12-11T11:02:11.3054603Z",
+    "bytes": 5066
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-hand/v1/overview.md",
+    "path": "hand1_archived/overview.md",
+    "version": "WUJI Hand v1 archived",
+    "downloaded_at": "2026-12-11T11:02:11.4194248Z",
+    "bytes": 41073
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/compatibility.md",
+    "path": "sdk_latest/compatibility.md",
+    "version": "current SDK v2026.12.7",
+    "downloaded_at": "2026-12-11T11:02:11.5157565Z",
+    "bytes": 4037
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.clang-format",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.clang-format",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1266,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".clang-format"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.clang-tidy",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.clang-tidy",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 4652,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".clang-tidy"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.gitignore",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.gitignore",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 543,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".gitignore"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/CHANGELOG.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/CHANGELOG.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 9340,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "CHANGELOG.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/CLAUDE.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/CLAUDE.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 4666,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "CLAUDE.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2841,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/CMakePresets.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/CMakePresets.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 689,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "CMakePresets.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/Dockerfile.package-builder",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/Dockerfile.package-builder",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 834,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "Dockerfile.package-builder"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/LICENSE",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/LICENSE",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1072,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "LICENSE"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/pyproject.toml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/pyproject.toml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1225,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "pyproject.toml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/README.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/README.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3523,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "README.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/update_stubs.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/update_stubs.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5095,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "update_stubs.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.chglog/CHANGELOG.tpl.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.chglog/CHANGELOG.tpl.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 758,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".chglog/CHANGELOG.tpl.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.chglog/config.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.chglog/config.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 590,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".chglog/config.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.devcontainer/devcontainer.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.devcontainer/devcontainer.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1073,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".devcontainer/devcontainer.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/docs-sync-public-packages.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/docs-sync-public-packages.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 449,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/docs-sync-public-packages.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/smoke_wujihandcpp_deb.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/smoke_wujihandcpp_deb.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3380,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/smoke_wujihandcpp_deb.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/docs-followup-comment.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/docs-followup-comment.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3330,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/docs-followup-comment.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/docs-followup-prompt.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/docs-followup-prompt.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 6165,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/docs-followup-prompt.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/feishu-dm.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/feishu-dm.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 9905,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/feishu-dm.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/feishu-sign.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/feishu-sign.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 603,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/feishu-sign.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/force-followup-discover.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/force-followup-discover.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1487,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/force-followup-discover.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/public-packages-discover.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/scripts/docs-followup/public-packages-discover.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1543,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/scripts/docs-followup/public-packages-discover.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-cpp11-header-compatibility.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-cpp11-header-compatibility.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 676,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/ci-cpp11-header-compatibility.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-python-tests.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-python-tests.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1694,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/ci-python-tests.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-ros2-downstream.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/ci-ros2-downstream.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2036,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/ci-ros2-downstream.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-followup-callback.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-followup-callback.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 9208,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/docs-followup-callback.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-followup.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-followup.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 14019,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/docs-followup.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-notify.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-notify.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3072,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/docs-notify.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-prerelease-sync.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/docs-prerelease-sync.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3396,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/docs-prerelease-sync.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/pr-wujihandcpp-deb-gate.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/pr-wujihandcpp-deb-gate.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2239,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/pr-wujihandcpp-deb-gate.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/release.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/release.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 6801,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/release.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/wujihandcpp-package-build.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/.github/workflows/wujihandcpp-package-build.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1199,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": ".github/workflows/wujihandcpp-package-build.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/README.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/README.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 6797,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/README.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2828,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/LICENSE",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/LICENSE",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1085,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/LICENSE"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/hand_bridge.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/hand_bridge.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 22932,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/src/hand_bridge.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/hand_bridge.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/hand_bridge.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2766,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/src/hand_bridge.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/json_helpers.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/json_helpers.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2874,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/src/json_helpers.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/main.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/cpp/src/main.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 4137,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/cpp/src/main.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/hand_zenoh_bridge.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/hand_zenoh_bridge.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 32106,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/python/hand_zenoh_bridge.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/requirements.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/requirements.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 51,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/python/requirements.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/__init__.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/bridge/python/__init__.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 0,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "bridge/python/__init__.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/ci/check_wujihandros2_downstream.sh",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/ci/check_wujihandros2_downstream.sh",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3383,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "ci/check_wujihandros2_downstream.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/ci-workflows.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/ci-workflows.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2409,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/ci-workflows.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/wujihandcpp-deb-smoke-gate.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/wujihandcpp-deb-smoke-gate.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 4803,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/wujihandcpp-deb-smoke-gate.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/api-reference.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/api-reference.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 53537,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/en/api-reference.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/introduction.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/introduction.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 10145,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/en/introduction.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/meta.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/meta.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 142,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/en/meta.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/tutorial.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/en/tutorial.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 23564,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/en/tutorial.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/api-reference.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/api-reference.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 49600,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/zh/api-reference.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/introduction.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/introduction.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 9174,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/zh/introduction.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/meta.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/meta.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 145,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/zh/meta.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/tutorial.mdx",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/docs/external/zh/tutorial.mdx",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 20915,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "docs/external/zh/tutorial.mdx"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint_with_tactile.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint_with_tactile.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2843,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint_with_tactile.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/1.read.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/1.read.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 373,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/1.read.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/2.write.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/2.write.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 831,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/2.write.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/3.realtime.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/3.realtime.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1900,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/3.realtime.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/4.async.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/4.async.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1490,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/4.async.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/5.multithread.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/5.multithread.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1994,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/5.multithread.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/6.disconnect.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/6.disconnect.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 479,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/6.disconnect.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/7.glove_donning.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/7.glove_donning.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2678,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/7.glove_donning.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/8.connect_by_side.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/joint/8.connect_by_side.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 214,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/joint/8.connect_by_side.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/example/tactile/basic.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/example/tactile/basic.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1587,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "example/tactile/basic.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/controller.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/controller.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2808,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/controller.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/filter.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/filter.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1258,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/filter.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/logging.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/logging.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1445,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/logging.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/main.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/main.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 8238,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/main.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/tactile.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/tactile.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 8384,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/tactile.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wrapper.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wrapper.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 18319,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wrapper.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_upgrade_check.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_upgrade_check.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 19009,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/_upgrade_check.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/__init__.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/__init__.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5120,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/__init__.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/filter.pyi",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/filter.pyi",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 250,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/_core/filter.pyi"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/logging.pyi",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/logging.pyi",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1914,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/_core/logging.pyi"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/tactile.pyi",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/tactile.pyi",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5654,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/_core/tactile.pyi"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/__init__.pyi",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/src/wujihandpy/_core/__init__.pyi",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 39106,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "src/wujihandpy/_core/__init__.pyi"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/README.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/README.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1213,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/README.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_bridge.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_bridge.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 15567,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_bridge.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_ci_ros2_downstream_workflow.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_ci_ros2_downstream_workflow.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2613,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_ci_ros2_downstream_workflow.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_hand_side.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_hand_side.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2765,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_hand_side.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_tactile_exceptions.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_tactile_exceptions.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3066,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_tactile_exceptions.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_tactile_imports.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_tactile_imports.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3208,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_tactile_imports.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_upgrade_check.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_upgrade_check.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 18575,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_upgrade_check.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_wujihandcpp_packaging.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/test_wujihandcpp_packaging.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1736,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/test_wujihandcpp_packaging.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/__init__.py",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/tests/__init__.py",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 0,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "tests/__init__.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.gitignore",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.gitignore",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 86,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/.gitignore"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 13236,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/CMakePresets.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/CMakePresets.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 607,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/CMakePresets.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/Dockerfile",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/Dockerfile",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2750,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/Dockerfile"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/LICENSE",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/LICENSE",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1080,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/LICENSE"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/README.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/README.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5321,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/README.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.chglog/CHANGELOG.tpl.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.chglog/CHANGELOG.tpl.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 758,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/.chglog/CHANGELOG.tpl.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.chglog/config.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.chglog/config.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 591,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/.chglog/config.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.devcontainer/devcontainer.json",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.devcontainer/devcontainer.json",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1073,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/.devcontainer/devcontainer.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.github/workflows/docker-image.yml",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/.github/workflows/docker-image.yml",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2998,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/.github/workflows/docker-image.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/cmake/wujihandcppConfig.cmake.in",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/cmake/wujihandcppConfig.cmake.in",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1154,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/cmake/wujihandcppConfig.cmake.in"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/docs/images/docker-develop-guide/1.png",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/docs/images/docker-develop-guide/1.png",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 68969,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/docs/images/docker-develop-guide/1.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/docs/zh-cn/docker-develop-guide.md",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/docs/zh-cn/docker-develop-guide.md",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2385,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/docs/zh-cn/docker-develop-guide.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/pdo_test/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/pdo_test/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1125,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/example/pdo_test/CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/pdo_test/src/main.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/pdo_test/src/main.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2947,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/example/pdo_test/src/main.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/simple_test/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/simple_test/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1128,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/example/simple_test/CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/simple_test/src/main.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/example/simple_test/src/main.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1862,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/example/simple_test/src/main.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/data.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/data.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 135,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/data.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/hand.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/hand.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1984,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/hand.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/helper.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/helper.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3610,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/helper.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/joint.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/joint.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3086,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/joint.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/tactile.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/tactile.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3571,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/tactile.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/tactile_device.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/data/tactile_device.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1294,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/data/tactile_device.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/controller.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/controller.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3195,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/controller.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/data_operator.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/data_operator.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 9754,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/data_operator.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/data_tuple.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/data_tuple.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2147,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/data_tuple.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/finger.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/finger.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1250,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/finger.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/hand.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/hand.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 27247,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/hand.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/joint.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/joint.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1215,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/joint.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/latch.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/latch.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1554,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/latch.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/tactile_glove.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/device/tactile_glove.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 6596,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/device/tactile_glove.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/filter/low_pass.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/filter/low_pass.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1419,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/filter/low_pass.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/protocol/handler.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/protocol/handler.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 4999,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/protocol/handler.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/protocol/tactile_command.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/protocol/tactile_command.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3882,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/protocol/tactile_command.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/transport/usb_enumerate.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/transport/usb_enumerate.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 919,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/transport/usb_enumerate.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/utility/api.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/utility/api.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 325,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/utility/api.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/utility/logging.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/include/wujihandcpp/utility/logging.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 657,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/include/wujihandcpp/utility/logging.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/data/helper.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/data/helper.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1108,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/data/helper.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/frame_demuxer.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/frame_demuxer.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 16952,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/device/frame_demuxer.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/frame_demuxer.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/frame_demuxer.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 6980,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/device/frame_demuxer.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/hand.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/hand.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 10970,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/device/hand.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/latch.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/latch.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 899,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/device/latch.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/tactile_glove.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/device/tactile_glove.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 24296,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/device/tactile_glove.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/logging/logging.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/logging/logging.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 877,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/logging/logging.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/logging/logging.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/logging/logging.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 16986,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/logging/logging.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/frame_builder.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/frame_builder.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3132,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/protocol/frame_builder.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/handler.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/handler.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 50068,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/protocol/handler.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/latency_tester.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/latency_tester.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 8890,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/protocol/latency_tester.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/protocol.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/protocol/protocol.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3026,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/protocol/protocol.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/byte_stream.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/byte_stream.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3392,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/byte_stream.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_byte_stream.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_byte_stream.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5394,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/cdc_byte_stream.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_byte_stream.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_byte_stream.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1189,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/cdc_byte_stream.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_transport.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_transport.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2414,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/cdc_transport.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_transport.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/cdc_transport.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1041,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/cdc_transport.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/transport.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/transport.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1508,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/transport.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/usb.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/transport/usb.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 23690,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/transport/usb.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/cross_os.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/cross_os.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 746,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/cross_os.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/endian_promise.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/endian_promise.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 5607,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/endian_promise.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/final_action.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/final_action.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 675,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/final_action.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/ring_buffer.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/ring_buffer.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 8443,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/ring_buffer.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/singleton.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/singleton.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 1779,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/singleton.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/tdigest.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/tdigest.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 20488,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/tdigest.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/tick_executor.hpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/src/utility/tick_executor.hpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3143,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/src/utility/tick_executor.hpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/cpp11_compat/CMakeLists.txt",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/cpp11_compat/CMakeLists.txt",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 686,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/cpp11_compat/CMakeLists.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/cpp11_compat/main.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/cpp11_compat/main.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2039,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/cpp11_compat/main.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/frame_demuxer_test.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/frame_demuxer_test.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 16363,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/device/frame_demuxer_test.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/hand_side_enum_test.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/hand_side_enum_test.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 637,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/device/hand_side_enum_test.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/latch_test.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/latch_test.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 3933,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/device/latch_test.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/probe_handedness_test.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/device/probe_handedness_test.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 2595,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/device/probe_handedness_test.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wuji-technology/wujihandpy/468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/transport/usb_enumerate_test.cpp",
+    "path": "hand1_source/wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7/wujihandcpp/tests/transport/usb_enumerate_test.cpp",
+    "version": "archived main",
+    "commit": "468e169a82b97800dd3fad3ebbc02162138a4ff7",
+    "downloaded_at": null,
+    "bytes": 683,
+    "extracted_from": "wujihandpy-468e169a82b97800dd3fad3ebbc02162138a4ff7.zip",
+    "archive_member": "wujihandcpp/tests/transport/usb_enumerate_test.cpp"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/LICENSE",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1072,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/LICENSE"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/README.md",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1085,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/README.md"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/README.md",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 14906,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/README.md"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/retargeting/0_retarget_session.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3027,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/retargeting/0_retarget_session.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/retargeting/1_teleop_real.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 21229,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/retargeting/1_teleop_real.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/retargeting/CMakeLists.txt",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2231,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/retargeting/CMakeLists.txt"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/.gitignore",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 241,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/.gitignore"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/0_connect.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7294,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/0_connect.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/10_set_hand_model_path.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 5521,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/10_set_hand_model_path.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/11_time_sync.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3738,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/11_time_sync.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/12_network_config.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 5882,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/12_network_config.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/13_reboot.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3479,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/13_reboot.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/1_subscribe_callback.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 11383,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/1_subscribe_callback.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/2_recording.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12422,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/2_recording.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/3_offline_pipeline.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 9102,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/3_offline_pipeline.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/4_user.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 11773,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/4_user.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/5_calibration.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 26342,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/5_calibration.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/6_set_stream_rate.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6777,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/6_set_stream_rate.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/7_tactile_calibration.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 11496,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/7_tactile_calibration.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/8_tactile_contact_view.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 10142,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/8_tactile_contact_view.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/9_tactile_residual_view.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 10448,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/9_tactile_residual_view.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/CMakeLists.txt",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4560,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_glove/CMakeLists.txt"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/0_subscribe.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 5781,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/0_subscribe.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/1_publish.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6064,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/1_publish.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/2_grasp_loop.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7494,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/2_grasp_loop.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/3_tactile_status.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 8193,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/3_tactile_status.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/CMakeLists.txt",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2451,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand/CMakeLists.txt"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/.gitignore",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 225,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/.gitignore"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/0_connect.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7750,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/0_connect.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/10_emergency_stop.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3536,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/10_emergency_stop.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/11_clear_fault.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3789,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/11_clear_fault.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/12_network_config.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 5881,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/12_network_config.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/13_reboot.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3472,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/13_reboot.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/1_subscribe_callback.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6550,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/1_subscribe_callback.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/2_publish.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12082,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/2_publish.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/3_hand_info.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 9074,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/3_hand_info.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/4_set_stream_rate.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6549,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/4_set_stream_rate.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/5_export_flash_logs.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4696,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/5_export_flash_logs.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/7_mit_sweep.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12504,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/7_mit_sweep.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/8_position_mode.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 13143,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/8_position_mode.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/9_recording.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12355,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/9_recording.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/CMakeLists.txt",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4465,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/CMakeLists.txt"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/CMakeLists.txt",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2257,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/CMakeLists.txt"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/opposition.c",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 14395,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/opposition.c"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/data/left.replay",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1226500,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/data/left.replay"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/data/right.replay",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1226500,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/c/wuji_hand_2/6_opposition/data/right.replay"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/README.md",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12686,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/README.md"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/retargeting/0_retarget_session.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2078,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/retargeting/0_retarget_session.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/retargeting/1_teleop_real.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12222,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/retargeting/1_teleop_real.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/0_connect.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3671,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/0_connect.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/10_set_hand_model_path.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2491,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/10_set_hand_model_path.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/11_time_sync.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2106,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/11_time_sync.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/12_network_config.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3114,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/12_network_config.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/13_reboot.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1938,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/13_reboot.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/14_subscribe_async.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 8048,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/14_subscribe_async.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/1_subscribe_callback.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7115,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/1_subscribe_callback.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/2_recording.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6504,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/2_recording.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/3_offline_pipeline.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4177,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/3_offline_pipeline.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/4_user.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6751,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/4_user.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/5_calibration.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12594,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/5_calibration.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/6_set_stream_rate.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3552,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/6_set_stream_rate.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/7_tactile_calibration.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6532,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/7_tactile_calibration.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/8_tactile_contact_view.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6745,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/8_tactile_contact_view.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/9_tactile_residual_view.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6962,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_glove/9_tactile_residual_view.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/0_subscribe.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2380,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/0_subscribe.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/1_publish.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2731,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/1_publish.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/2_grasp_loop.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4000,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/2_grasp_loop.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/3_tactile_status.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3767,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand/3_tactile_status.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/0_connect.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3644,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/0_connect.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/10_emergency_stop.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1993,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/10_emergency_stop.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/11_clear_fault.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2124,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/11_clear_fault.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/12_network_config.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3116,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/12_network_config.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/13_reboot.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1940,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/13_reboot.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/14_subscribe_async.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3684,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/14_subscribe_async.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/15_temporary_origin.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 12548,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/15_temporary_origin.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/1_subscribe_callback.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3227,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/1_subscribe_callback.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/2_publish.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7250,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/2_publish.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/3_hand_info.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 4104,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/3_hand_info.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/4_set_stream_rate.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 3450,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/4_set_stream_rate.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/5_export_flash_logs.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 2282,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/5_export_flash_logs.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/7_mit_sweep.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7531,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/7_mit_sweep.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/8_position_mode.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 8032,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/8_position_mode.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/9_recording.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 6493,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/9_recording.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/opposition.py",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 7593,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/opposition.py"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/data/left.replay",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1226500,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/data/left.replay"
+  },
+  {
+    "url": null,
+    "path": "sdk_examples/wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/data/right.replay",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1226500,
+    "extracted_from": "wuji-sdk-examples-2026.12.7.zip",
+    "archive_member": "wuji-sdk-examples-2026.12.7/examples/python/wuji_hand_2/6_opposition/data/right.replay"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/LICENSE",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 1093,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/LICENSE"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/bin/libunwind.dll",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 183808,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/bin/libunwind.dll"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/bin/wuji_sdk_c.dll",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 28507136,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/bin/wuji_sdk_c.dll"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/include/wuji_sdk.h",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 197224,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/include/wuji_sdk.h"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/lib/libwuji_sdk_c.dll.a",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 66198,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/lib/libwuji_sdk_c.dll.a"
+  },
+  {
+    "url": null,
+    "path": "sdk_c_windows/wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/licenses/LLVM-LICENSE.TXT",
+    "version": "v2026.12.7",
+    "commit": "9bf6936f18f8504954fd260935042170981843da",
+    "downloaded_at": null,
+    "bytes": 15141,
+    "extracted_from": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm.zip",
+    "archive_member": "wuji-sdk-c-2026.12.7-x86_64-windows-gnullvm/licenses/LLVM-LICENSE.TXT"
+  },
+  {
+    "url": "https://docs.wuji.tech/docs/zh/wuji-sdk/latest/transport.md",
+    "path": "sdk_transport.md",
+    "version": "latest snapshot 2026-12-11",
+    "downloaded_at": "2026-12-11T10:59:59.0403890Z",
+    "bytes": 2108
+  }
+]

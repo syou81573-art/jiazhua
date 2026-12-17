@@ -1,0 +1,184 @@
+{
+  "started_at": "2026-12-14T22:03:28.180000+08:00",
+  "port": "COM6",
+  "adapter_serial": "207A305B53305008",
+  "nominal_bitrate": 1000000,
+  "data_bitrate": 5000000,
+  "nominal_sample_point_percent": 80,
+  "data_sample_point_percent": 75,
+  "nominal_timing": [
+    1,
+    127,
+    32,
+    32
+  ],
+  "data_timing": [
+    1,
+    23,
+    8,
+    8
+  ],
+  "mode": "normal_receive_with_CAN_ACK",
+  "application_frames_transmitted": 0,
+  "flash_written": false,
+  "heartbeat_id": "0x701",
+  "serial_lines": 65194,
+  "received_heartbeats": 0,
+  "malformed_heartbeats": 22346,
+  "error_passive_heartbeats": 0,
+  "missing_sequences": 0,
+  "duplicate_sequences": 0,
+  "out_of_order_sequences": 0,
+  "observed_restarts": 0,
+  "bad_time_intervals": 0,
+  "max_interval_error_us": 0,
+  "time_tolerance_us": 2000,
+  "sequence_steps": 0,
+  "observed_intervals": 0,
+  "interval_total_us": 0,
+  "adapter_error_reports": 4,
+  "adapter_error_examples": [
+    {
+      "raw": "E00080000",
+      "bus_status": 0,
+      "last_protocol_error": 0,
+      "firmware_error_flags": 8,
+      "tx_error_count": 0,
+      "rx_error_count": 0
+    },
+    {
+      "raw": "E00080000",
+      "bus_status": 0,
+      "last_protocol_error": 0,
+      "firmware_error_flags": 8,
+      "tx_error_count": 0,
+      "rx_error_count": 0
+    },
+    {
+      "raw": "E00080000",
+      "bus_status": 0,
+      "last_protocol_error": 0,
+      "firmware_error_flags": 8,
+      "tx_error_count": 0,
+      "rx_error_count": 0
+    },
+    {
+      "raw": "E00080000",
+      "bus_status": 0,
+      "last_protocol_error": 0,
+      "firmware_error_flags": 8,
+      "tx_error_count": 0,
+      "rx_error_count": 0
+    }
+  ],
+  "parse_error_examples": [
+    {
+      "line": "b701F2B020000A46500000008000000000000000000000000000000000202020201000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B020000A46500000708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000008748C0000000000008B7B0000000000002102210201000100000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B220100599200000708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B21020056C000000008748C000043B100008B7B000013A400006121612101000101000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B21020056C000000108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B21020056C000000208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    },
+    {
+      "line": "b701F2B21020056C000000308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": "Heartbeat must be standard FD+BRS with DLC B and exactly 20 bytes"
+    }
+  ],
+  "adapter_opened": true,
+  "adapter_closed": true,
+  "error": null,
+  "adapter": {
+    "Board": "Multiboard",
+    "MCU": "STM32G431",
+    "DevID": "1128",
+    "Firmware": "2492692",
+    "Slcan": "105",
+    "Clock": "160",
+    "Channels": "1",
+    "Quartz": "No",
+    "Limits": "512,256,128,128,32,32,16,16",
+    "HAL": "1.2.5",
+    "Serial": "207A305B53305008"
+  },
+  "last_adapter_error": {
+    "raw": "E00080000",
+    "bus_status": 0,
+    "last_protocol_error": 0,
+    "firmware_error_flags": 8,
+    "tx_error_count": 0,
+    "rx_error_count": 0
+  },
+  "capture_elapsed_s": 50.0,
+  "finished_at": "2026-12-14T22:04:18.568399+08:00",
+  "external_CAN_heartbeat_received": false,
+  "passed": false
+}

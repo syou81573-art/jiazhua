@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "frames": 1,
+    "EVENT": 1
+  },
+  "rates": {},
+  "last": {
+    "EVENT": {
+      "id": 33,
+      "base": 32,
+      "node": 1,
+      "name": "EVENT",
+      "version": 43,
+      "flags": 0,
+      "seq": 435,
+      "time_us": 184159605,
+      "received_us": 160833500000,
+      "raw": "2b00b301750dfa0a0b000002b401000002000000000000000000000000000000",
+      "error_passive": true,
+      "event_code": 11,
+      "source": 0,
+      "severity": 2,
+      "counter": 436,
+      "detail0": 2
+    }
+  },
+  "errors": [],
+  "tactile_groups_dropped": 0,
+  "elapsed_s": 25.15700000000652,
+  "default_rates_hz": {
+    "IMU": 200,
+    "FT": 200,
+    "TACT1": 83.3,
+    "TACT2": 83.3,
+    "HEARTBEAT": 10
+  },
+  "note": "Rates are measured observations; no extra percentage or fixed-duration acceptance threshold."
+}

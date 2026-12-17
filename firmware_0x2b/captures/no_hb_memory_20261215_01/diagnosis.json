@@ -1,0 +1,35 @@
+{
+  "time": "2026-12-15T14:12:43.228429+08:00",
+  "board_uid": [
+    "0x42373650",
+    "0xF3913534",
+    "0x00671A01",
+    "0xD0A70000"
+  ],
+  "operator_confirmed_board_changed": true,
+  "flash_program_record": "../flash_20261215_135726_067/summary.json",
+  "passive_can_seconds": 8,
+  "received_can_frames": 0,
+  "cpu_initial_state": "running",
+  "cpu_pc": "0x2001165c",
+  "cpu_resumed_after_inspection": true,
+  "ram_download": false,
+  "flash_written": false,
+  "reset_performed": false,
+  "gpio_a_input": "0xe6180000",
+  "gpio_a_output_enable": "0x00000000",
+  "live_boot1_boot0": "01",
+  "live_pin_read_is_reset_latch": false,
+  "confirmed": "CPU executing ROM; application RAM and RTT not initialized.",
+  "interpretation": "Serial-boot selection is strongly indicated on the current board; actual boot pins on the other working board have not been compared.",
+  "other_board": {
+    "uid": [
+      "0x42373650",
+      "0x938C3534",
+      "0x00679A01",
+      "0x682B0000"
+    ],
+    "power_cycle_sensor_evidence": "../power_cycle_post_20261215_02/evidence.json",
+    "live_boot_pins": "not captured in that power-cycle test"
+  }
+}

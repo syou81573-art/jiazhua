@@ -1,0 +1,59 @@
+{
+  "boot_id": 837600735,
+  "first_valid": {
+    "MOTOR_STATE": {
+      "time_us": 2867533,
+      "received_us": 206376859000,
+      "seq": 567,
+      "flags": 17
+    },
+    "IMU": {
+      "time_us": 2868047,
+      "received_us": 206376859000,
+      "seq": 567,
+      "flags": 49
+    },
+    "FT": {
+      "time_us": 3046810,
+      "received_us": 206377031000,
+      "seq": 603,
+      "flags": 33
+    },
+    "TACT1": {
+      "time_us": 3610826,
+      "received_us": 206377593000,
+      "seq": 298,
+      "flags": 33
+    }
+  },
+  "records_before_first_valid": {
+    "FT": 36,
+    "TACT1": 62,
+    "TACT2": 2088
+  },
+  "heartbeat_transitions": [
+    {
+      "uptime_ms": 2800,
+      "time_us": 2833322,
+      "seq": 28,
+      "ready_mask": 193,
+      "fault_mask": 0
+    },
+    {
+      "uptime_ms": 3100,
+      "time_us": 3133319,
+      "seq": 31,
+      "ready_mask": 195,
+      "fault_mask": 60
+    },
+    {
+      "uptime_ms": 3600,
+      "time_us": 3633579,
+      "seq": 36,
+      "ready_mask": 207,
+      "fault_mask": 48
+    }
+  ],
+  "capture_starts_at_uptime_ms": 2800,
+  "limitation": "Power-off edge and initial 2.8 seconds not captured; operator confirms power cycle. Logger later hit Windows sharing error; subsequent stable evidence is power_cycle_post_20261215_02."
+}

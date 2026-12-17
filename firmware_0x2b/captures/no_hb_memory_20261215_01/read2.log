@@ -1,0 +1,46 @@
+Open On-Chip Debugger 0.12.0+dev-00003-g02cebd827 (2026-05-25-03:00)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : J-Link V13 compiled Jul  8 2052 10:03:19
+Info : Hardware version: 13.00
+Info : VTarget = 3.341 V
+Info : clock speed 1000 kHz
+Info : JTAG tap: hpm6264.cpu tap/device found: 0x1000563d (mfg: 0x31e (Andes Technology Corporation), part: 0x0005, ver: 0x1)
+Info : [hpm6264.cpu0] datacount=4 progbufsize=8
+Info : [hpm6264.cpu0] Examined RISC-V core
+Info : [hpm6264.cpu0]  XLEN=32, misa=0x4094112d
+[hpm6264.cpu0] Target successfully examined.
+Info : [hpm6264.cpu0] Examination succeed
+Info : [hpm6264.cpu0] gdb port disabled
+background polling: on
+TAP: hpm6264.cpu (enabled)
+SYMBOL__SEGGER_RTT
+0x01081010: 8eb535b6 47ffb5b0 7132a8d5 3a771233 0536a989 b857bb4f e59b37b3 64b4dd17 
+0x01081030: a15f8ce3 ded9d95f b9b37c8b 7d8f0d71 8947b57f f69ec0d6 84d19637 c966030b 
+0x01081050: 7ef2be58 cb41ca81 
+SYMBOL_gw_trap_diag
+0x0008cb98: 0819641f e425359c e10e3e78 af77f722 
+SYMBOL_gw_task_diag
+0x000883cc: 029abd10 705aebe6 cb80ea4a 98b41329 
+SYMBOL_gw_board_diag
+0x00087fe8: 706b8ad4 e5794b1b 3e2df92b 5b036144 9c1e49dc d6dada34 d2569d3d 12849456 
+0x00088008: 461f37ce 49b69e5d fc78d52d 03118100 18e924c6 281ea911 bd6777ca f317adff 
+0x00088028: 1a670e75 a6d3a53d f9c75fd1 887ce7cf 5dc86e0e c7f49971 b161919f 5614dcc6 
+SYMBOL_gw_stats
+0x00080a18: 0ce1e338 0b56d923 fb75133f 8aecc2c1 caede2cd aaa8b9fc e6896be6 eafbbdf3 
+0x00080a38: f6dabe33 895f350f 47a024b2 50e552fb 4b501ca2 d09f08b2 f9700bdc 28d27ad1 
+0x00080a58: a1b4e38c 5b11fb14 62c984dc 04ff310e eb4d70cc b7bfc97c 64b0edc1 f1b6d7f6 
+SYMBOL_gw_config
+0x00080d40: 32fd2bd6 8c7a43c2 381b6542 0a6df194 d09608aa ff6d8002 9f471649 561fa62f 
+0x00080d60: 71786b8e 72bfd4fc 3f655b74 03bac9bd ce8a707c a3ef5522 25cace37 bfac9831 
+0x00080d80: a0ddf26c 06984852 e396ec1f 773d7ae1 066b0333 c5bd8892 c7c3c421 a5aa2c27 
+SYMBOL_scheduler_ready
+0x00092978: 7601e10e 
+SYMBOL_timebase_ready
+0x0009295c: 522596c5 
+dumped 110168 bytes in 9.803358s (10.974 KiB/s)
+dumped 122456 bytes in 10.890610s (10.981 KiB/s)
+background polling: on
+TAP: hpm6264.cpu (enabled)
+shutdown command invoked

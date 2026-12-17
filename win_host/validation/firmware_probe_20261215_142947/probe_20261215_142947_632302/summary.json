@@ -1,0 +1,25 @@
+{
+  "target": "HPM6264",
+  "probe_serial": "600107328",
+  "boot_mode": 0,
+  "boot_mode_name": "Flash 启动引脚组合",
+  "boot_pins_valid": true,
+  "boot_hint": "当前 BOOT1:0 引脚为 00；这是当前电平，不是 ROM 锁存值。请重连 CAN 验证心跳与应用运行。",
+  "gpio_a_input": 1174405120,
+  "gpio_a_output_enable": 8454144,
+  "boot_ioc": [
+    0,
+    131072,
+    0,
+    131072
+  ],
+  "uid": [
+    1110914640,
+    2475439412,
+    6789633,
+    1747648512
+  ],
+  "uid_hex": "42373650938C353400679A01682B0000",
+  "read_only": true,
+  "log_dir": "D:\\project\\jiazhua\\win_host\\validation\\firmware_probe_20261215_142947\\probe_20261215_142947_632302"
+}

@@ -1,0 +1,59 @@
+Open On-Chip Debugger 0.12.0+dev-00003-g02cebd827 (2026-05-25-03:00)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : J-Link V13 compiled Jul  8 2052 10:03:19
+Info : Hardware version: 13.00
+Info : VTarget = 3.384 V
+Info : clock speed 1000 kHz
+Info : JTAG tap: hpm6264.cpu tap/device found: 0x1000563d (mfg: 0x31e (Andes Technology Corporation), part: 0x0005, ver: 0x1)
+Info : [hpm6264.cpu0] datacount=4 progbufsize=8
+Info : [hpm6264.cpu0] Examined RISC-V core
+Info : [hpm6264.cpu0]  XLEN=32, misa=0x4094112d
+[hpm6264.cpu0] Target successfully examined.
+Info : [hpm6264.cpu0] Examination succeed
+Info : [hpm6264.cpu0] gdb port disabled
+DEVICE_READY
+Info : Listening on port 6668 for tcl connections
+Info : telnet server disabled
+Info : accepting 'tcl' connection on tcp/6668
+0x47474553 0x52205245 0x5454 0x0 0x1 0x1
+dumped 110168 bytes in 10.317643s (10.427 KiB/s)
+0x529c0923 0x0 0x529c1400 0x0
+0x1ce0000
+0x8be1000
+0x18e0000
+0x1ce0000
+0x532935c3 0x0 0x532940a0 0x0 0x53294ff2 0x0 0x53292b3e 0x0
+running
+hpm6264.cpu0 halted due to debug-request.
+0x9fe1000
+0x1ce0000
+0x1ce0000
+0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x53b3bd72 0x0 0x53b3c79e 0x0
+running
+hpm6264.cpu0 halted due to debug-request.
+0x9d61000
+0x1ce0000
+0x1ce0000
+0x543e10c3 0x0 0x543e1ba0 0x0 0x543dfc12 0x0 0x543e063e 0x0
+running
+hpm6264.cpu0 halted due to debug-request.
+running
+hpm6264.cpu0 halted due to debug-request.
+0x9de1000
+0x1ce0000
+0xe0000
+0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x54d79c32 0x0 0x54d7777e 0x0
+running
+hpm6264.cpu0 halted due to debug-request.
+0x9d61000
+0x1c60000
+0x1ce0000
+0x5561ef83 0x0 0x5561cb80 0x0 0x5561dad2 0x0 0x5561e4fe 0x0
+running
+hpm6264.cpu0 halted due to debug-request.
+0x1ce0000
+Info : dropped 'tcl' connection
+Info : accepting 'tcl' connection on tcp/6668
+shutdown command invoked

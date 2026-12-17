@@ -1,0 +1,8 @@
+{
+  "phase": "FINISHED",
+  "boot_id": 837600735,
+  "updated_utc": "2026-12-15T02:51:18.052648+00:00",
+  "heartbeat_silent_s": 0.0,
+  "observed_restarts": 0,
+  "post_restart_elapsed_s": null
+}

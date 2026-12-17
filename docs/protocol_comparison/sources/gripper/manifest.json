@@ -1,0 +1,93 @@
+[
+  {
+    "path": "main_README.md",
+    "source_path": "main/README.md",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "64893a10848f8c29e64cc3775bb6c0248967b7b18218ebb4a833244176cc2a91"
+  },
+  {
+    "path": "diagnostics.md",
+    "source_path": "main/docs/diagnostics.md",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "85dcf6ca1b6055c8c75993ba1f236b5b5904ebed7259d85cad734b85f145f41c"
+  },
+  {
+    "path": "host_tools.md",
+    "source_path": "main/docs/host_tools.md",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "8ebc5454439096d4d63a97d90f86e6b27f46d02d4158b0b7acf44b7248d20027"
+  },
+  {
+    "path": "validation.md",
+    "source_path": "main/docs/validation.md",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "0dac41cc40d39c1c538332b23c2c2ded4ac6d836e13a928a989edb3a5ae12ecc"
+  },
+  {
+    "path": "gw_types.h",
+    "source_path": "main/include/gw_types.h",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "66657b337acb5cde2ad45cec5a437099c1ac48560f7a5945a16661183469e528"
+  },
+  {
+    "path": "gw_hemm.h",
+    "source_path": "main/include/gw_hemm.h",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "c744c748689b473235660c18f1ddfe652da95a59e237e4dd4349f2e2dab4325b"
+  },
+  {
+    "path": "gw_protocol.c",
+    "source_path": "main/protocol/gw_protocol.c",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "df82f9ad448b3711ff3de3c0ca8b009bca7cfa18afe75b1f5ae5b447052a10d1"
+  },
+  {
+    "path": "motor_bridge.c",
+    "source_path": "main/services/motor_bridge.c",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "65fe825a4e3c0701b56adef60bbde40f7b6f3971b4a5ea89f0506782436cda88"
+  },
+  {
+    "path": "app_runtime.c",
+    "source_path": "main/app/app_runtime.c",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "1aa3bdcfc679d89bf2cce8b41a8da1fdb91bdbdbe9ce6ec03b0de76626e934c9"
+  },
+  {
+    "path": "hemm_codec.c",
+    "source_path": "main/drivers/motor/hemm_codec.c",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "60bd4a695827a5fe4a15c5112b4fe5decd2bee0a6d70ae9c15be8a012426391d"
+  },
+  {
+    "path": "gw_force_profile.h",
+    "source_path": "main/bsp/gw_force_profile.h",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "ba101262a52193014809804d305f207f0cdcca38f590de6867361b022685d79d"
+  },
+  {
+    "path": "can0_host.py",
+    "source_path": "main/tools/can0_host.py",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "1af5dc6befed9827a83cebfd2b992e270babec3fc3e933176857d6421f0bb801"
+  },
+  {
+    "path": "HEMM_XQ2_CANFD_Communication_Protocol_EN.pdf",
+    "source_path": "HEMM_XQ2_CANFD_Communication_Protocol_EN.pdf",
+    "snapshot_date": "2026-12-11",
+    "kind": "existing_workspace_source_snapshot",
+    "sha256": "b34d16fa052d413a4b70499b73e57a3e86fe76435d2a2c2e4716288eb726d9aa"
+  }
+]

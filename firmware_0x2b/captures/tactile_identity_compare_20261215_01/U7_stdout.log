@@ -1,0 +1,39 @@
+Loading one-shot version-read RAM image
+{
+  "started_at": "2026-12-15T15:37:22.053923+08:00",
+  "flash_written": false,
+  "image_sha256": "e037b8be7d80cd40337bd8277147ffe8a53368120d54c77a953436f79e465e72",
+  "request_note": "Vendor I2C version read mapped to SPI; encoding not documented",
+  "results": [
+    {
+      "address": 1,
+      "valid": true,
+      "attempts": 1,
+      "result": 0,
+      "status": 1,
+      "response_length": 82,
+      "host_crc_remainder": 0,
+      "raw_response_hex": "01 54 4f 55 43 48 53 45 4e 5f 47 30 34 38 43 33 5f 41 4c 31 2e 30 2e 34 5f 46 57 32 2e 30 2e 37 5f 32 30 32 36 30 35 32 39 35 34 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 82",
+      "data_hex": "54 4f 55 43 48 53 45 4e 5f 47 30 34 38 43 33 5f 41 4c 31 2e 30 2e 34 5f 46 57 32 2e 30 2e 37 5f 32 30 32 36 30 35 32 39 35 34 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "ascii_strings": [
+        "TOUCHSEN_G048C3_AL1.0.4_FW2.0.7_2026052954"
+      ]
+    },
+    {
+      "address": 3,
+      "valid": true,
+      "attempts": 1,
+      "result": 0,
+      "status": 1,
+      "response_length": 82,
+      "host_crc_remainder": 0,
+      "raw_response_hex": "01 54 4f 55 43 48 53 45 4e 5f 47 30 31 32 47 4d 5f 41 4c 31 2e 30 2e 35 5f 46 57 31 2e 30 2e 36 5f 32 30 32 36 30 35 32 32 30 38 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e9",
+      "data_hex": "54 4f 55 43 48 53 45 4e 5f 47 30 31 32 47 4d 5f 41 4c 31 2e 30 2e 35 5f 46 57 31 2e 30 2e 36 5f 32 30 32 36 30 35 32 32 30 38 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "ascii_strings": [
+        "TOUCHSEN_G012GM_AL1.0.5_FW1.0.6_2026052208"
+      ]
+    }
+  ],
+  "cpu_state": "running",
+  "phase": 3
+}

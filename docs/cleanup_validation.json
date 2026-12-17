@@ -1,0 +1,36 @@
+{
+  "time": "2026-11-10T20:52:55.549673+08:00",
+  "scope": "custom two-finger gripper V1.0 only",
+  "images": {
+    "sensors": {
+      "elf": "build\\sensors\\output\\demo.elf",
+      "bin": "build\\sensors\\output\\demo.bin",
+      "bytes": 70208,
+      "sha256": "c8e6d4f18314b2f6394f1f67fb31c14735fd286048158f3a7e562dc870bcd301"
+    },
+    "imu": {
+      "elf": "build\\imu\\output\\demo.elf",
+      "bin": "build\\imu\\output\\demo.bin",
+      "bytes": 57360,
+      "sha256": "6876876c9b26c98399024f41110df91948a3e571913ec2b02525ad8b5e05ce5e"
+    }
+  },
+  "python_ast": "passed",
+  "documentation_links": "passed",
+  "native_protocol_tests": "passed",
+  "python_tests": 3,
+  "python_tests_result": "passed",
+  "hardware_actions": "none; no firmware download during cleanup",
+  "backup": {
+    "backup": "C:\\Users\\jiangwl\\AppData\\Local\\Temp\\jiazhua_before_cleanup_20261110_202758.zip",
+    "files": 1061,
+    "bytes": 38045699,
+    "verified_zip_crc": true,
+    "excluded_regenerable": [
+      "build",
+      ".venv",
+      ".uv-cache",
+      "__pycache__"
+    ]
+  }
+}

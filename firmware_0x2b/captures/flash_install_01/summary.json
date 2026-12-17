@@ -1,0 +1,21 @@
+{
+  "programmed": true,
+  "nv_restored": false,
+  "prefix": {
+    "size": 122880,
+    "sha256": "0d6140f7af9912a73f4efe6b1eb9706bc319ac69ea84da2db13f3de2061801b7"
+  },
+  "nv": {
+    "size": 8192,
+    "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+  },
+  "boot_image": {
+    "size": 121824,
+    "sha256": "b619be02680bfd3d696f70ceabda399c1583fda83f9cc96ec71dffbbfbefb7b4"
+  },
+  "software_reset": true,
+  "readback": {
+    "size": 121824,
+    "sha256": "b619be02680bfd3d696f70ceabda399c1583fda83f9cc96ec71dffbbfbefb7b4"
+  }
+}

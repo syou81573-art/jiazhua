@@ -1,0 +1,374 @@
+{
+  "reset": false,
+  "flash_written": false,
+  "phases": [
+    {
+      "hz": 1000000,
+      "u9_only": false,
+      "boot_id": 3590192882,
+      "elapsed_s": 8.01600000000326,
+      "delta": {
+        "0x0102": 668,
+        "0x0103": 668,
+        "0x0104": 668,
+        "0x0105": 668,
+        "0x0106": 668,
+        "0x0107": 668,
+        "0x0108": 0,
+        "0x0109": 0,
+        "0x01D2": 0,
+        "0x01D3": 0,
+        "0x01D4": 0,
+        "0x01D5": 0,
+        "0x01D6": 0,
+        "0x01D7": 0,
+        "0x01D8": 1336,
+        "0x01D9": 1336,
+        "0x01E2": 0,
+        "0x01E3": 0,
+        "0x01E4": 0,
+        "0x01E5": 0,
+        "0x01E6": 0,
+        "0x01E7": 0,
+        "0x01E8": 0,
+        "0x01E9": 0
+      },
+      "identity_scan": {
+        "masks": [
+          125,
+          0,
+          0
+        ],
+        "results": [
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "raw": [
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        ]
+      }
+    },
+    {
+      "hz": 500000,
+      "u9_only": false,
+      "boot_id": 3590192882,
+      "elapsed_s": 8.014999999984866,
+      "delta": {
+        "0x0102": 386,
+        "0x0103": 386,
+        "0x0104": 386,
+        "0x0105": 386,
+        "0x0106": 386,
+        "0x0107": 386,
+        "0x0108": 0,
+        "0x0109": 0,
+        "0x01D2": 0,
+        "0x01D3": 0,
+        "0x01D4": 0,
+        "0x01D5": 0,
+        "0x01D6": 0,
+        "0x01D7": 0,
+        "0x01D8": 772,
+        "0x01D9": 772,
+        "0x01E2": 0,
+        "0x01E3": 0,
+        "0x01E4": 0,
+        "0x01E5": 0,
+        "0x01E6": 0,
+        "0x01E7": 0,
+        "0x01E8": 0,
+        "0x01E9": 0
+      },
+      "identity_scan": {
+        "masks": [
+          125,
+          0,
+          0
+        ],
+        "results": [
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "raw": [
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        ]
+      }
+    },
+    {
+      "hz": 250000,
+      "u9_only": false,
+      "boot_id": 3590192882,
+      "elapsed_s": 8.01500000001397,
+      "delta": {
+        "0x0102": 214,
+        "0x0103": 214,
+        "0x0104": 214,
+        "0x0105": 214,
+        "0x0106": 214,
+        "0x0107": 214,
+        "0x0108": 0,
+        "0x0109": 0,
+        "0x01D2": 0,
+        "0x01D3": 0,
+        "0x01D4": 0,
+        "0x01D5": 0,
+        "0x01D6": 0,
+        "0x01D7": 0,
+        "0x01D8": 428,
+        "0x01D9": 428,
+        "0x01E2": 0,
+        "0x01E3": 0,
+        "0x01E4": 0,
+        "0x01E5": 0,
+        "0x01E6": 0,
+        "0x01E7": 0,
+        "0x01E8": 0,
+        "0x01E9": 0
+      },
+      "identity_scan": {
+        "masks": [
+          125,
+          0,
+          0
+        ],
+        "results": [
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "raw": [
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        ]
+      }
+    },
+    {
+      "hz": 250000,
+      "u9_only": true,
+      "boot_id": 3590192882,
+      "elapsed_s": 8.01600000000326,
+      "delta": {
+        "0x0102": 0,
+        "0x0103": 0,
+        "0x0104": 0,
+        "0x0105": 0,
+        "0x0106": 371,
+        "0x0107": 371,
+        "0x0108": 0,
+        "0x0109": 0,
+        "0x01D2": 0,
+        "0x01D3": 0,
+        "0x01D4": 0,
+        "0x01D5": 0,
+        "0x01D6": 0,
+        "0x01D7": 0,
+        "0x01D8": 742,
+        "0x01D9": 742,
+        "0x01E2": 0,
+        "0x01E3": 0,
+        "0x01E4": 0,
+        "0x01E5": 0,
+        "0x01E6": 0,
+        "0x01E7": 0,
+        "0x01E8": 0,
+        "0x01E9": 0
+      },
+      "identity_scan": {
+        "masks": [
+          125,
+          0,
+          0
+        ],
+        "results": [
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "raw": [
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        ]
+      }
+    },
+    {
+      "hz": 1000000,
+      "u9_only": false,
+      "boot_id": 3590192882,
+      "elapsed_s": 8.01600000000326,
+      "delta": {
+        "0x0102": 668,
+        "0x0103": 668,
+        "0x0104": 668,
+        "0x0105": 668,
+        "0x0106": 669,
+        "0x0107": 668,
+        "0x0108": 0,
+        "0x0109": 0,
+        "0x01D2": 0,
+        "0x01D3": 0,
+        "0x01D4": 0,
+        "0x01D5": 0,
+        "0x01D6": 0,
+        "0x01D7": 0,
+        "0x01D8": 1336,
+        "0x01D9": 1338,
+        "0x01E2": 0,
+        "0x01E3": 0,
+        "0x01E4": 0,
+        "0x01E5": 0,
+        "0x01E6": 0,
+        "0x01E7": 0,
+        "0x01E8": 0,
+        "0x01E9": 0
+      },
+      "identity_scan": {
+        "masks": [
+          125,
+          0,
+          0
+        ],
+        "results": [
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "raw": [
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        ]
+      }
+    }
+  ],
+  "app_sha256": "5c484d190a6878a1bdba29846d30bee478f6caaadf57a9d4ed0630bfd96e7cbf",
+  "saved_poll": [
+    1590881667,
+    0,
+    1590884448,
+    0,
+    1590876370,
+    0,
+    1590878974,
+    0
+  ],
+  "saved_timing": 15115,
+  "original_scan": {
+    "masks": [
+      125,
+      0,
+      0
+    ],
+    "results": [
+      -2,
+      0,
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+    ],
+    "raw": [
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    ]
+  },
+  "initial_stop": {
+    "id": 353,
+    "base": 352,
+    "node": 1,
+    "name": "HEARTBEAT",
+    "version": 43,
+    "flags": 0,
+    "seq": 15910,
+    "time_us": 1591033593,
+    "received_us": 222726890000,
+    "raw": "2b00263ef93ed55ef2fefdd5d8461800cd3a7200",
+    "error_passive": false,
+    "boot_id": 3590192882,
+    "uptime_ms": 1591000,
+    "ready_mask": 205,
+    "state": 58,
+    "fault_mask": 114,
+    "runtime_state": 2,
+    "motor_state": 3,
+    "stop_confirmed": true,
+    "control_allowed": false
+  },
+  "completed": true,
+  "timing_restored": true,
+  "final_stop": {
+    "id": 353,
+    "base": 352,
+    "node": 1,
+    "name": "HEARTBEAT",
+    "version": 43,
+    "flags": 0,
+    "seq": 16379,
+    "time_us": 1637933436,
+    "received_us": 222773781000,
+    "raw": "2b00fb3f7ce1a061f2fefdd50cfe1800cd3a7200",
+    "error_passive": false,
+    "boot_id": 3590192882,
+    "uptime_ms": 1637900,
+    "ready_mask": 205,
+    "state": 58,
+    "fault_mask": 114,
+    "runtime_state": 2,
+    "motor_state": 3,
+    "stop_confirmed": true,
+    "control_allowed": false
+  }
+}

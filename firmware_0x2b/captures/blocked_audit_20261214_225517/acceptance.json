@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "test": "A_startup_default_all_streams",
+      "status": "FAIL",
+      "error": "TimeoutError: condition not observed",
+      "elapsed_s": 10.0
+    }
+  ],
+  "restore_needed": false,
+  "passed": false
+}

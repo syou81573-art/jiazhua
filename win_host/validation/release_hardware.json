@@ -1,0 +1,3102 @@
+{
+  "boot_id": 837600735,
+  "caps": {
+    "acceleration_max": 100.0,
+    "base": 1120,
+    "cfg_revision": 5,
+    "control_capabilities": 7,
+    "error_passive": false,
+    "feedback_fresh_us": 20000,
+    "flags": 0,
+    "id": 1121,
+    "kd_max": 5.0,
+    "kp_max": 50.0,
+    "max_control_mHz": 200000,
+    "max_feedback_mHz": 200000,
+    "name": "CAPS",
+    "node": 1,
+    "physical_quantity_mask": 199,
+    "position_max": 2.4434609413146973,
+    "position_min": -1.7453292608261108,
+    "raw": "2b00020005d7312c000000000500000007000000400d0300f366dfbfaa611c40000010410000c84200004040000048420000a040400d0300204e0000c7000000",
+    "received_us": 207115419806,
+    "request_command": "query_caps",
+    "seq": 2,
+    "status": 0,
+    "status_name": "OK",
+    "time_us": 741463813,
+    "torque_max": 3.0,
+    "velocity_max": 9.0,
+    "version": 43
+  },
+  "config": {
+    "1": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 4,
+      "time_us": 741574577,
+      "received_us": 207115529555,
+      "raw": "2b000400b187332c0100000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 1,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "2": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 5,
+      "time_us": 741589449,
+      "received_us": 207115545354,
+      "raw": "2b000500c9c1332c0200000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 2,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "3": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 6,
+      "time_us": 741606154,
+      "received_us": 207115560019,
+      "raw": "2b0006000a03342c030000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 3,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "4": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 7,
+      "time_us": 741620080,
+      "received_us": 207115576640,
+      "raw": "2b0007007039342c040000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 4,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "5": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 8,
+      "time_us": 741638099,
+      "received_us": 207115591522,
+      "raw": "2b000800d37f342c05000000050000000f000000000000000000000000000000",
+      "error_passive": false,
+      "key": 5,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 15,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "6": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 9,
+      "time_us": 741651816,
+      "received_us": 207115607663,
+      "raw": "2b00090068b5342c0600000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 6,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "7": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 10,
+      "time_us": 741667834,
+      "received_us": 207115623892,
+      "raw": "2b000a00faf3342c0700000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 7,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "8": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 11,
+      "time_us": 741684316,
+      "received_us": 207115640182,
+      "raw": "2b000b005c34352c0800000305000000400d0300400d03000000000000000000",
+      "error_passive": false,
+      "key": 8,
+      "operation": 0,
+      "value_type": 3,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 200000,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "16": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 12,
+      "time_us": 741700681,
+      "received_us": 207115656806,
+      "raw": "2b000c004974352c100000000500000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 16,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "32": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 13,
+      "time_us": 741717756,
+      "received_us": 207115673301,
+      "raw": "2b000d00fcb6352c2000000205000000f366dfbfaa611c400000000000000000",
+      "error_passive": false,
+      "key": 32,
+      "operation": 0,
+      "value_type": 2,
+      "cfg_revision": 5,
+      "value0": -1.7453292608261108,
+      "value1": 2.4434609413146973,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "33": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 14,
+      "time_us": 741734086,
+      "received_us": 207115689022,
+      "raw": "2b000e00c6f6352c210000000500000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 33,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "34": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 15,
+      "time_us": 741749262,
+      "received_us": 207115704912,
+      "raw": "2b000f000e32362c22000001050000000000803f000000000000000000000000",
+      "error_passive": false,
+      "key": 34,
+      "operation": 0,
+      "value_type": 1,
+      "cfg_revision": 5,
+      "value0": 1.0,
+      "value1": 0.0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "48": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 16,
+      "time_us": 741765316,
+      "received_us": 207115721419,
+      "raw": "2b001000c470362c300000000500000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 48,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "49": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 17,
+      "time_us": 741782716,
+      "received_us": 207115737270,
+      "raw": "2b001100bcb4362c310000000500000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 49,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "65": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 18,
+      "time_us": 741797566,
+      "received_us": 207115753230,
+      "raw": "2b001200beee362c4100000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 65,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "70": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 19,
+      "time_us": 741814786,
+      "received_us": 207115769140,
+      "raw": "2b0013000232372c4600000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 70,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    }
+  },
+  "config_results": {
+    "1": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 4,
+      "time_us": 741574577,
+      "received_us": 207115529555,
+      "raw": "2b000400b187332c0100000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 1,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "2": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 5,
+      "time_us": 741589449,
+      "received_us": 207115545354,
+      "raw": "2b000500c9c1332c0200000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 2,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "3": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 6,
+      "time_us": 741606154,
+      "received_us": 207115560019,
+      "raw": "2b0006000a03342c030000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 3,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "4": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 7,
+      "time_us": 741620080,
+      "received_us": 207115576640,
+      "raw": "2b0007007039342c040000000500000064450100000000000000000000000000",
+      "error_passive": false,
+      "key": 4,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 83300,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "5": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 8,
+      "time_us": 741638099,
+      "received_us": 207115591522,
+      "raw": "2b000800d37f342c05000000050000000f000000000000000000000000000000",
+      "error_passive": false,
+      "key": 5,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 15,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "6": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 9,
+      "time_us": 741651816,
+      "received_us": 207115607663,
+      "raw": "2b00090068b5342c0600000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 6,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "7": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 10,
+      "time_us": 741667834,
+      "received_us": 207115623892,
+      "raw": "2b000a00faf3342c0700000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 7,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "8": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 11,
+      "time_us": 741684316,
+      "received_us": 207115640182,
+      "raw": "2b000b005c34352c0800000305000000400d0300400d03000000000000000000",
+      "error_passive": false,
+      "key": 8,
+      "operation": 0,
+      "value_type": 3,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 200000,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "16": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 12,
+      "time_us": 741700681,
+      "received_us": 207115656806,
+      "raw": "2b000c004974352c100000000500000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 16,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "32": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 13,
+      "time_us": 741717756,
+      "received_us": 207115673301,
+      "raw": "2b000d00fcb6352c2000000205000000f366dfbfaa611c400000000000000000",
+      "error_passive": false,
+      "key": 32,
+      "operation": 0,
+      "value_type": 2,
+      "cfg_revision": 5,
+      "value0": -1.7453292608261108,
+      "value1": 2.4434609413146973,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "33": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 14,
+      "time_us": 741734086,
+      "received_us": 207115689022,
+      "raw": "2b000e00c6f6352c210000000500000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 33,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "34": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 15,
+      "time_us": 741749262,
+      "received_us": 207115704912,
+      "raw": "2b000f000e32362c22000001050000000000803f000000000000000000000000",
+      "error_passive": false,
+      "key": 34,
+      "operation": 0,
+      "value_type": 1,
+      "cfg_revision": 5,
+      "value0": 1.0,
+      "value1": 0.0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "48": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 16,
+      "time_us": 741765316,
+      "received_us": 207115721419,
+      "raw": "2b001000c470362c300000000500000000000000000000000000000000000000",
+      "error_passive": false,
+      "key": 48,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 0,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "49": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 17,
+      "time_us": 741782716,
+      "received_us": 207115737270,
+      "raw": "2b001100bcb4362c310000000500000001000000000000000000000000000000",
+      "error_passive": false,
+      "key": 49,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 1,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "65": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 18,
+      "time_us": 741797566,
+      "received_us": 207115753230,
+      "raw": "2b001200beee362c4100000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 65,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    },
+    "70": {
+      "id": 1569,
+      "base": 1568,
+      "node": 1,
+      "name": "CONFIG",
+      "version": 43,
+      "flags": 0,
+      "seq": 19,
+      "time_us": 741814786,
+      "received_us": 207115769140,
+      "raw": "2b0013000232372c4600000005000000400d0300000000000000000000000000",
+      "error_passive": false,
+      "key": 70,
+      "operation": 0,
+      "value_type": 0,
+      "cfg_revision": 5,
+      "value0": 200000,
+      "value1": 0,
+      "status": 0,
+      "status_name": "OK",
+      "request_command": "read_config"
+    }
+  },
+  "connected": true,
+  "counts": {
+    "CAPS": 1,
+    "CONFIG": 16,
+    "EVENT": 1,
+    "FT": 5914,
+    "FT_valid": 5914,
+    "HEARTBEAT": 296,
+    "IDENTITY": 1,
+    "IMU": 5914,
+    "IMU_valid": 5914,
+    "MOTOR_STATE": 5914,
+    "MOTOR_STATE_valid": 5914,
+    "SN": 1,
+    "TACT1": 2464,
+    "TACT1_valid": 2464,
+    "TACT2": 2463,
+    "TACT2_stale": 2463,
+    "frames": 57474,
+    "transmitted": 19
+  },
+  "error": "",
+  "errors": [],
+  "identity": {
+    "app_version": 65536,
+    "base": 1056,
+    "boot_id": 837600735,
+    "cfg_revision": 5,
+    "error_passive": false,
+    "flags": 1,
+    "id": 1057,
+    "identity_valid_mask": 29,
+    "last_action_id": 1,
+    "name": "IDENTITY",
+    "node": 1,
+    "product_id": 1,
+    "raw": "2b010100b0bb312c011d000001000000000001005036374234358c93019a670000002b6800000000000000000000000000000000dfc5ec310500000001000000",
+    "received_us": 207115404009,
+    "request_command": "query_identity",
+    "seq": 1,
+    "serial_number": "",
+    "time_us": 741456816,
+    "uid": [
+      1110914640,
+      2475439412,
+      6789633,
+      1747648512
+    ],
+    "version": 43
+  },
+  "last_action_id": 1,
+  "latest": {
+    "CAPS": {
+      "acceleration_max": 100.0,
+      "base": 1120,
+      "cfg_revision": 5,
+      "control_capabilities": 7,
+      "error_passive": false,
+      "feedback_fresh_us": 20000,
+      "flags": 0,
+      "id": 1121,
+      "kd_max": 5.0,
+      "kp_max": 50.0,
+      "max_control_mHz": 200000,
+      "max_feedback_mHz": 200000,
+      "name": "CAPS",
+      "node": 1,
+      "physical_quantity_mask": 199,
+      "position_max": 2.4434609413146973,
+      "position_min": -1.7453292608261108,
+      "raw": "2b00020005d7312c000000000500000007000000400d0300f366dfbfaa611c40000010410000c84200004040000048420000a040400d0300204e0000c7000000",
+      "received_us": 207115419806,
+      "seq": 2,
+      "status": 0,
+      "status_name": "OK",
+      "time_us": 741463813,
+      "torque_max": 3.0,
+      "velocity_max": 9.0,
+      "version": 43
+    },
+    "CONFIG": {
+      "base": 1568,
+      "cfg_revision": 5,
+      "error_passive": false,
+      "flags": 0,
+      "id": 1569,
+      "key": 70,
+      "name": "CONFIG",
+      "node": 1,
+      "operation": 0,
+      "raw": "2b0013000232372c4600000005000000400d0300000000000000000000000000",
+      "received_us": 207115769140,
+      "seq": 19,
+      "status": 0,
+      "status_name": "OK",
+      "time_us": 741814786,
+      "value0": 200000,
+      "value1": 0,
+      "value_type": 0,
+      "version": 43
+    },
+    "EVENT": {
+      "base": 32,
+      "counter": 6274,
+      "detail0": 2,
+      "error_passive": true,
+      "event_code": 11,
+      "flags": 0,
+      "id": 33,
+      "name": "EVENT",
+      "node": 1,
+      "raw": "2b0081181163312c0b0000028218000002000000000000000000000000000000",
+      "received_us": 207115403667,
+      "seq": 6273,
+      "severity": 2,
+      "source": 0,
+      "time_us": 741434129,
+      "version": 43
+    },
+    "FT": {
+      "base": 512,
+      "cfg_revision": 5,
+      "error_passive": false,
+      "flags": 33,
+      "force": [
+        -1.9900000095367432,
+        3.799999952316284,
+        1.659999966621399
+      ],
+      "id": 513,
+      "name": "FT",
+      "new_sample_count": 2,
+      "node": 1,
+      "raw": "2b215d5ab3c3f42d52b8febf33337340e17ad43f0bd7233c6f12033b69916d3dd2db050005000000020000003f000000",
+      "received_us": 207144961176,
+      "seq": 23133,
+      "source_sample_seq": 383954,
+      "time_us": 771015603,
+      "torque": [
+        0.010000000707805157,
+        0.0020000000949949026,
+        0.058000002056360245
+      ],
+      "valid_mask": 63,
+      "values": [
+        -1.9900000095367432,
+        3.799999952316284,
+        1.659999966621399,
+        0.010000000707805157,
+        0.0020000000949949026,
+        0.058000002056360245
+      ],
+      "version": 43
+    },
+    "HEARTBEAT": {
+      "base": 352,
+      "boot_id": 837600735,
+      "control_allowed": false,
+      "error_passive": false,
+      "fault_mask": 48,
+      "flags": 0,
+      "id": 353,
+      "motor_state": 0,
+      "name": "HEARTBEAT",
+      "node": 1,
+      "raw": "2b001d1e4782f32ddfc5ec3154c30b00cf0a3000",
+      "ready_mask": 207,
+      "received_us": 207144882248,
+      "runtime_state": 2,
+      "seq": 7709,
+      "state": 10,
+      "stop_confirmed": true,
+      "time_us": 770933319,
+      "uptime_ms": 770900,
+      "version": 43
+    },
+    "IDENTITY": {
+      "app_version": 65536,
+      "base": 1056,
+      "boot_id": 837600735,
+      "cfg_revision": 5,
+      "error_passive": false,
+      "flags": 1,
+      "id": 1057,
+      "identity_valid_mask": 29,
+      "last_action_id": 1,
+      "name": "IDENTITY",
+      "node": 1,
+      "product_id": 1,
+      "raw": "2b010100b0bb312c011d000001000000000001005036374234358c93019a670000002b6800000000000000000000000000000000dfc5ec310500000001000000",
+      "received_us": 207115404009,
+      "seq": 1,
+      "serial_number": "",
+      "time_us": 741456816,
+      "uid": [
+        1110914640,
+        2475439412,
+        6789633,
+        1747648512
+      ],
+      "version": 43
+    },
+    "IMU": {
+      "acceleration": [
+        0.283713,
+        -0.038307,
+        9.853337
+      ],
+      "angular_velocity": [
+        -0.005326,
+        -0.001065,
+        -0.003196
+      ],
+      "base": 576,
+      "cfg_revision": 5,
+      "error_passive": false,
+      "flags": 33,
+      "id": 577,
+      "name": "IMU",
+      "new_sample_count": 15,
+      "node": 1,
+      "raw": "2b21ee570ec1f42d415404005d6affff9959960032ebffffd7fbffff84f3ffff36107f000500000087594b000f000000",
+      "received_us": 207144961153,
+      "seq": 22510,
+      "source_sample_seq": 4938119,
+      "temperature": 41.5,
+      "time_us": 771014926,
+      "valid_mask": 127,
+      "values": [
+        0.283713,
+        -0.038307,
+        9.853337,
+        -0.005326,
+        -0.001065,
+        -0.003196,
+        41.5
+      ],
+      "version": 43
+    },
+    "MOTOR_STATE": {
+      "axis_fault_mask": 0,
+      "base": 384,
+      "bus_current": 0.0,
+      "bus_voltage": 0.0,
+      "cfg_revision": 5,
+      "cmd_seq": 300,
+      "cmd_submit_us": 578396398,
+      "command_base": 288,
+      "control_mode": 0,
+      "driver_temperature": 36.29999923706055,
+      "error_passive": false,
+      "estimated_torque": 0.0,
+      "flags": 1,
+      "id": 385,
+      "motor_state": 0,
+      "motor_temperature": 0.0,
+      "name": "MOTOR_STATE",
+      "node": 1,
+      "position": 0.0,
+      "raw": "2b015d5a0bc1f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "received_us": 207144961198,
+      "seq": 23133,
+      "time_us": 771014923,
+      "tracking_error": 0.0,
+      "valid_mask": 199,
+      "velocity": 0.0,
+      "version": 43
+    },
+    "SN": {
+      "base": 1632,
+      "cfg_revision": 5,
+      "error_passive": false,
+      "flags": 0,
+      "id": 1633,
+      "name": "SN",
+      "node": 1,
+      "operation": 0,
+      "raw": "2b000300cc17322c000000000500000000000000000000000000000000000000",
+      "received_us": 207115435783,
+      "seq": 3,
+      "serial_number": "",
+      "status": 0,
+      "status_name": "OK",
+      "time_us": 741480396,
+      "version": 43
+    },
+    "TACT1": {
+      "base": 1792,
+      "cfg_tag": 5,
+      "error_passive": false,
+      "flags": 33,
+      "force_2015": [
+        0,
+        0,
+        0
+      ],
+      "force_3025": [
+        0,
+        0,
+        0
+      ],
+      "id": 1793,
+      "name": "TACT1",
+      "node": 1,
+      "points_2015": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "points_3025": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "raw_payload": "c7aaf42d0db3f42de6a2f42d68adf42d2121212105000101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "received_us": 207144961099,
+      "seq": 64233,
+      "source_flags": [
+        33,
+        33,
+        33,
+        33
+      ],
+      "source_times": [
+        771009223,
+        771011341,
+        771007206,
+        771009896
+      ],
+      "status_2015": 1,
+      "status_3025": 1,
+      "time_us": 771017325,
+      "version": 43
+    },
+    "TACT2": {
+      "base": 1824,
+      "cfg_tag": 5,
+      "error_passive": false,
+      "flags": 58,
+      "force_2015": [
+        0,
+        0,
+        0
+      ],
+      "force_3025": [
+        0,
+        0,
+        0
+      ],
+      "id": 1825,
+      "name": "TACT2",
+      "node": 1,
+      "points_2015": [
+        [
+          15,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ],
+        [
+          -1,
+          -1,
+          255
+        ]
+      ],
+      "points_3025": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "raw_payload": "df90f42d228295140389f42d00000000217a211a050001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000",
+      "received_us": 207144960912,
+      "seq": 64222,
+      "source_flags": [
+        33,
+        122,
+        33,
+        26
+      ],
+      "source_times": [
+        771002591,
+        345342498,
+        771000579,
+        0
+      ],
+      "status_2015": 0,
+      "status_3025": 1,
+      "time_us": 771011319,
+      "version": 43
+    }
+  },
+  "log_dir": "D:\\project\\jiazhua\\win_host\\validation\\release_sessions\\session_20261215_110311_343252",
+  "log_error": "",
+  "metadata_ready": true,
+  "node": 1,
+  "now_us": 207144961219,
+  "pending": "",
+  "queued": 0,
+  "rates": {
+    "FT": 201.1170270389555,
+    "HEARTBEAT": 10.002964036185459,
+    "IMU": 201.11228635581026,
+    "MOTOR_STATE": 201.0990741418686,
+    "TACT1": 83.74663383664893,
+    "TACT2": 83.28236887165936
+  },
+  "rebooting": false,
+  "recent_events": [
+    {
+      "base": 32,
+      "counter": 6274,
+      "detail0": 2,
+      "error_passive": true,
+      "event_code": 11,
+      "flags": 0,
+      "id": 33,
+      "name": "EVENT",
+      "node": 1,
+      "raw": "2b0081181163312c0b0000028218000002000000000000000000000000000000",
+      "received_us": 207115403667,
+      "seq": 6273,
+      "severity": 2,
+      "source": 0,
+      "time_us": 741434129,
+      "version": 43
+    }
+  ],
+  "recent_frames": [
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d00086c1ef42d9826f42d9616f42d1521f42d2121212105000101000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929848
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929877
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929901
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929922
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929942
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929965
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144929986
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e6facd3df42d0708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144930005
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21e757dc42f42de74a040081b0ffff9cba9500ebfdffff3e0600005f23000004107f0005000000b8584b0028000000",
+      "time": 207144930221
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b21565a813df42da370fdbf5c8f72403333d33f0bd7233c6f12033bfda9713dc1db050005000000020000003f000000",
+      "time": 207144930287
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b01565a1248f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144930344
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d00082a33f42d228295144e2bf42d00000000217a211a05000100000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144930397
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144930423
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144930446
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144930467
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d04080000000000000000000000000000000000000000000000000000000000000000000000000000000fffffffffffffffffffffffffffff",
+      "time": 207144930487
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0508ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144930506
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0608ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144930524
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adcfa5255f42d0708ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000",
+      "time": 207144930543
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21e8576859f42d7bc40400d70cfffffdd195001de9ffffcbe0ffff670a000036107f0005000000dd584b0025000000",
+      "time": 207144930674
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b41575a1248f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144930732
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b21575af254f42df528fcbf85eb71403333d33f0bd7233c6f12033bfda9713dc4db050005000000030000003f000000",
+      "time": 207144930784
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d00083c4df42d4955f42d6745f42dc44ff42d2121212105000101000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945163
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945222
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945245
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21e9570165f42df8c70300d95800006d0596003e060000adf7ffffadf7ffff36107f0005000000f0584b0013000000",
+      "time": 207144945262
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b01585a735cf42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144945316
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b21585ade64f42df528fcbf85eb71403333d33f0bd7233c6f12033bfda9713dc6db050005000000020000003f000000",
+      "time": 207144945351
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945420
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945462
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945482
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945497
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e7faac6cf42d0708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945509
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21ea57ce7cf42d659a0400117dffffc5ad9600211d00003e06000008e7ffff04107f000500000017594b0027000000",
+      "time": 207144945601
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b21595a027cf42da370fdbf85eb7140e17ad43f0bd7233c6f12033bfda9713dc9db050005000000030000003f000000",
+      "time": 207144945640
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b01595ac370f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144945670
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d00080962f42d228295142c5af42d00000000217a211a05000100000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945698
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945711
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945722
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945732
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d04080000000000000000000000000000000000000000000000000000000000000000000000000000000fffffffffffffffffffffffffffff",
+      "time": 207144945740
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0508ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144945749
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0608ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144945758
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3addfa1784f42d0708ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000",
+      "time": 207144945766
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21eb574893f42d28c904007aa2ffffad3795005befffff5befffff5f23000036107f00050000003c594b0025000000",
+      "time": 207144945828
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b215a5a7293f42da370fdbf85eb7140e17ad43f0bd7233c6f12033bfda9713dccdb050005000000030000003f000000",
+      "time": 207144945854
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b015a5a8084f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144945879
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d00082e7cf42d5284f42d5874f42dce7ef42d2121212105000101000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945899
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945910
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945922
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945930
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144945938
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960630
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960663
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e8fa919bf42d0708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960677
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b015b5a0898f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144960756
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21ec5719a0f42d77170400dbb9ffff26c59600ebfdffffe8c9ffffdfe2ffff36107f000500000051594b0015000000",
+      "time": 207144960791
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b215b5a439bf42da370fdbf5c8f7240e17ad43f0bd7233c6f12033bfda9713dcddb050005000000010000003f000000",
+      "time": 207144960821
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0008df90f42d228295140389f42d00000000217a211a05000100000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960848
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960859
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960869
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144960878
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d04080000000000000000000000000000000000000000000000000000000000000000000000000000000fffffffffffffffffffffffffffff",
+      "time": 207144960886
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0508ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144960895
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0608ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "time": 207144960903
+    },
+    {
+      "direction": "RX",
+      "id": 1825,
+      "length": 64,
+      "name": "TACT2",
+      "raw": "2b3adefaf7b2f42d0708ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000",
+      "time": 207144960912
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b015c5a89acf42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144960968
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21ed57e7b7f42d59df0300be81ffff5fe995001de9ffffd7fbffff670a000004107f000500000078594b0027000000",
+      "time": 207144960993
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b215c5ab3b2f42da370fdbf333373403333d33f0bd7233c6f12033b69916d3dd0db050005000000030000003f000000",
+      "time": 207144961015
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0008c7aaf42d0db3f42de6a2f42d68adf42d2121212105000101000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961038
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0108000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961049
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0208000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961058
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0308000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961068
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961076
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0508000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961084
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0608000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961091
+    },
+    {
+      "direction": "RX",
+      "id": 1793,
+      "length": 64,
+      "name": "TACT1",
+      "raw": "2b21e9fa6dcaf42d0708000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "time": 207144961099
+    },
+    {
+      "direction": "RX",
+      "id": 577,
+      "length": 48,
+      "name": "IMU",
+      "raw": "2b21ee570ec1f42d415404005d6affff9959960032ebffffd7fbffff84f3ffff36107f000500000087594b000f000000",
+      "time": 207144961153
+    },
+    {
+      "direction": "RX",
+      "id": 513,
+      "length": 48,
+      "name": "FT",
+      "raw": "2b215d5ab3c3f42d52b8febf33337340e17ad43f0bd7233c6f12033b69916d3dd2db050005000000020000003f000000",
+      "time": 207144961176
+    },
+    {
+      "direction": "RX",
+      "id": 385,
+      "length": 64,
+      "name": "MOTOR_STATE",
+      "raw": "2b015d5a0bc1f42d00000000200100002c01c700000000000000000000000000000000000000000000000000000000003333114200000000eea0792205000000",
+      "time": 207144961198
+    }
+  ],
+  "revision": 5,
+  "sn": {
+    "base": 1632,
+    "cfg_revision": 5,
+    "error_passive": false,
+    "flags": 0,
+    "id": 1633,
+    "name": "SN",
+    "node": 1,
+    "operation": 0,
+    "raw": "2b000300cc17322c000000000500000000000000000000000000000000000000",
+    "received_us": 207115435783,
+    "request_command": "read_sn",
+    "seq": 3,
+    "serial_number": "",
+    "status": 0,
+    "status_name": "OK",
+    "time_us": 741480396,
+    "version": 43
+  },
+  "stream_kind": "",
+  "streaming": false,
+  "tactile_drops": 0
+}

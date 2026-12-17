@@ -1,0 +1,57 @@
+HPM6264 firmware 0x2B; CAN0=1M/5M; watchdog disabled
+BOOT peripherals initialized
+BOOT starting scheduler; watchdog disabled
+BOOT COMM started
+HB id=0x161 seq=0 time_us=26429 boot=0x2557D013 uptime_ms=1 ready=0x80 runtime=0 motor=0 fault=0x0000 tx_ok=0 tx_error=0 raw=2B0000003D67000013D057250100000080000000
+BOOT SENSOR started
+HB id=0x161 seq=1 time_us=125478 boot=0x2557D013 uptime_ms=100 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=177 tx_error=0 raw=2B00010026EA010013D0572564000000C20E0C00
+HB id=0x161 seq=2 time_us=225462 boot=0x2557D013 uptime_ms=200 ready=0xC6 runtime=14 motor=0 fault=0x0018 tx_ok=357 tx_error=0 raw=2B000200B670030013D05725C8000000C60E1800
+HB id=0x161 seq=3 time_us=325394 boot=0x2557D013 uptime_ms=300 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=539 tx_error=0 raw=2B00030012F7040013D057252C010000CE0E3000
+HB id=0x161 seq=4 time_us=425282 boot=0x2557D013 uptime_ms=400 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=722 tx_error=0 raw=2B000400427D060013D0572590010000CE0E3000
+HB id=0x161 seq=5 time_us=525228 boot=0x2557D013 uptime_ms=500 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=898 tx_error=0 raw=2B000500AC03080013D05725F4010000C20E3C00
+HB id=0x161 seq=6 time_us=625305 boot=0x2557D013 uptime_ms=600 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=1077 tx_error=1 raw=2B000600998A090013D0572558020000C20E3C00
+HB id=0x161 seq=7 time_us=725228 boot=0x2557D013 uptime_ms=700 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=1259 tx_error=1 raw=2B000700EC100B0013D05725BC020000C20E0C00
+HB id=0x161 seq=8 time_us=825320 boot=0x2557D013 uptime_ms=800 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=1438 tx_error=1 raw=2B000800E8970C0013D0572520030000C20E0C00
+HB id=0x161 seq=9 time_us=925409 boot=0x2557D013 uptime_ms=900 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=1619 tx_error=1 raw=2B000900E11E0E0013D0572584030000C20E0C00
+HB id=0x161 seq=10 time_us=1025275 boot=0x2557D013 uptime_ms=1000 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=1801 tx_error=1 raw=2B000A00FBA40F0013D05725E8030000C20E0C00
+HB id=0x161 seq=11 time_us=1125405 boot=0x2557D013 uptime_ms=1100 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=1979 tx_error=1 raw=2B000B001D2C110013D057254C040000C20E0C00
+HB id=0x161 seq=12 time_us=1225477 boot=0x2557D013 uptime_ms=1200 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=2159 tx_error=1 raw=2B000C0005B3120013D05725B0040000C20E0C00
+HB id=0x161 seq=13 time_us=1325228 boot=0x2557D013 uptime_ms=1300 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=2341 tx_error=1 raw=2B000D00AC38140013D0572514050000C20E0C00
+HB id=0x161 seq=14 time_us=1425281 boot=0x2557D013 uptime_ms=1400 ready=0xC6 runtime=14 motor=0 fault=0x0018 tx_ok=2521 tx_error=1 raw=2B000E0081BF150013D0572578050000C60E1800
+HB id=0x161 seq=15 time_us=1525233 boot=0x2557D013 uptime_ms=1500 ready=0xCE runtime=12 motor=0 fault=0x0000 tx_ok=2704 tx_error=1 raw=2B000F00F145170013D05725DC050000CE0C0000
+HB id=0x161 seq=16 time_us=1625476 boot=0x2557D013 uptime_ms=1600 ready=0xCE runtime=14 motor=0 fault=0x0010 tx_ok=2884 tx_error=1 raw=2B00100084CD180013D0572540060000CE0E1000
+HB id=0x161 seq=17 time_us=1725250 boot=0x2557D013 uptime_ms=1700 ready=0xCE runtime=14 motor=0 fault=0x0010 tx_ok=3065 tx_error=1 raw=2B00110042531A0013D05725A4060000CE0E1000
+HB id=0x161 seq=18 time_us=1825479 boot=0x2557D013 uptime_ms=1800 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=3244 tx_error=1 raw=2B001200C7DA1B0013D0572508070000CE0E3000
+HB id=0x161 seq=19 time_us=1925234 boot=0x2557D013 uptime_ms=1900 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=3430 tx_error=1 raw=2B00130072601D0013D057256C070000C20E3C00
+HB id=0x161 seq=20 time_us=2025323 boot=0x2557D013 uptime_ms=2000 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=3614 tx_error=1 raw=2B0014006BE71E0013D05725D0070000C20E0C00
+HB id=0x161 seq=21 time_us=2125478 boot=0x2557D013 uptime_ms=2100 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=3796 tx_error=1 raw=2B001500A66E200013D0572534080000C20E0C00
+HB id=0x161 seq=22 time_us=2225228 boot=0x2557D013 uptime_ms=2200 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=3973 tx_error=1 raw=2B0016004CF4210013D0572598080000C20E0C00
+HB id=0x161 seq=23 time_us=2325337 boot=0x2557D013 uptime_ms=2300 ready=0xC6 runtime=14 motor=0 fault=0x0008 tx_ok=4152 tx_error=1 raw=2B001700597B230013D05725FC080000C60E0800
+HB id=0x161 seq=24 time_us=2425478 boot=0x2557D013 uptime_ms=2400 ready=0xC6 runtime=14 motor=0 fault=0x0018 tx_ok=4337 tx_error=1 raw=2B0018008602250013D0572560090000C60E1800
+HB id=0x161 seq=25 time_us=2525476 boot=0x2557D013 uptime_ms=2500 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=4521 tx_error=1 raw=2B0019002489260013D05725C4090000CE0E3000
+HB id=0x161 seq=26 time_us=2625381 boot=0x2557D013 uptime_ms=2600 ready=0xCA runtime=14 motor=0 fault=0x0034 tx_ok=4703 tx_error=1 raw=2B001A00650F280013D05725280A0000CA0E3400
+HB id=0x161 seq=27 time_us=2725443 boot=0x2557D013 uptime_ms=2700 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=4883 tx_error=1 raw=2B001B004396290013D057258C0A0000C20E3C00
+HB id=0x161 seq=28 time_us=2825428 boot=0x2557D013 uptime_ms=2800 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=5061 tx_error=1 raw=2B001C00D41C2B0013D05725F00A0000C20E3C00
+HB id=0x161 seq=29 time_us=2925480 boot=0x2557D013 uptime_ms=2900 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=5243 tx_error=1 raw=2B001D00A8A32C0013D05725540B0000C20E3C00
+HB id=0x161 seq=30 time_us=3025321 boot=0x2557D013 uptime_ms=3000 ready=0xC2 runtime=14 motor=0 fault=0x002C tx_ok=5426 tx_error=1 raw=2B001E00A9292E0013D05725B80B0000C20E2C00
+HB id=0x161 seq=31 time_us=3125234 boot=0x2557D013 uptime_ms=3100 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=5611 tx_error=1 raw=2B001F00F2AF2F0013D057251C0C0000C20E0C00
+HB id=0x161 seq=32 time_us=3225235 boot=0x2557D013 uptime_ms=3200 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=5790 tx_error=1 raw=2B0020009336310013D05725800C0000C20E0C00
+HB id=0x161 seq=33 time_us=3325228 boot=0x2557D013 uptime_ms=3300 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=5971 tx_error=1 raw=2B0021002CBD320013D05725E40C0000C20E0C00
+HB id=0x161 seq=34 time_us=3425228 boot=0x2557D013 uptime_ms=3400 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=6154 tx_error=1 raw=2B002200CC43340013D05725480D0000C20E0C00
+HB id=0x161 seq=35 time_us=3525229 boot=0x2557D013 uptime_ms=3500 ready=0xC6 runtime=14 motor=0 fault=0x0008 tx_ok=6334 tx_error=1 raw=2B0023006DCA350013D05725AC0D0000C60E0800
+HB id=0x161 seq=36 time_us=3625414 boot=0x2557D013 uptime_ms=3600 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=6511 tx_error=1 raw=2B002400C651370013D05725100E0000CE0E3000
+HB id=0x161 seq=37 time_us=3725502 boot=0x2557D013 uptime_ms=3700 ready=0xCE runtime=14 motor=0 fault=0x0030 tx_ok=6697 tx_error=1 raw=2B002500BED8380013D05725740E0000CE0E3000
+HB id=0x161 seq=38 time_us=3825477 boot=0x2557D013 uptime_ms=3800 ready=0xCA runtime=14 motor=0 fault=0x0034 tx_ok=6877 tx_error=1 raw=2B002600455F3A0013D05725D80E0000CA0E3400
+HB id=0x161 seq=39 time_us=3925479 boot=0x2557D013 uptime_ms=3900 ready=0xC2 runtime=14 motor=0 fault=0x003C tx_ok=7057 tx_error=1 raw=2B002700E7E53B0013D057253C0F0000C20E3C00
+HB id=0x161 seq=40 time_us=4025276 boot=0x2557D013 uptime_ms=4000 ready=0x82 runtime=2 motor=0 fault=0x000C tx_ok=7236 tx_error=1 raw=2B002800BC6B3D0013D05725A00F000082020C00
+HB id=0x161 seq=41 time_us=4125452 boot=0x2557D013 uptime_ms=4100 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=7416 tx_error=1 raw=2B0029000CF33E0013D0572504100000C20E0C00
+HB id=0x161 seq=42 time_us=4225228 boot=0x2557D013 uptime_ms=4200 ready=0xC2 runtime=14 motor=0 fault=0x000C tx_ok=7593 tx_error=1 raw=2B002A00CC78400013D0572568100000C20E0C00
+HB id=0x161 seq=43 time_us=4325228 boot=0x2557D013 uptime_ms=4300 ready=0xC2 runtime=14 motor=0 fault=0x000D tx_ok=7777 tx_error=1 raw=2B002B006CFF410013D05725CC100000C20E0D00
+HB id=0x161 seq=44 time_us=4425478 boot=0x2557D013 uptime_ms=4400 ready=0xCE runtime=14 motor=0 fault=0x0011 tx_ok=7960 tx_error=1 raw=2B002C000687430013D0572530110000CE0E1100
+HB id=0x161 seq=45 time_us=4525483 boot=0x2557D013 uptime_ms=4500 ready=0xCE runtime=14 motor=0 fault=0x0031 tx_ok=8140 tx_error=1 raw=2B002D00AB0D450013D0572594110000CE0E3100
+HB id=0x161 seq=46 time_us=4625227 boot=0x2557D013 uptime_ms=4600 ready=0xCE runtime=14 motor=0 fault=0x0031 tx_ok=8321 tx_error=1 raw=2B002E004B93460013D05725F8110000CE0E3100
+HB id=0x161 seq=47 time_us=4725478 boot=0x2557D013 uptime_ms=4700 ready=0xCE runtime=14 motor=0 fault=0x0031 tx_ok=8505 tx_error=1 raw=2B002F00E61A480013D057255C120000CE0E3100
+HB id=0x161 seq=48 time_us=4825228 boot=0x2557D013 uptime_ms=4800 ready=0xCE runtime=14 motor=0 fault=0x0031 tx_ok=8683 tx_error=1 raw=2B0030008CA0490013D05725C0120000CE0E3100
+HB id=0x161 seq=49 time_us=4925227 boot=0x2557D013 uptime_ms=4900 ready=0xC2 runtime=14 motor=0 fault=0x003D tx_ok=8866 tx_error=1 raw=2B0031002B274B0013D0572524130000C20E3D00
+HB id=0x161 seq=50 time_us=5025476 boot=0x2557D013 uptime_ms=5000 ready=0xC2 runtime=14 motor=0 fault=0x003D tx_ok=9047 tx_error=1 raw=2B003200C4AE4C0013D0572588130000C20E3D00
+HB id=0x161 seq=51 time_us=5125271 boot=0x2557D013 uptime_ms=5100 ready=0xC2 runtime=14 motor=0 fault=0x000D tx_ok=9226 tx_error=1 raw=2B00330097344E0013D05725EC130000C20E0D00

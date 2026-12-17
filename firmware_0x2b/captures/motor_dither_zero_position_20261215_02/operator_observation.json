@@ -1,0 +1,18 @@
+{
+  "source": "user_observation_during_second_30s_position_hold",
+  "vibration_comparison": "明显减轻",
+  "audible_noise": "没有听到什么声音",
+  "parameter": "0x0108",
+  "temporary_value_A": 0.0,
+  "flash_saved": false,
+  "note": "现场主观观察；未进行声学或振动仪器测量，也没有同条件0.5 A基线。",
+  "stop_transition": {
+    "axis_fault_mask_after_test": 1,
+    "stop_event_device_us": 1940229142,
+    "first_fault_sample_device_us": 1940733009,
+    "delay_us": 503867,
+    "assessment": "时序与HPM 500ms停止确认超时路径相符；未抓取原生电机mode，不能仅凭CAN0 control_mode=0判断此前已进入原生待机。",
+    "recovery_evidence": "../motor_dither_stop_check_20261215_01/report.json",
+    "recovery": "已清除锁存标志并重新STOP，连续观察2秒后确认stop_confirmed=true、control_allowed=false、axis_fault_mask=0、mode=0、velocity=0。未再次运动、未保存Flash。"
+  }
+}

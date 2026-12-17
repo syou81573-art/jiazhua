@@ -1,0 +1,1035 @@
+{
+    "schema_version":  1,
+    "prepared_utc":  "2026-12-15T11:30:46.8854329Z",
+    "sdk_root":  "D:\\project\\robot_feet\\sdk_env_v1.12.1",
+    "sdk_version":  "1.12.1",
+    "openocd_version":  "Open On-Chip Debugger 0.12.0+dev-00003-g02cebd827 (2026-05-25-03:00)",
+    "sources":  {
+                    "openocd":  "https://github.com/hpmicro/riscv-openocd",
+                    "bundled_openocd_commit":  "https://github.com/hpmicro/riscv-openocd/tree/02cebd827",
+                    "hpm_sdk":  "https://github.com/hpmicro/hpm_sdk/tree/v1.12.1",
+                    "sdk_environment":  "https://github.com/hpmicro/sdk_env"
+                },
+    "files":  [
+                  {
+                      "path":  "openocd/openocd.exe",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\openocd.exe",
+                      "bytes":  4300327,
+                      "sha256":  "d75ea6ab1cd44c0712e3b914120cfe21d40324cc477a81dfe30ba594de94d580"
+                  },
+                  {
+                      "path":  "openocd/tcl/bitsbytes.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\bitsbytes.tcl",
+                      "bytes":  1599,
+                      "sha256":  "66ba970a92fc53b3c6131538f5ada420db79eed03b0dcc710606b8a7199a1063"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/altera-usb-blaster.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\altera-usb-blaster.cfg",
+                      "bytes":  253,
+                      "sha256":  "23a2585f10e2b5351f8e83d88d557f9b4de9141f8c31b547e12479ff0732fe54"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/altera-usb-blaster2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\altera-usb-blaster2.cfg",
+                      "bytes":  195,
+                      "sha256":  "864c9e73ba8c05911a6d7cb484eee9a6417b1f515cf756ad51f3d73300c6faba"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/arm-jtag-ew.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\arm-jtag-ew.cfg",
+                      "bytes":  100,
+                      "sha256":  "c85e397156499338fc975e5674cc11d7f176897d0410e5c7bcc6379aece18367"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/at91rm9200.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\at91rm9200.cfg",
+                      "bytes":  106,
+                      "sha256":  "ba1ef5dbb639413baa9fa1c18a559be396eadc76e4f9e5931dc4b979d7f5e32c"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/buspirate.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\buspirate.cfg",
+                      "bytes":  533,
+                      "sha256":  "24189dd3bd973082a44a5b92995180c536d102e7a5bb73bdc09947334cfd4f65"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/calao-usb-a9260.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\calao-usb-a9260.cfg",
+                      "bytes":  193,
+                      "sha256":  "f2d3f914ba07f7144caa884f923e1306ef082aed40bfeba52c4b6a75ec3f4bd1"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/chameleon.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\chameleon.cfg",
+                      "bytes":  119,
+                      "sha256":  "8acb2d862d656021b415aa08edecd3a14e95613ec4bbd3ac231c8b5b5b4a4628"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/cmsis-dap.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\cmsis-dap.cfg",
+                      "bytes":  223,
+                      "sha256":  "22de9e0174b1ab6aef1b3cbf9ca78508ba87738ed3cd8defa215f525639ea8f6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/dln-2-gpiod.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\dln-2-gpiod.cfg",
+                      "bytes":  831,
+                      "sha256":  "74e44e67537cf09bc00107dd56f2113d55c9cf85db1c987c42769cc63e0c6a6b"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/dummy.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\dummy.cfg",
+                      "bytes":  67,
+                      "sha256":  "2eab7d89f7cb3be9625d5996c11282c8a399ffe872d0fb419753d240af595134"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/estick.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\estick.cfg",
+                      "bytes":  80,
+                      "sha256":  "065b7ed8155d490c1e6c84f4bba7748203dd4da455c86fb6c60af1d1cb390360"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/flashlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\flashlink.cfg",
+                      "bytes":  336,
+                      "sha256":  "1a557936076650eef384b677b06fb8ae443736e29ede343ca5dd851d5498d7f8"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ft232r.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ft232r.cfg",
+                      "bytes":  41,
+                      "sha256":  "515d40d5df501c45b3f66035815964589ce1818945555f76ef9c57ea719d749e"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/100ask-openjtag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\100ask-openjtag.cfg",
+                      "bytes":  397,
+                      "sha256":  "10e1aad77f5e45e099ba3a023b5c1dcbe3e3f8edc6c89174df394677e94675a7"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/axm0432.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\axm0432.cfg",
+                      "bytes":  475,
+                      "sha256":  "17279d5ff06550148c655e28fb1f7922388518768a9d51e51d9cb73696bba194"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/c232hm.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\c232hm.cfg",
+                      "bytes":  2106,
+                      "sha256":  "dd95be8b22ddd48b5431ab67d3836ca77860e2791379097d7396c74d3f9f0748"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/calao-usb-a9260-c01.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\calao-usb-a9260-c01.cfg",
+                      "bytes":  655,
+                      "sha256":  "906783ad2558d75bb58cbf80fec7ff2be9129710bb7f768f71b5e1ff662fdae6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/calao-usb-a9260-c02.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\calao-usb-a9260-c02.cfg",
+                      "bytes":  655,
+                      "sha256":  "cc7aa273b963ad332108d91a8ba92b24e8ad4c4dbf47fa9f85cf594c1713f512"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/cortino.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\cortino.cfg",
+                      "bytes":  260,
+                      "sha256":  "d2cec04daad5e66ea4dec8cc90c8213292c114b0c43d413af652784f3439774f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/digilent_jtag_hs3.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\digilent_jtag_hs3.cfg",
+                      "bytes":  295,
+                      "sha256":  "3d9e465a45a7761b2e42cf43e4f8c3d73288c74ff4b9cf6a0c21a240ccc8ab2d"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/digilent_jtag_smt2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\digilent_jtag_smt2.cfg",
+                      "bytes":  479,
+                      "sha256":  "b00d33d3cda883a3f1b8fd1d767159dd9b6db8bde6a747ad5445b53ae56e26de"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/digilent_jtag_smt2_nc.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\digilent_jtag_smt2_nc.cfg",
+                      "bytes":  599,
+                      "sha256":  "ede54d18eb0a5cd49e243207a5488fb675537137967faa266f012309009230d7"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/digilent-hs1.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\digilent-hs1.cfg",
+                      "bytes":  318,
+                      "sha256":  "c0db2fbcf5cf8879bd72c803f2bb9565f28fcff1f5a597f3b57914dae71450e0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/digilent-hs2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\digilent-hs2.cfg",
+                      "bytes":  216,
+                      "sha256":  "c6b958b8fd620ab3fe1b7bbd7fb655a9e65cc1dc64deff07b5eb11e40949e954"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/dlp-usb1232h.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\dlp-usb1232h.cfg",
+                      "bytes":  685,
+                      "sha256":  "7007d78b05f92a892d303863ec7ac2dba3741aebab99613984f4b7635e76d8be"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/dp_busblaster.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\dp_busblaster.cfg",
+                      "bytes":  641,
+                      "sha256":  "f95e0ce70d410c352bb744aa27c27d79a3230c5b06470c0e26b8c4d9780a291f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/dp_busblaster_kt-link.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\dp_busblaster_kt-link.cfg",
+                      "bytes":  728,
+                      "sha256":  "b4dd2dd6b966c81660bb3d97b9c45549c7857cf5083675814bd75069ebe3a15d"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/flossjtag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\flossjtag.cfg",
+                      "bytes":  960,
+                      "sha256":  "5af719889333821aaa14c1d83606506fffca185ce83e8a4abe3d8b6ad66bee60"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/flossjtag-noeeprom.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\flossjtag-noeeprom.cfg",
+                      "bytes":  842,
+                      "sha256":  "ccafbe2f4cc668def7fbc5a19b021491e183460b5eb47823b98c93fb30d8a5a5"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/flyswatter.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\flyswatter.cfg",
+                      "bytes":  308,
+                      "sha256":  "8533a6362be958f5fe84b60bb1f069ee0266d161272acc90915d727357be9e92"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/flyswatter2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\flyswatter2.cfg",
+                      "bytes":  325,
+                      "sha256":  "894b1f56aba6dd8d677a6ab5be814e81cd2c15fed5762e22ed77bbddacde8a90"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/ft232h-module-swd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\ft232h-module-swd.cfg",
+                      "bytes":  1612,
+                      "sha256":  "443a80791967d4e7f89f40496564f0621c31a9d694ca32066b1dd809622fcae1"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/gw16042.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\gw16042.cfg",
+                      "bytes":  496,
+                      "sha256":  "63b9fab41d790edbd92369212c3b4d51f5e7c0b4549714e23fe700f5a8e629e6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hie-jtag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hie-jtag.cfg",
+                      "bytes":  458,
+                      "sha256":  "7a42a1aca19ee2700b7a50cff7811be0893ad9b33d084c980418609108a90758"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hilscher_nxhx10_etm.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hilscher_nxhx10_etm.cfg",
+                      "bytes":  529,
+                      "sha256":  "14d8675ee3fd1643025a6b682791f59f3db3fd534fa499004dee6977aa08b9db"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hilscher_nxhx50_etm.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hilscher_nxhx50_etm.cfg",
+                      "bytes":  528,
+                      "sha256":  "c5875d6284044dd0041a52295945466e3ac3c015dd2b2ba4103dc3d37c3bb85a"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hilscher_nxhx50_re.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hilscher_nxhx50_re.cfg",
+                      "bytes":  532,
+                      "sha256":  "784c46bf5b09e367b1eba78b227ae4d4aa577378245da50a62524a7ef0115472"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hilscher_nxhx500_etm.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hilscher_nxhx500_etm.cfg",
+                      "bytes":  531,
+                      "sha256":  "f671b8d6dbc87e6727d31f7ea8ac21b5039fcd1d8cc9fbb1a8b6588777c0375a"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hilscher_nxhx500_re.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hilscher_nxhx500_re.cfg",
+                      "bytes":  535,
+                      "sha256":  "dd2bbed44aeffe98bb6857a1c3b5427576aca5e07ae5584d41e5d2f85be0d441"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hitex_lpc1768stick.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hitex_lpc1768stick.cfg",
+                      "bytes":  261,
+                      "sha256":  "34a34e9c6769344ddb7d2e74363c8fe8c12f5ae5930c1fa0f32f8355a8f91015"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/hitex_str9-comstick.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\hitex_str9-comstick.cfg",
+                      "bytes":  268,
+                      "sha256":  "17bb7576757e034bea998b5c7784b0819f66d29fc01fd907bb2b879783e1e07f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/icebear.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\icebear.cfg",
+                      "bytes":  497,
+                      "sha256":  "845a5e815e0dec7b8a7599a2bb5723058ba10c7743323a04b8609f6ab6a9d800"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/imx8mp-evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\imx8mp-evk.cfg",
+                      "bytes":  884,
+                      "sha256":  "ba276876af1032ed48723dd3fb24c793c4b9430e161e6a4daa83932b8174933b"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/incircuit-icprog.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\incircuit-icprog.cfg",
+                      "bytes":  380,
+                      "sha256":  "bf44f8551e1ce795bc0db3b7b638ce3e809cf062a0210a66c2b1cdf4129939e3"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/iotlab-usb.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\iotlab-usb.cfg",
+                      "bytes":  288,
+                      "sha256":  "572f9ca04d76889ab2950f09bf49abf74c0d2729306d02811115a76ff113a761"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/isodebug.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\isodebug.cfg",
+                      "bytes":  1087,
+                      "sha256":  "53e8e3ae50aaf0f8404eb2b993b6ba305c66144d3043581fa49f1fe9bfe8d639"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/jtagkey.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\jtagkey.cfg",
+                      "bytes":  278,
+                      "sha256":  "a62c5f5567fbcd8f9f16149bef640871d5306ec0edfe78ae2171cf845df5f268"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/jtagkey2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\jtagkey2.cfg",
+                      "bytes":  282,
+                      "sha256":  "430d5c32e340957121ea1814e9c102b8d120b6216edc72561a914968b4dc939a"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/jtagkey2p.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\jtagkey2p.cfg",
+                      "bytes":  285,
+                      "sha256":  "4bc6325e568e07d4c3d784b7eb2addb26e124172dbb11df9358beb6a79b891df"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/jtag-lock-pick_tiny_2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\jtag-lock-pick_tiny_2.cfg",
+                      "bytes":  418,
+                      "sha256":  "fc6d4bfcef6a07021ac3ef4f273378c23a51a6041e8b976ac2cd14fc1a642fcb"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/kt-link.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\kt-link.cfg",
+                      "bytes":  386,
+                      "sha256":  "16b8090c0847932a366b9b1dbf382be94d8838d61263ddfdffb43ce83a849b64"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/lisa-l.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\lisa-l.cfg",
+                      "bytes":  558,
+                      "sha256":  "3bc65e4bcd5a26ded8c582eff95cbe603906fc4ed86b0cc1d023ba3b70762c7c"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/luminary.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\luminary.cfg",
+                      "bytes":  1284,
+                      "sha256":  "b8c786ba8ef1e742fd1171993e5e3535eee566690b46e9bef8c16c2f4015c810"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/luminary-icdi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\luminary-icdi.cfg",
+                      "bytes":  939,
+                      "sha256":  "0d0f563c20937215a2dc5864f681d245004de6c0899cfb96f093ecb94923e3c0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/luminary-lm3s811.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\luminary-lm3s811.cfg",
+                      "bytes":  710,
+                      "sha256":  "f62e47845b82a78edc775d5bf543b976567249de75ed77bc3f73e9d231efaf7c"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/m53evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\m53evk.cfg",
+                      "bytes":  280,
+                      "sha256":  "8b3f71d8f708e619f112803037ae927970e51211961e50d209e502fdcafd09a9"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/mbftdi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\mbftdi.cfg",
+                      "bytes":  367,
+                      "sha256":  "a5f8f84aa4f50c8f5885015a5ed4474621bb6441a7a2a68027066199c851f0f7"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/minimodule.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\minimodule.cfg",
+                      "bytes":  491,
+                      "sha256":  "994e739f20e85fc440fc5eb9be9ddc65e4ad3e49f6769834eaa536dc83f26ef0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/minimodule-swd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\minimodule-swd.cfg",
+                      "bytes":  1334,
+                      "sha256":  "82c416fb32e87819eaf5b895fa7ec5c22c48bf6985fa65a5dbbe6e2fb4899e7f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/minispartan6.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\minispartan6.cfg",
+                      "bytes":  628,
+                      "sha256":  "42664956e0122c84ae5bd586ba426088aa7860f1e81e561f9bea96d4cfa0791f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/miniwiggler.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\miniwiggler.cfg",
+                      "bytes":  660,
+                      "sha256":  "1f5640d10924b07f594a7952d18b0ec62b260e7ae9588dcaccc94b0488e15a6e"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/neodb.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\neodb.cfg",
+                      "bytes":  361,
+                      "sha256":  "a0336ab1f0ff93e50042ebc21da4f39a6f05452014c13c5c928141b6035aa0b0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/ngxtech.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\ngxtech.cfg",
+                      "bytes":  611,
+                      "sha256":  "0adb2c504e479ae1c968411903845b711528bc14cd0b11ef5192be966cf6b58c"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/olimex-arm-jtag-swd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\olimex-arm-jtag-swd.cfg",
+                      "bytes":  193,
+                      "sha256":  "8a942ab1d416d0f7213d31b7bda9b69e3f842113b92870def0e86c51eeeb99a5"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/olimex-arm-usb-ocd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\olimex-arm-usb-ocd.cfg",
+                      "bytes":  313,
+                      "sha256":  "daec7cef19cc488a3dcfaedc87dd3a990feb15f49083b2edb0b59481e1d5d445"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/olimex-arm-usb-ocd-h.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\olimex-arm-usb-ocd-h.cfg",
+                      "bytes":  319,
+                      "sha256":  "283854aa180526904b8eabf118adf70716b7b43f0edaf69cd50aa5144cd9d9c7"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/olimex-arm-usb-tiny-h.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\olimex-arm-usb-tiny-h.cfg",
+                      "bytes":  333,
+                      "sha256":  "8e9d8e69a7a1cd6b4c70fdc7b85e52386ade1cd5a75d14871d98f13518dd8300"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/olimex-jtag-tiny.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\olimex-jtag-tiny.cfg",
+                      "bytes":  319,
+                      "sha256":  "d316d19ce9f3912e716d4bce1892eaf13bb7778d5b3ad9d8f2a6d5a8d251d948"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/oocdlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\oocdlink.cfg",
+                      "bytes":  603,
+                      "sha256":  "d4b7248ae281b232189deca8388fea95543871bb49f4460e637bd9404c9914fe"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/opendous_ftdi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\opendous_ftdi.cfg",
+                      "bytes":  408,
+                      "sha256":  "c3e09f87ba293010884cd9ff6df4bbb2ead97451fc34909ee7b82224178d98e5"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/openocd-usb.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\openocd-usb.cfg",
+                      "bytes":  307,
+                      "sha256":  "f39e49f2c5836eddb49bf6788ee6f2356a9f40a59906a2e5e4aad36f6ff9c3c9"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/openocd-usb-hs.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\openocd-usb-hs.cfg",
+                      "bytes":  344,
+                      "sha256":  "1443fcbc5f9e2d4f48c9aea8aeefeae9b3824ece4030801167bf48e53c24da47"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/openrd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\openrd.cfg",
+                      "bytes":  321,
+                      "sha256":  "bf09e942d785a654c4e409ba96c9d4d7e8623f862cc322d5db9d38ce46c0ef40"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/pipistrello.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\pipistrello.cfg",
+                      "bytes":  496,
+                      "sha256":  "e8f2ce3d48c928792e82462e590da294e7b58c6e42d7690143fed3143fcc1173"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/pls_spc5.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\pls_spc5.cfg",
+                      "bytes":  799,
+                      "sha256":  "186c95196602b3e1f8d6c9aa3604be0e9e2634dacfd5a1ccb6d180302be7c529"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/redbee-econotag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\redbee-econotag.cfg",
+                      "bytes":  611,
+                      "sha256":  "1f2927692ded5accd626a627b6b5e19aefce987b606e205ee93a70578f06b4d8"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/redbee-usb.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\redbee-usb.cfg",
+                      "bytes":  603,
+                      "sha256":  "d4d29ef6e555247c689e56240ddb02b0d4465a99c265146506b34a957bca4bc8"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/rowley-cc-arm-swd.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\rowley-cc-arm-swd.cfg",
+                      "bytes":  270,
+                      "sha256":  "7e76dd2215c3751551199484f99b5e39cf6a9b0d9d80374d77553fbd6585fc07"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/sheevaplug.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\sheevaplug.cfg",
+                      "bytes":  348,
+                      "sha256":  "2b394a81ad7a2465d85922987dd57a4a464d398ac0a28c7373cfe49c495619a5"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/signalyzer.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\signalyzer.cfg",
+                      "bytes":  515,
+                      "sha256":  "a5ae6195f6ea4259dd44c46e78e4a862a73a60419155951411f1c3e19ef07f6b"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/signalyzer-lite.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\signalyzer-lite.cfg",
+                      "bytes":  523,
+                      "sha256":  "d7a95bcb1f26f7c0b5c894b1420be3b8bbff773df66c2702178ecfe96b0d44c0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/snps_sdp.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\snps_sdp.cfg",
+                      "bytes":  434,
+                      "sha256":  "d12887e607b5c0bd5b18de01e73878d98b7a3247300446adee06fdc09069e9e6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/steppenprobe.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\steppenprobe.cfg",
+                      "bytes":  1347,
+                      "sha256":  "a109a7b7c75d24fd78ec5d85d8ccb113746ce7d2d50832014594c5992500d34a"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/stm32-stick.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\stm32-stick.cfg",
+                      "bytes":  286,
+                      "sha256":  "3f9473382b67e5f60d4b103c3a2333ea1f2caa7d68559bed8517d04d40c84f88"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/swd-resistor-hack.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\swd-resistor-hack.cfg",
+                      "bytes":  855,
+                      "sha256":  "b9a6d93ba6af6cad19723b1b6cd72ca15fed6475436f7a95e76283baa93436d8"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/ti-icdi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\ti-icdi.cfg",
+                      "bytes":  405,
+                      "sha256":  "0ee7ff2934efe288bf3d6970908e56ce2517676ad64f1e64a7617e39cd98738f"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/tumpa.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\tumpa.cfg",
+                      "bytes":  331,
+                      "sha256":  "94149af5f68fd896b174021ba53298664f02ae9137ce1fe4b43d88766ff71cf0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/tumpa-lite.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\tumpa-lite.cfg",
+                      "bytes":  320,
+                      "sha256":  "ca1ef3a54d7904b38cdfcbfaa3683da71a3b38e61341f70c27ab96fd6e1ae663"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/turtelizer2-revB.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\turtelizer2-revB.cfg",
+                      "bytes":  562,
+                      "sha256":  "af6ff28c1b9d1ba12c4c26082076de46033fe03c537ebc512d177f1c7ddbbd13"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/turtelizer2-revC.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\turtelizer2-revC.cfg",
+                      "bytes":  351,
+                      "sha256":  "6ec76f2a8fcb51808017be67bece00e0b78b6196d5af23061c88868c3d5de9fc"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/um232h.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\um232h.cfg",
+                      "bytes":  1035,
+                      "sha256":  "3efd106f1bb8d8ecd4b29443367987b237902031160f2ef7187617ac3bdffcb9"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/vpaclink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\vpaclink.cfg",
+                      "bytes":  567,
+                      "sha256":  "7955fcec1ceadfea9261e5d37de5b21dc1f68dd0a42c60e503569306b2052656"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/xds100v2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\xds100v2.cfg",
+                      "bytes":  1764,
+                      "sha256":  "4073f75d23f2df07fab8ba9adeec991bf37d521d3c5739193ba1192684f16cb0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ftdi/xds100v3.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ftdi\\xds100v3.cfg",
+                      "bytes":  254,
+                      "sha256":  "bfb7756bdc55780265022066acd684471146aeb213cddf6f311dbbfbee176332"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/imx-native.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\imx-native.cfg",
+                      "bytes":  900,
+                      "sha256":  "0a27f79a9997f20f5d4154e13dce160234209b9b9cf63224cf43033d25306474"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/jlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\jlink.cfg",
+                      "bytes":  273,
+                      "sha256":  "55feb77295b20494bd723be7c8fecd956c0142ff61f930aa3189f126fe4e123b"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/jtag_dpi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\jtag_dpi.cfg",
+                      "bytes":  1045,
+                      "sha256":  "d1e65d483a9ca42e5298c1d951e42b13971231b03f506ab1b94ab375cc2e8f02"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/jtag_vpi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\jtag_vpi.cfg",
+                      "bytes":  359,
+                      "sha256":  "c49108acb65e12d68d0fde1a09f139d6ed85e19f6a7791d0ed7c033a4bf27333"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/kitprog.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\kitprog.cfg",
+                      "bytes":  365,
+                      "sha256":  "34a2b60ff01147e1c10a6315de8e1845ced40aa25969e16a764f96dc33ebb776"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/nds32-aice.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\nds32-aice.cfg",
+                      "bytes":  265,
+                      "sha256":  "7a8ffee179594a75d58ed020bffb5f85423d40fc5ed7503c6ce16382448829a6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/nulink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\nulink.cfg",
+                      "bytes":  249,
+                      "sha256":  "23f2267b60eececd4e2efd3459f3596cc0f523232e3d7a201514b187c80ef182"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/opendous.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\opendous.cfg",
+                      "bytes":  89,
+                      "sha256":  "2c23f966cdbeab8016ed00b0a109c342da87bb90dfd31d1358c4a87dc65eb706"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/openjtag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\openjtag.cfg",
+                      "bytes":  102,
+                      "sha256":  "19a9eaf33ba0500188fdf3b25e7cc6133894d7b07ed840aeced7b96a25aad7b8"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/osbdm.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\osbdm.cfg",
+                      "bytes":  119,
+                      "sha256":  "aba0d5f412133531b0447285e67d57c4f3e4cb67014452ed475eda9beb76a038"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/parport.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\parport.cfg",
+                      "bytes":  376,
+                      "sha256":  "9a3e346d47b519567a8937205c59da9d5d8e44f89cb48ca8a729e48768643e12"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/parport_dlc5.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\parport_dlc5.cfg",
+                      "bytes":  300,
+                      "sha256":  "1bc400d4418fe06c7bb1d8571800d39b272016bffea75678e6664e10967da098"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/raspberrypi2-native.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\raspberrypi2-native.cfg",
+                      "bytes":  1111,
+                      "sha256":  "cb23359d7b121ee42359639e8857f0535680e58850318beec1169224531a3eb0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/raspberrypi-native.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\raspberrypi-native.cfg",
+                      "bytes":  1111,
+                      "sha256":  "e16f629e82271221069aa2870d701a0f368e4e4fba662691cfc90c9c9fb7a7ee"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/rlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\rlink.cfg",
+                      "bytes":  159,
+                      "sha256":  "252872f052b033a65e3cfecbb3523180ec8736050f38733c25980bd543bbd9e0"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/rshim.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\rshim.cfg",
+                      "bytes":  104,
+                      "sha256":  "abef95e420515623aad0fc4a42cb38e5c605c024dcb8752201cd47364260eabd"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/stlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\stlink.cfg",
+                      "bytes":  622,
+                      "sha256":  "ad96ec170c21d923e98a386c7653ec230613baaae73e5f955a36307fb520840e"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/stlink-dap.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\stlink-dap.cfg",
+                      "bytes":  682,
+                      "sha256":  "1e8579901b15537433ffb0713bb1065bc7aee2c38b6a5cbff5e13f282c5788a3"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/stlink-v1.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\stlink-v1.cfg",
+                      "bytes":  128,
+                      "sha256":  "bd42b6a05b9170264e15b4264cb74e2095631b375beb3a533d3ed0353b089125"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/stlink-v2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\stlink-v2.cfg",
+                      "bytes":  128,
+                      "sha256":  "a3f2770d5ed21717b171ee63b0f9c9412a6d500d8f8121a09c95cca7d7ad3cf5"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/stlink-v2-1.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\stlink-v2-1.cfg",
+                      "bytes":  130,
+                      "sha256":  "bb71ffdf2e5a5f1931234c261c210a27d3765052d87b2c2a6ba85a8b8771b1a2"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/sysfsgpio-raspberrypi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\sysfsgpio-raspberrypi.cfg",
+                      "bytes":  825,
+                      "sha256":  "35e87a90f976b2b359698e7985339cd24ff32efe4dc9c2c373bcc066e6a7deaf"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ti-icdi.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ti-icdi.cfg",
+                      "bytes":  523,
+                      "sha256":  "421eb77482f53f8209daf6260a657114b624d2646a3d19c7b4065d7974da00a6"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/ulink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\ulink.cfg",
+                      "bytes":  167,
+                      "sha256":  "e8d8c8c6e7c8a5a7c81d632fbad83ddb86375d0d0cb5f31efbadaaf326d0172c"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/usb-jtag.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\usb-jtag.cfg",
+                      "bytes":  1605,
+                      "sha256":  "4fb39715f468933c56f92aff2dc33f7840ce502db7056bcd9c7b4907a29f4cf9"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/usbprog.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\usbprog.cfg",
+                      "bytes":  226,
+                      "sha256":  "70201bebfa7c5e318524cb1e2a0a3f3682adabc87ee2f7c9c89f120126bc9385"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/vsllink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\vsllink.cfg",
+                      "bytes":  86,
+                      "sha256":  "b9ba0619593a68f16239d0aa96ed7bd21158ceb39aa662a6a5f4f20ed21a2618"
+                  },
+                  {
+                      "path":  "openocd/tcl/interface/xds110.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\interface\\xds110.cfg",
+                      "bytes":  324,
+                      "sha256":  "4f7fa430616abb99ae22f65960f9570fdba155e1446aaf12342b6d840a61bdb5"
+                  },
+                  {
+                      "path":  "openocd/tcl/mem_helper.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\mem_helper.tcl",
+                      "bytes":  1055,
+                      "sha256":  "ecc5a0cc16fd38199b39a668e8597dd2e86bc2b9a613a2bf03fec8bbf5652f96"
+                  },
+                  {
+                      "path":  "openocd/tcl/memory.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\memory.tcl",
+                      "bytes":  4564,
+                      "sha256":  "acda473394810515fce3098d2a9590e7303bbb34969a5b7de4278d48cba35715"
+                  },
+                  {
+                      "path":  "openocd/tcl/mmr_helpers.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\mmr_helpers.tcl",
+                      "bytes":  1648,
+                      "sha256":  "5ed950947ee5c99b5169ed637d457779e333ae950fbe92566bcb19eaade687dc"
+                  },
+                  {
+                      "path":  "openocd/tcl/tools/firmware-recovery.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\tools\\firmware-recovery.tcl",
+                      "bytes":  3340,
+                      "sha256":  "6e3c9e711c2000dbac0c99f19a4c9d662170514167b1e82861cb5cf693999921"
+                  },
+                  {
+                      "path":  "openocd/tcl/tools/memtest.tcl",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\tools\\openocd\\tcl\\tools\\memtest.tcl",
+                      "bytes":  7408,
+                      "sha256":  "00b8af72142789c0f65204e34fe19e4f35c7ef44e630cfc218af9e1d3db3d7db"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm5300evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm5300evk.cfg",
+                      "bytes":  2403,
+                      "sha256":  "22b2ca0775468db154d93562fd5bb0eadf4d5a67b3a5b9da8b40ec5d0f82b15a"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm5301evklite.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm5301evklite.cfg",
+                      "bytes":  2403,
+                      "sha256":  "22b2ca0775468db154d93562fd5bb0eadf4d5a67b3a5b9da8b40ec5d0f82b15a"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm5e00evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm5e00evk.cfg",
+                      "bytes":  2709,
+                      "sha256":  "4c0d1b11e84e2a80d109904a0db17cda16d574592929d5f7de2360abfea7f842"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6200evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6200evk.cfg",
+                      "bytes":  2358,
+                      "sha256":  "713955f2659381d7096ebd2e46f861ffa09a88f2c403f8a7b0531b62f6a2117b"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6300evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6300evk.cfg",
+                      "bytes":  4750,
+                      "sha256":  "1135e305edd16d5914aeacc1d74c4181a8eeb18e820a9d5332f97be86c6a2639"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6750evk2.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6750evk2.cfg",
+                      "bytes":  5554,
+                      "sha256":  "1aa1dec16a88cd3fe01c3e21824a8d53df947afae3656168975c04af56eb787c"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6750evkmini.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6750evkmini.cfg",
+                      "bytes":  5029,
+                      "sha256":  "b23ec4228bf40ce2695e7c38fd790218044c8be2b4e0de65efb092160a4ca33d"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6800evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6800evk.cfg",
+                      "bytes":  4581,
+                      "sha256":  "c79fd8f0d5ebfbc393483fdfe2bf600ca4629dea4a58e5079f683f3a20cabc76"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6e00evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6e00evk.cfg",
+                      "bytes":  2366,
+                      "sha256":  "ea7e97d3b9e94e679d262930d2c1718086bcca6bab00fffdd4b24a63aa49c879"
+                  },
+                  {
+                      "path":  "hpm_boards/boards/hpm6p00evk.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\boards\\hpm6p00evk.cfg",
+                      "bytes":  2408,
+                      "sha256":  "95e376e2259b352cee7d9864b50b09ea481c5a388c644ad3e216f0ee77cb94de"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm5300_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm5300_all_in_one.cfg",
+                      "bytes":  1062,
+                      "sha256":  "746bf8d0759e9cd8b2ea5425c117a1c4793ca2cf0fb24fe0bbdd2a614a07d299"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm5e00_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm5e00_all_in_one.cfg",
+                      "bytes":  905,
+                      "sha256":  "4c1cf34c87c51567f76f5fe389174b444aeed3035d65253f66961d08b516e4a8"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6280_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6280_all_in_one.cfg",
+                      "bytes":  1685,
+                      "sha256":  "c36215d324be35b35a1ca7f12587234476e60de0b119ca20ad1048df46077031"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6300_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6300_all_in_one.cfg",
+                      "bytes":  1079,
+                      "sha256":  "c231920954aa0261d66f25d98952f6ad4a1505b8a978dff08024603d20de7911"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6750_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6750_all_in_one.cfg",
+                      "bytes":  1799,
+                      "sha256":  "aa3ca9cc1ffc355cdadb05cf95c455431b7213fa15197854bad5d4d9aaad50a5"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6800_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6800_all_in_one.cfg",
+                      "bytes":  1062,
+                      "sha256":  "edde81030558e1904ea9301f56c86c0d6b188891c9b3776c81c28d03f8e58ca1"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6e00_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6e00_all_in_one.cfg",
+                      "bytes":  1332,
+                      "sha256":  "fb4ddc9fecce4116d0d946daa0c468e9ea565fdc9589af5b846fcb1368d446af"
+                  },
+                  {
+                      "path":  "hpm_boards/hpm6p00_all_in_one.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\hpm6p00_all_in_one.cfg",
+                      "bytes":  1332,
+                      "sha256":  "8e1af9513bfb34f9daa67ccd59c77bf44cde892d5059d68c84c175bddf5e33b7"
+                  },
+                  {
+                      "path":  "hpm_boards/probes/cmsis_dap.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\probes\\cmsis_dap.cfg",
+                      "bytes":  388,
+                      "sha256":  "d93ca480708086b4e8628b2e8507dae6df80f0a8d0621b56f1dd70b4d02f5c76"
+                  },
+                  {
+                      "path":  "hpm_boards/probes/ft2232.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\probes\\ft2232.cfg",
+                      "bytes":  286,
+                      "sha256":  "1cd650c847617d5fd7cbb286f8ff96bdd42be35601878fa7d860460ad86efefd"
+                  },
+                  {
+                      "path":  "hpm_boards/probes/ft232.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\probes\\ft232.cfg",
+                      "bytes":  334,
+                      "sha256":  "4c5eb1c80ec01c405edd7529ff7ab4835d52c0c11b8f2b238fa86641c3fd15d0"
+                  },
+                  {
+                      "path":  "hpm_boards/probes/jlink.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\probes\\jlink.cfg",
+                      "bytes":  209,
+                      "sha256":  "dc8ea36d3574c2dacfd4743c425e3a666fed88d17f3f057abc8ab61afcc3a28e"
+                  },
+                  {
+                      "path":  "hpm_boards/probes/nds_aice_micro.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\probes\\nds_aice_micro.cfg",
+                      "bytes":  331,
+                      "sha256":  "d43cf9b470302c554ba087697656fb2cba5c97d8028105169083a5e8e8842df9"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm_common.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm_common.cfg",
+                      "bytes":  747,
+                      "sha256":  "1591620f7255149b4bc036bd362842ea45871efcf1b4b1b2705e90f0e653187b"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm_common_csr.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm_common_csr.cfg",
+                      "bytes":  1808,
+                      "sha256":  "52f01daeca5d4586288823c0dcff4665f6bae291338f730466a656adb716c74f"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm_common_csr_lite.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm_common_csr_lite.cfg",
+                      "bytes":  1232,
+                      "sha256":  "01eaf60ee0a1f7de0d21a0507e9d5f53371ea2d9fc1c0634008662578c7c83a0"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm_reset.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm_reset.cfg",
+                      "bytes":  184,
+                      "sha256":  "6ac20afdfa83259aaf30628d0c8546c2628fca018ed300368400563385da7d06"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm5300.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm5300.cfg",
+                      "bytes":  586,
+                      "sha256":  "13212f488caa6e361179e21f295ea06fc319ac720d2d17647d23da0e00f5005f"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm5e00.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm5e00.cfg",
+                      "bytes":  581,
+                      "sha256":  "88ed77884f7c7586df7746eebe86cfa53411c2e5f866be561c2515c864c565f9"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6280-dual-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6280-dual-core.cfg",
+                      "bytes":  1026,
+                      "sha256":  "b355befffb849f70324b64577430adfa802980dbb02dad36df9fa99384e4d663"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6280-single-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6280-single-core.cfg",
+                      "bytes":  581,
+                      "sha256":  "8601d655bc73eb95e5745b469b18b6ae663fe93994bb0d3105e69ac2434f64b2"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6360.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6360.cfg",
+                      "bytes":  581,
+                      "sha256":  "da91ae97ccd69913ec21901aa6b662438862a7fc200395f43ba00867b3528742"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6750-dual-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6750-dual-core.cfg",
+                      "bytes":  1342,
+                      "sha256":  "2b15c7388ccaf1d16dfb4bd28ab371fe91dcc7aa5b34f19054f9949c38d27dae"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6750-single-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6750-single-core.cfg",
+                      "bytes":  581,
+                      "sha256":  "66553895c98a94fbd2c36db5bb60109ca9660e4f50ba2642b6ea6cab3446810d"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6880.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6880.cfg",
+                      "bytes":  581,
+                      "sha256":  "675dc3c27f5d4ca4595b6084a1311e9141bd31921218b61dc5035a284a3085d2"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6e80-dual-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6e80-dual-core.cfg",
+                      "bytes":  1101,
+                      "sha256":  "acf127140ea21949ca05007b0714298bcc430950760a9138634f8af6dd7553bc"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6e80-single-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6e80-single-core.cfg",
+                      "bytes":  581,
+                      "sha256":  "eea8b9fe52acc27d8b0f221635ed2b81933e72c5554ce8cb344fe6eeaac81f6c"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6p80-dual-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6p80-dual-core.cfg",
+                      "bytes":  1101,
+                      "sha256":  "dab0e4c301d852a93019a8a6722fa23ccb70ec4f89b955a77ab522d3e49c8f53"
+                  },
+                  {
+                      "path":  "hpm_boards/soc/hpm6p80-single-core.cfg",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\boards\\openocd\\soc\\hpm6p80-single-core.cfg",
+                      "bytes":  581,
+                      "sha256":  "4970a18c51eb79b92b692e432ef77b7d4db25fee68e2e3540ca224fd564e02fc"
+                  },
+                  {
+                      "path":  "licenses/HPM-SDK-LICENSE.txt",
+                      "source":  "D:\\project\\robot_feet\\sdk_env_v1.12.1\\hpm_sdk\\LICENSE",
+                      "bytes":  1570,
+                      "sha256":  "196fe7ebcd675f4427fd9cb54cb7dd1e99f4b0dacb07a643190bedf07a62febf"
+                  },
+                  {
+                      "path":  "licenses/GPL-2.0-only.txt",
+                      "source":  "D:\\project\\jiazhua\\win_host\\assets\\licenses\\GPL-2.0-only.txt",
+                      "bytes":  18092,
+                      "sha256":  "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+                  }
+              ]
+}

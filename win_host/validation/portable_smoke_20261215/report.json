@@ -1,0 +1,86 @@
+{
+  "exe": "D:\\project\\jiazhua\\win_host\\dist\\GripperStudio\\GripperStudio.exe",
+  "exe_sha256": "0b432f03ada27a85296c6951ccf39fd97afbf2f6892176fc4f78395a43cd0d14",
+  "dist_bytes": 105290148,
+  "embedded_modules": [
+    {
+      "module": "gripper_studio",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio._wire",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.app",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.backend",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.catalog",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.demo",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.firmware",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.flashing",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.management",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.monitor",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.motor",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.protocol",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.telemetry",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.theme",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.widgets",
+      "matches_source": true
+    },
+    {
+      "module": "gripper_studio.window",
+      "matches_source": true
+    }
+  ],
+  "tool_paths": {
+    "openocd": "D:\\project\\jiazhua\\win_host\\dist\\GripperStudio\\_internal\\assets\\flashing\\openocd\\openocd.exe",
+    "scripts": "D:\\project\\jiazhua\\win_host\\dist\\GripperStudio\\_internal\\assets\\flashing\\openocd\\tcl",
+    "boards": "D:\\project\\jiazhua\\win_host\\dist\\GripperStudio\\_internal\\assets\\flashing\\hpm_boards"
+  },
+  "flashing_asset_count": 170,
+  "bad_assets": [],
+  "readme_matches_source": true,
+  "demo_exit_code": 0,
+  "demo_snapshot_created": true,
+  "openocd_version_exit_code": 0,
+  "hardware_accessed": false,
+  "qt_platform": "offscreen",
+  "runtime_path": "C:\\windows\\System32",
+  "passed": true
+}

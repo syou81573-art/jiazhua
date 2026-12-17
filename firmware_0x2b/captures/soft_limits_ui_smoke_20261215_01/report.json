@@ -1,0 +1,121 @@
+{
+  "timestamp": "2026-12-15T17:20:47.071431+08:00",
+  "passed": true,
+  "qt_platform": "offscreen",
+  "hardware_accessed": false,
+  "formal_source_files_modified": false,
+  "caps_position_min": -3.4028234663852886e+38,
+  "caps_position_max": 3.4028234663852886e+38,
+  "checks": [
+    {
+      "check": "CAPS float32 +/-FLT_MAX decoded by production wire parser",
+      "pass": true
+    },
+    {
+      "check": "MotorPage target emitted",
+      "mode": "position",
+      "position_rad": -3.0,
+      "soft_enabled": false,
+      "pass": true
+    },
+    {
+      "check": "MotorPage target emitted",
+      "mode": "position",
+      "position_rad": 3.0,
+      "soft_enabled": false,
+      "pass": true
+    },
+    {
+      "check": "MotorPage target emitted",
+      "mode": "mit",
+      "position_rad": -3.0,
+      "soft_enabled": false,
+      "pass": true
+    },
+    {
+      "check": "MotorPage target emitted",
+      "mode": "mit",
+      "position_rad": 3.0,
+      "soft_enabled": false,
+      "pass": true
+    },
+    {
+      "check": "MotorPage target rejected by soft limits",
+      "mode": "position",
+      "position_rad": -3.0,
+      "soft_enabled": true,
+      "soft_limits": [
+        -1,
+        1
+      ],
+      "message": "目标位置超出当前软限位。",
+      "pass": true
+    },
+    {
+      "check": "MotorPage target rejected by soft limits",
+      "mode": "position",
+      "position_rad": 3.0,
+      "soft_enabled": true,
+      "soft_limits": [
+        -1,
+        1
+      ],
+      "message": "目标位置超出当前软限位。",
+      "pass": true
+    },
+    {
+      "check": "MotorPage in-range target still emitted",
+      "mode": "position",
+      "position_rad": 0,
+      "soft_enabled": true,
+      "pass": true
+    },
+    {
+      "check": "MotorPage target rejected by soft limits",
+      "mode": "mit",
+      "position_rad": -3.0,
+      "soft_enabled": true,
+      "soft_limits": [
+        -1,
+        1
+      ],
+      "message": "目标位置超出当前软限位。",
+      "pass": true
+    },
+    {
+      "check": "MotorPage target rejected by soft limits",
+      "mode": "mit",
+      "position_rad": 3.0,
+      "soft_enabled": true,
+      "soft_limits": [
+        -1,
+        1
+      ],
+      "message": "目标位置超出当前软限位。",
+      "pass": true
+    },
+    {
+      "check": "MotorPage in-range target still emitted",
+      "mode": "mit",
+      "position_rad": 0,
+      "soft_enabled": true,
+      "pass": true
+    },
+    {
+      "check": "ConfigPage accepts [-3,4] through real edit/write controls",
+      "command": "write_config",
+      "arguments": {
+        "key": 32,
+        "save": false,
+        "value0": -3.0,
+        "value1": 4.0
+      },
+      "pass": true
+    }
+  ],
+  "source_sha256": {
+    "win_host/gripper_studio/motor.py": "004e2a2b06bc9e28a673686ff0ed84c4f5ee051ec1c1b075a0f8104f04bbf75c",
+    "win_host/gripper_studio/management.py": "4e7a5860344d47d347432a7ce94e7250482d9eae01e4d432772d920790e8a65b",
+    "win_host/gripper_studio/_wire.py": "433623753e93394c4f0f4291022a486586671c7cd9147a97f6d002e6eba5f7df"
+  }
+}

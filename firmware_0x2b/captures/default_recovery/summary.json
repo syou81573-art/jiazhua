@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "frames": 1,
+    "HEARTBEAT": 1
+  },
+  "rates": {
+    "HEARTBEAT": {
+      "generation_hz": null,
+      "received_hz": null,
+      "sample_timestamp_hz": null
+    }
+  },
+  "last": {
+    "HEARTBEAT": {
+      "id": 353,
+      "base": 352,
+      "node": 1,
+      "name": "HEARTBEAT",
+      "version": 43,
+      "flags": 0,
+      "seq": 0,
+      "time_us": 34121,
+      "received_us": 162100937000,
+      "raw": "2b000000498500005d5044bc0000000080000000",
+      "error_passive": true,
+      "boot_id": 3158593629,
+      "uptime_ms": 0,
+      "ready_mask": 128,
+      "state": 0,
+      "fault_mask": 0,
+      "runtime_state": 0,
+      "motor_state": 0,
+      "stop_confirmed": false,
+      "control_allowed": false
+    }
+  },
+  "errors": [],
+  "tactile_groups_dropped": 0,
+  "elapsed_s": 30.171000000002095,
+  "default_rates_hz": {
+    "IMU": 200,
+    "FT": 200,
+    "TACT1": 83.3,
+    "TACT2": 83.3,
+    "HEARTBEAT": 10
+  },
+  "note": "Rates are measured observations; no extra percentage or fixed-duration acceptance threshold."
+}

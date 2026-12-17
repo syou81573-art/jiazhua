@@ -1,0 +1,8 @@
+{
+  "motion_sent": false,
+  "parameter_written": false,
+  "save_sent": false,
+  "errors": [
+    "SerialException: could not open port 'COM6': PermissionError(13, '\u62d2\u7edd\u8bbf\u95ee\u3002', None, 5)"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "time": "2026-12-15T14:15:27.614215+08:00",
+  "scope": "Two-board actual BOOT input comparison; neither board reset or programmed during diagnosis.",
+  "working_board": {
+    "uid": [
+      "0x42373650",
+      "0x938c3534",
+      "0x679a01",
+      "0x682b0000"
+    ],
+    "gpio_a": "0x2080000",
+    "gpio_oe": "0x810000",
+    "boot1_boot0": "00",
+    "can_seconds": 5.1560000000172295,
+    "heartbeat_count": 51,
+    "heartbeat_rates": {
+      "generation_hz": 9.987770077456176,
+      "received_hz": 9.987770077456176,
+      "sample_timestamp_hz": 10.00000408163432
+    },
+    "boot_id": 1176100321,
+    "other_sensor_acceptance": "Not assessed in this startup comparison"
+  },
+  "no_heartbeat_board": {
+    "uid": [
+      "0x42373650",
+      "0xF3913534",
+      "0x00671A01",
+      "0xD0A70000"
+    ],
+    "gpio_a": "0xe6180000",
+    "gpio_oe": "0x00000000",
+    "boot1_boot0": "01",
+    "pc": "0x2001165c",
+    "can_seconds": 8,
+    "heartbeat_count": 0
+  },
+  "same_pin_configuration": {
+    "pa20_pa21_are_inputs": true,
+    "func_ctl": "0x00000000",
+    "pad_ctl": "0x00020000"
+  },
+  "finding": "BOOT0/PA20 live input differs: working board 0; non-starting board 1. BOOT1/PA21 is 0 on both. This supports distinct boot selection, not a failed flash write.",
+  "limitations": [
+    "GPIO reads are current levels, not a captured reset latch.",
+    "The exact electrical cause of the different BOOT0 level is not yet measured.",
+    "Working heartbeat does not certify all sensors."
+  ],
+  "next_step": "Inspect actual BOOT0 selection/wiring and its pull-down R15 (10k). Verify BOOT1:BOOT0=00 on the non-starting board, then power cycle and capture startup."
+}
